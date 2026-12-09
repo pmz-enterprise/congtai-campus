@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceData": "src/data/internal-teaching-stairs.json",
+  "scopeZh": "主路横翼北端楼内楼梯，替换原黑色占位；不改变外侧弧梯、钢梯或主通道。",
+  "limitationsZh": [
+    "位置和下两层开口由两栋全景及用户确认；深度、梯宽、步数、内部分隔含合理估计。",
+    "用户确认楼内梯一至四楼同处折返，各层梯口均朝走廊敞开，三四楼不设遮挡墙或小门框；内部折返尺寸仍为估计。",
+    "只开朝内院的凹入楼梯间，主路一侧外墙完整；不新增穿楼出口。"
+  ],
+  "entities": [
+    {
+      "entityId": "boxue",
+      "partId": "boxue-west-cross-wing",
+      "edgeIndex": 3,
+      "fraction": 0.777,
+      "fractionRange": [
+        0.7201675032664374,
+        0.8338324967335626
+      ],
+      "width": 3.0,
+      "depth": 4.65,
+      "runMetres": 2.8,
+      "entranceLandingDepth": 0.65,
+      "halfLandingDepth": 1.2,
+      "flightWidth": 1.28,
+      "floorTopY": [
+        0.184,
+        3.532,
+        6.974,
+        10.416
+      ],
+      "risersPerFlight": 10,
+      "openingFloors": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "clearOpeningHeight": 2.9,
+      "sourceIds": [
+        "pano:9461803bf8443b52"
+      ],
+      "configuration": "first run on world south side climbs inward; return on world north side climbs outward to gallery",
+      "roomLayoutConfidence": "opening/stair identity source-visible; internal exact arrangement interpreted",
+      "connectsFloors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "userConfirmationZh": "楼内梯一至四楼同处折返，三楼四楼的梯口与一楼二楼一样敞开，无前方遮挡墙。",
+      "directionEvidenceZh": "励志原片地面右半为首跑（朝东看时为南侧），博学对应左半为南侧；局部+X经当前矩阵映射到世界+Z。"
+    },
+    {
+      "entityId": "lizhi",
+      "partId": "lizhi-east-cross-wing",
+      "edgeIndex": 3,
+      "fraction": 0.777,
+      "fractionRange": [
+        0.7201675032664374,
+        0.8338324967335626
+      ],
+      "width": 3.0,
+      "depth": 4.65,
+      "runMetres": 2.8,
+      "entranceLandingDepth": 0.65,
+      "halfLandingDepth": 1.2,
+      "flightWidth": 1.28,
+      "floorTopY": [
+        0.184,
+        3.63175,
+        7.1735,
+        10.71525
+      ],
+      "risersPerFlight": 10,
+      "openingFloors": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "clearOpeningHeight": 2.9,
+      "sourceIds": [
+        "pano:48fdd1c6f6be0134"
+      ],
+      "configuration": "first run on world south side climbs inward; return on world north side climbs outward to gallery",
+      "roomLayoutConfidence": "opening/stair identity source-visible; internal exact arrangement interpreted",
+      "connectsFloors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "userConfirmationZh": "楼内梯一至四楼同处折返，三楼四楼的梯口与一楼二楼一样敞开，无前方遮挡墙。",
+      "directionEvidenceZh": "励志原片地面右半为首跑（朝东看时为南侧），博学对应左半为南侧；局部+X经当前矩阵映射到世界+Z。"
+    }
+  ]
+}

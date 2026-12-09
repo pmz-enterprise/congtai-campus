@@ -1,0 +1,5114 @@
+{
+  "schemaVersion": 2,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "scopeZh": "博学、励志主路入口和三面内院立面；保持既有楼板、蓝栏杆与门洞",
+  "limitationsZh": [
+    "开口类别、各层顺序和侧翼三间教室分组由原全景及跨cube接缝复核；具体米制宽度与深度仍为解释性估计。",
+    "用户确认两楼建筑整体对称；被横幅/栏杆遮挡的高层局部按结构对应补全并标明。",
+    "楼内梯独立于院内圆头梯及外侧钢梯；用户确认楼内同处贯通一至四楼。",
+    "两侧翼三外窗一教室按用户确认；最靠主横楼的教室按完整内墙布置，藏在连接处的门窗不挤入外露半段；具体门窗间距仍含估计。"
+  ],
+  "facades": [
+    {
+      "entityId": "boxue",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:9461803bf8443b52",
+        "panorama:f236a54471ba06e5:l"
+      ],
+      "id": "boxue-main-axis-entry",
+      "partId": "boxue-west-cross-wing",
+      "edgeIndex": 1,
+      "type": "screened-entry",
+      "display": {
+        "entryFraction": 0.5,
+        "topWindowFractions": [
+          0.17,
+          0.38,
+          0.62,
+          0.83
+        ],
+        "topWindowWidth": 2.9,
+        "groundWindowFractions": [
+          0.14,
+          0.25,
+          0.75,
+          0.86
+        ],
+        "groundWindowWidth": 0.68,
+        "screenRange": [
+          0.075,
+          0.925
+        ],
+        "screenBottomY": 4.8,
+        "screenTopY": 10.72,
+        "sloganPanels": 8,
+        "nameZh": "博 学 楼",
+        "nameBandY": 4.48,
+        "screenHeightBasisZh": "按具名正面全景中格栅相对整栋立面高度校正，比例仍含透视估计。"
+      }
+    },
+    {
+      "entityId": "boxue",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:9461803bf8443b52",
+        "panorama:2183f449afbb737d"
+      ],
+      "id": "boxue-court-main",
+      "partId": "boxue-west-cross-wing",
+      "edgeIndex": 3,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.2691,
+          0.3398,
+          0.6826
+        ],
+        "doorFractions": [
+          0.2063,
+          0.3926,
+          0.6325
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.442,
+        "groundPassage": true,
+        "securityBars": true,
+        "activeRange": [
+          0.16,
+          0.85
+        ],
+        "completionPolicy": "Explicit per-floor source-audited opening schedule; no uniform row generation.",
+        "stairwellPortal": {
+          "fraction": 0.777,
+          "width": 3.0,
+          "clearHeight": 2.9,
+          "floors": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "representation": "actual recessed internal stairwell, no dark placeholder face",
+          "sourcePolicy": "User confirms all four stair portals open directly to gallery."
+        },
+        "sourceStairSideZh": "原片右侧",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "boxue-f1-1",
+                "type": "door+transom",
+                "fraction": 0.2063,
+                "width": 0.845,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  420,
+                  1166,
+                  494,
+                  1406
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-2",
+                "type": "wide-window",
+                "fraction": 0.2691,
+                "width": 1.414,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  540,
+                  1153,
+                  664,
+                  1308
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-3",
+                "type": "narrow-window",
+                "fraction": 0.3398,
+                "width": 0.856,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  728,
+                  1154,
+                  803,
+                  1308
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-4",
+                "type": "door+transom",
+                "fraction": 0.3926,
+                "width": 0.821,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  852,
+                  1161,
+                  924,
+                  1406
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-5",
+                "type": "through-passage",
+                "fraction": 0.5143,
+                "width": 4.277,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  982,
+                  1145,
+                  1357,
+                  1404
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-6",
+                "type": "door+transom",
+                "fraction": 0.6325,
+                "width": 0.821,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1407,
+                  1157,
+                  1479,
+                  1401
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-7",
+                "type": "narrow-window",
+                "fraction": 0.6826,
+                "width": 0.832,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1522,
+                  1146,
+                  1595,
+                  1298
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f1-8",
+                "type": "internal-stair-bay",
+                "fraction": 0.7763,
+                "width": 3.001,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1644,
+                  1129,
+                  1907,
+                  1402
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "boxue-f2-1",
+                "type": "door+transom",
+                "fraction": 0.207,
+                "width": 0.845,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  420,
+                  868,
+                  494,
+                  1059
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-2",
+                "type": "wide-window",
+                "fraction": 0.2691,
+                "width": 1.382,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  540,
+                  857,
+                  661,
+                  1003
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-3",
+                "type": "narrow-window",
+                "fraction": 0.3407,
+                "width": 0.845,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  729,
+                  856,
+                  803,
+                  1002
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-4",
+                "type": "door+transom",
+                "fraction": 0.3936,
+                "width": 0.834,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  852,
+                  866,
+                  925,
+                  1059
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-5",
+                "type": "door+transom",
+                "fraction": 0.4572,
+                "width": 0.879,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  997,
+                  869,
+                  1074,
+                  1059
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-6",
+                "type": "wide-window",
+                "fraction": 0.5549,
+                "width": 1.416,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1199,
+                  854,
+                  1323,
+                  1003
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-7",
+                "type": "door+transom",
+                "fraction": 0.6333,
+                "width": 0.834,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1406,
+                  866,
+                  1479,
+                  1057
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-8",
+                "type": "narrow-window",
+                "fraction": 0.6829,
+                "width": 0.8,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1522,
+                  853,
+                  1592,
+                  998
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f2-9",
+                "type": "internal-stair-bay",
+                "fraction": 0.7776,
+                "width": 2.968,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1646,
+                  845,
+                  1906,
+                  1054
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "boxue-f3-1",
+                "type": "door+transom",
+                "fraction": 0.2072,
+                "width": 0.823,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  420,
+                  574,
+                  492,
+                  718
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-2",
+                "type": "wide-window",
+                "fraction": 0.2698,
+                "width": 1.383,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  540,
+                  560,
+                  661,
+                  691
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-3",
+                "type": "narrow-window",
+                "fraction": 0.3408,
+                "width": 0.834,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  728,
+                  560,
+                  801,
+                  690
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-4",
+                "type": "door+transom",
+                "fraction": 0.3942,
+                "width": 0.823,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  852,
+                  575,
+                  924,
+                  718
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-5",
+                "type": "door+transom",
+                "fraction": 0.4579,
+                "width": 0.869,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  997,
+                  574,
+                  1073,
+                  718
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-6",
+                "type": "wide-window",
+                "fraction": 0.5558,
+                "width": 1.418,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1199,
+                  562,
+                  1323,
+                  692
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-7",
+                "type": "door+transom",
+                "fraction": 0.6341,
+                "width": 0.823,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1406,
+                  576,
+                  1478,
+                  718
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-8",
+                "type": "narrow-window",
+                "fraction": 0.6833,
+                "width": 0.789,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1521,
+                  563,
+                  1590,
+                  692
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f3-9",
+                "type": "internal-stair-bay",
+                "fraction": 0.7785,
+                "width": 2.937,
+                "sourceVisibility": "user-confirmed-open-stair",
+                "sourceBounds": [
+                  1647,
+                  575,
+                  1904,
+                  714
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false,
+                "sourceAppearanceInterpretation": "Former opaque interpretation superseded by user confirmation: open stair bay"
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "boxue-f4-1",
+                "type": "door+transom",
+                "fraction": 0.2082,
+                "width": 0.823,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  421,
+                  261,
+                  493,
+                  376
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-2",
+                "type": "wide-window",
+                "fraction": 0.27,
+                "width": 1.407,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  538,
+                  261,
+                  661,
+                  375
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-3",
+                "type": "wide-window",
+                "fraction": 0.3612,
+                "width": 1.373,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  750,
+                  265,
+                  870,
+                  377
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-4",
+                "type": "door+transom",
+                "fraction": 0.4589,
+                "width": 0.858,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  998,
+                  268,
+                  1073,
+                  379
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-5",
+                "type": "wide-window",
+                "fraction": 0.5571,
+                "width": 1.418,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1200,
+                  271,
+                  1324,
+                  380
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-6",
+                "type": "door+transom",
+                "fraction": 0.6353,
+                "width": 0.834,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1406,
+                  272,
+                  1479,
+                  380
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-7",
+                "type": "narrow-window",
+                "fraction": 0.6849,
+                "width": 0.778,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1523,
+                  273,
+                  1591,
+                  380
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false
+              },
+              {
+                "id": "boxue-f4-8",
+                "type": "internal-stair-bay",
+                "fraction": 0.7798,
+                "width": 2.928,
+                "sourceVisibility": "user-confirmed-open-stair",
+                "sourceBounds": [
+                  1648,
+                  283,
+                  1904,
+                  382
+                ],
+                "sourceScene": "9461803bf8443b52",
+                "inferred": false,
+                "sourceAppearanceInterpretation": "Former opaque interpretation superseded by user confirmation: open stair bay"
+              }
+            ],
+            "sourceConfidence": "high-visible-types"
+          }
+        ]
+      }
+    },
+    {
+      "entityId": "boxue",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:9461803bf8443b52",
+        "panorama:2183f449afbb737d"
+      ],
+      "id": "boxue-court-north",
+      "partId": "boxue-north-wing",
+      "edgeIndex": 2,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.1755,
+          0.513,
+          0.8375
+        ],
+        "doorFractions": [
+          0.029449874793287804,
+          0.32155012520671217,
+          0.3804498747932878,
+          0.6455501252067123,
+          0.7044498747932878,
+          0.9705501252067122
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.442,
+        "groundPassage": false,
+        "securityBars": true,
+        "activeRange": [
+          0,
+          1
+        ],
+        "completionPolicy": "Complete physical classroom intervals from unchanged exterior windows, including the main-side room wall inside the local junction.",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "boxue-court-north-f1-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.029449874793287804,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067123,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f1-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067122,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "boxue-court-north-f2-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.029449874793287804,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067123,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f2-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067122,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "boxue-court-north-f3-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.029449874793287804,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067123,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f3-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067122,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "boxue-court-north-f4-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.029449874793287804,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.14485041583125852,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067123,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932878,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-north-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-north-f4-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067122,
+                "width": 0.82,
+                "roomGroup": "boxue-north-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          }
+        ],
+        "courtyardVisibleRange": [
+          0.14485041583125852,
+          1
+        ]
+      }
+    },
+    {
+      "entityId": "boxue",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:9461803bf8443b52",
+        "panorama:2183f449afbb737d"
+      ],
+      "id": "boxue-court-south",
+      "partId": "boxue-south-wing",
+      "edgeIndex": 0,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.1755,
+          0.513,
+          0.8375
+        ],
+        "doorFractions": [
+          0.030089875419915566,
+          0.3209101245800844,
+          0.38108987541991557,
+          0.6449101245800845,
+          0.7050898754199156,
+          0.9699101245800844
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.442,
+        "groundPassage": false,
+        "securityBars": true,
+        "activeRange": [
+          0,
+          1
+        ],
+        "completionPolicy": "Complete physical classroom intervals from unchanged exterior windows, including the main-side room wall inside the local junction.",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "boxue-court-south-f1-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.030089875419915566,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f1-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f1-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "boxue-court-south-f2-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.030089875419915566,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f2-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f2-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "boxue-court-south-f3-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.030089875419915566,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f3-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f3-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "boxue-court-south-f4-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.030089875419915566,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior7-9",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior4-6",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "boxue-south-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "boxue-court-south-f4-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "boxue-south-wing-f4-exterior1-3",
+                "externalFacadeId": "boxue-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623281
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          }
+        ],
+        "courtyardVisibleRange": [
+          0,
+          0.8964482573623281
+        ]
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:48fdd1c6f6be0134",
+        "panorama:f236a54471ba06e5:r"
+      ],
+      "id": "lizhi-main-axis-entry",
+      "partId": "lizhi-east-cross-wing",
+      "edgeIndex": 1,
+      "type": "screened-entry",
+      "display": {
+        "entryFraction": 0.5,
+        "topWindowFractions": [
+          0.16,
+          0.37,
+          0.63,
+          0.84
+        ],
+        "topWindowWidth": 2.9,
+        "groundWindowFractions": [
+          0.14,
+          0.25,
+          0.75,
+          0.86
+        ],
+        "groundWindowWidth": 0.68,
+        "screenRange": [
+          0.075,
+          0.925
+        ],
+        "screenBottomY": 4.8,
+        "screenTopY": 11.0,
+        "sloganPanels": 8,
+        "nameZh": "励 志 楼",
+        "nameBandY": 4.48,
+        "screenHeightBasisZh": "按具名正面全景中格栅相对整栋立面高度校正，比例仍含透视估计。"
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:48fdd1c6f6be0134",
+        "panorama:63922959c3819dc9"
+      ],
+      "id": "lizhi-court-main",
+      "partId": "lizhi-east-cross-wing",
+      "edgeIndex": 3,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.2694,
+          0.343,
+          0.6787
+        ],
+        "doorFractions": [
+          0.2026,
+          0.3938,
+          0.6303
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.54175,
+        "groundPassage": true,
+        "securityBars": true,
+        "activeRange": [
+          0.16,
+          0.85
+        ],
+        "completionPolicy": "Explicit per-floor source-audited opening schedule; no uniform row generation.",
+        "stairwellPortal": {
+          "fraction": 0.777,
+          "width": 3.0,
+          "clearHeight": 2.9,
+          "floors": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "representation": "actual recessed internal stairwell, no dark placeholder face",
+          "sourcePolicy": "User confirms all four stair portals open directly to gallery."
+        },
+        "sourceStairSideZh": "原片左侧",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "lizhi-f1-1",
+                "type": "door+transom",
+                "fraction": 0.2026,
+                "width": 0.91,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1564,
+                  1173,
+                  1626,
+                  1362
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-2",
+                "type": "wide-window",
+                "fraction": 0.2694,
+                "width": 1.431,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1437,
+                  1161,
+                  1530,
+                  1290
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-3",
+                "type": "narrow-window",
+                "fraction": 0.343,
+                "width": 0.867,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1323,
+                  1157,
+                  1383,
+                  1288
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-4",
+                "type": "door+transom",
+                "fraction": 0.3938,
+                "width": 0.827,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1228,
+                  1163,
+                  1288,
+                  1361
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-5",
+                "type": "through-passage",
+                "fraction": 0.5172,
+                "width": 4.238,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  836,
+                  1145,
+                  1180,
+                  1360
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-6",
+                "type": "door+transom",
+                "fraction": 0.6303,
+                "width": 0.74,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  720,
+                  1149,
+                  783,
+                  1358
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-7",
+                "type": "narrow-window",
+                "fraction": 0.6787,
+                "width": 0.754,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  597,
+                  1137,
+                  669,
+                  1280
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f1-8",
+                "type": "internal-stair-bay",
+                "fraction": 0.7769,
+                "width": 3.063,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  210,
+                  1107,
+                  534,
+                  1360
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "lizhi-f2-1",
+                "type": "door+transom",
+                "fraction": 0.2021,
+                "width": 0.91,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1564,
+                  939,
+                  1626,
+                  1091
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-2",
+                "type": "wide-window",
+                "fraction": 0.2647,
+                "width": 1.425,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1445,
+                  919,
+                  1537,
+                  1048
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-3",
+                "type": "narrow-window",
+                "fraction": 0.337,
+                "width": 0.845,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1335,
+                  912,
+                  1393,
+                  1048
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-4",
+                "type": "door+transom",
+                "fraction": 0.39,
+                "width": 0.874,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1234,
+                  917,
+                  1297,
+                  1081
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-5",
+                "type": "door+transom",
+                "fraction": 0.4539,
+                "width": 0.91,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1105,
+                  901,
+                  1176,
+                  1076
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-6",
+                "type": "wide-window",
+                "fraction": 0.5552,
+                "width": 1.369,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  869,
+                  872,
+                  984,
+                  1039
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-7",
+                "type": "door+transom",
+                "fraction": 0.6291,
+                "width": 0.785,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  721,
+                  875,
+                  792,
+                  1068
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-8",
+                "type": "narrow-window",
+                "fraction": 0.6779,
+                "width": 0.749,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  602,
+                  850,
+                  673,
+                  1033
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f2-9",
+                "type": "internal-stair-bay",
+                "fraction": 0.7774,
+                "width": 3.171,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  208,
+                  795,
+                  542,
+                  1043
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "lizhi-f3-1",
+                "type": "door+transom",
+                "fraction": 0.1995,
+                "width": 0.869,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1572,
+                  698,
+                  1625,
+                  811
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-2",
+                "type": "wide-window",
+                "fraction": 0.2636,
+                "width": 1.383,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1448,
+                  676,
+                  1537,
+                  799
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-3",
+                "type": "narrow-window",
+                "fraction": 0.3353,
+                "width": 0.789,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1340,
+                  663,
+                  1394,
+                  791
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-4",
+                "type": "door+transom",
+                "fraction": 0.3896,
+                "width": 0.878,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1235,
+                  661,
+                  1298,
+                  787
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-5",
+                "type": "door+transom",
+                "fraction": 0.4542,
+                "width": 0.907,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1106,
+                  638,
+                  1175,
+                  775
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-6",
+                "type": "wide-window",
+                "fraction": 0.5554,
+                "width": 1.351,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  871,
+                  595,
+                  984,
+                  751
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-7",
+                "type": "door+transom",
+                "fraction": 0.6291,
+                "width": 0.756,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  725,
+                  594,
+                  793,
+                  731
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-8",
+                "type": "narrow-window",
+                "fraction": 0.6772,
+                "width": 0.742,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  607,
+                  561,
+                  677,
+                  723
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f3-9",
+                "type": "internal-stair-bay",
+                "fraction": 0.7775,
+                "width": 3.188,
+                "sourceVisibility": "user-confirmed-open-stair",
+                "sourceBounds": [
+                  212,
+                  516,
+                  546,
+                  693
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false,
+                "sourceAppearanceInterpretation": "Former opaque interpretation superseded by user confirmation: open stair bay"
+              }
+            ],
+            "sourceConfidence": "high"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "lizhi-f4-1",
+                "type": "door+transom",
+                "fraction": 0.1988,
+                "width": 0.91,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  1570,
+                  466,
+                  1628,
+                  552
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-2",
+                "type": "wide-window",
+                "fraction": 0.2634,
+                "width": 1.418,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  1447,
+                  445,
+                  1538,
+                  536
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-3",
+                "type": "narrow-window",
+                "fraction": 0.3353,
+                "width": 0.792,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  1340,
+                  429,
+                  1394,
+                  522
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f4-4",
+                "type": "door+transom",
+                "fraction": 0.3895,
+                "width": 0.867,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  1236,
+                  411,
+                  1298,
+                  508
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-5",
+                "type": "door+transom",
+                "fraction": 0.4543,
+                "width": 0.896,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  1107,
+                  390,
+                  1175,
+                  488
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-6",
+                "type": "wide-window",
+                "fraction": 0.5561,
+                "width": 1.354,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  871,
+                  346,
+                  984,
+                  456
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-7",
+                "type": "door+transom",
+                "fraction": 0.63,
+                "width": 0.758,
+                "sourceVisibility": "partly-banner-hidden",
+                "sourceBounds": [
+                  725,
+                  324,
+                  793,
+                  430
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-f4-8",
+                "type": "narrow-window",
+                "fraction": 0.6779,
+                "width": 0.723,
+                "sourceVisibility": "observed",
+                "sourceBounds": [
+                  609,
+                  285,
+                  677,
+                  413
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false
+              },
+              {
+                "id": "lizhi-f4-9",
+                "type": "internal-stair-bay",
+                "fraction": 0.7788,
+                "width": 3.228,
+                "sourceVisibility": "user-confirmed-open-stair",
+                "sourceBounds": [
+                  211,
+                  222,
+                  548,
+                  390
+                ],
+                "sourceScene": "48fdd1c6f6be0134",
+                "inferred": false,
+                "sourceAppearanceInterpretation": "Former opaque interpretation superseded by user confirmation: open stair bay"
+              }
+            ],
+            "sourceConfidence": "partial-banner-obscured; classification follows visible upper frames; symmetric architecture is user-confirmed"
+          }
+        ]
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:48fdd1c6f6be0134",
+        "panorama:63922959c3819dc9"
+      ],
+      "id": "lizhi-court-north",
+      "partId": "lizhi-north-wing",
+      "edgeIndex": 2,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.1755,
+          0.513,
+          0.8375
+        ],
+        "doorFractions": [
+          0.02944987479328781,
+          0.32155012520671217,
+          0.3804498747932878,
+          0.6455501252067122,
+          0.7044498747932879,
+          0.9705501252067121
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.54175,
+        "groundPassage": false,
+        "securityBars": true,
+        "activeRange": [
+          0,
+          1
+        ],
+        "completionPolicy": "Complete physical classroom intervals from unchanged exterior windows, including the main-side room wall inside the local junction.",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "lizhi-court-north-f1-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.02944987479328781,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067122,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932879,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f1-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067121,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "lizhi-court-north-f2-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.02944987479328781,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067122,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932879,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f2-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067121,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "lizhi-court-north-f3-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.02944987479328781,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067122,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932879,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f3-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067121,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "lizhi-court-north-f4-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.02944987479328781,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.32155012520671217,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.1448504158312584,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0,
+                  0.351
+                ]
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.3804498747932878,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6455501252067122,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7044498747932879,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-north-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-north-f4-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9705501252067121,
+                "width": 0.82,
+                "roomGroup": "lizhi-north-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-north-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          }
+        ],
+        "courtyardVisibleRange": [
+          0.1448504158312584,
+          1
+        ]
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "confidence": "source-visible-pattern-with-estimated-dimensions",
+      "sourceIds": [
+        "panorama:48fdd1c6f6be0134",
+        "panorama:63922959c3819dc9"
+      ],
+      "id": "lizhi-court-south",
+      "partId": "lizhi-south-wing",
+      "edgeIndex": 0,
+      "type": "courtyard-classrooms",
+      "display": {
+        "windowFractions": [
+          0.1755,
+          0.513,
+          0.8375
+        ],
+        "doorFractions": [
+          0.03008987541991557,
+          0.3209101245800844,
+          0.38108987541991557,
+          0.6449101245800845,
+          0.7050898754199156,
+          0.9699101245800844
+        ],
+        "windowWidth": 1.75,
+        "windowHeight": 1.75,
+        "doorWidth": 0.82,
+        "doorHeight": 2.24,
+        "floors": 4,
+        "floorHeight": 3.54175,
+        "groundPassage": false,
+        "securityBars": true,
+        "activeRange": [
+          0,
+          1
+        ],
+        "completionPolicy": "Complete physical classroom intervals from unchanged exterior windows, including the main-side room wall inside the local junction.",
+        "rows": [
+          {
+            "floorIndex": 0,
+            "openings": [
+              {
+                "id": "lizhi-court-south-f1-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.03008987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f1-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f1-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 1,
+            "openings": [
+              {
+                "id": "lizhi-court-south-f2-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.03008987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f2-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f2-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 2,
+            "openings": [
+              {
+                "id": "lizhi-court-south-f3-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.03008987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f3-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f3-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          },
+          {
+            "floorIndex": 3,
+            "openings": [
+              {
+                "id": "lizhi-court-south-f4-outer-group3-opening1",
+                "type": "door+transom",
+                "fraction": 0.03008987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group3-opening2",
+                "type": "wide-window",
+                "fraction": 0.1755,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group3-opening3",
+                "type": "door+transom",
+                "fraction": 0.3209101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior7-9",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  6,
+                  7,
+                  8
+                ],
+                "roomInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "roomExposedInnerFractionRange": [
+                  0,
+                  0.351
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group2-opening1",
+                "type": "door+transom",
+                "fraction": 0.38108987541991557,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group2-opening2",
+                "type": "wide-window",
+                "fraction": 0.513,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group2-opening3",
+                "type": "door+transom",
+                "fraction": 0.6449101245800845,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior4-6",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  3,
+                  4,
+                  5
+                ],
+                "roomInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.351,
+                  0.675
+                ],
+                "sourceVisibility": "user-confirmed-exterior-three-window-classroom-adaptation",
+                "inferred": true
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group1-opening1",
+                "type": "door+transom",
+                "fraction": 0.7050898754199156,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group1-opening2",
+                "type": "wide-window",
+                "fraction": 0.8375,
+                "width": 1.88,
+                "roomGroup": "lizhi-south-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              },
+              {
+                "id": "lizhi-court-south-f4-outer-group1-opening3",
+                "type": "door+transom",
+                "fraction": 0.9699101245800844,
+                "width": 0.82,
+                "roomGroup": "lizhi-south-wing-f4-exterior1-3",
+                "externalFacadeId": "lizhi-south-outer",
+                "externalBayIndices": [
+                  0,
+                  1,
+                  2
+                ],
+                "roomInnerFractionRange": [
+                  0.675,
+                  1
+                ],
+                "roomExposedInnerFractionRange": [
+                  0.675,
+                  0.8964482573623279
+                ],
+                "sourceVisibility": "user-confirmed-full-inner-classroom-span-including-recessed-wall",
+                "inferred": true,
+                "roomOpeningLayoutFractionRange": [
+                  0.675,
+                  1
+                ]
+              }
+            ],
+            "roomGroups": 3,
+            "sourceConfidence": "user-confirmed-three-exterior-bays-per-room; inner-types-source-supported; positions-derived-from-room-bounds"
+          }
+        ],
+        "courtyardVisibleRange": [
+          0,
+          0.8964482573623279
+        ]
+      }
+    }
+  ],
+  "roomLayoutReview": {
+    "main": "reference/spatial-layout/teaching-room-layout-review/main/opening-audit.json",
+    "sides": "reference/spatial-layout/teaching-room-layout-review/sides/side-wall-source-audit.json",
+    "policyZh": "逐层显式开口；侧翼按三组门窗门组织，主横翼区分窄窗/宽窗/门/穿堂/楼梯，不将估计重复格当实测。",
+    "physicalRoomCorrespondence": "src/data/classroom-junctions.json"
+  }
+}

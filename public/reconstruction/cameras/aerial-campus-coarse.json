@@ -1,0 +1,3406 @@
+[
+  {
+    "image": "aerial_f0000600.jpg",
+    "seconds": 24.0,
+    "shotId": "aerial-shot-006",
+    "sourceSegmentId": "aerial-006",
+    "cameraPathGroup": "aerial-shot-006",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9904312620247964,
+        0.0013117492574902592,
+        0.13800070477303705,
+        -1.0990262865107132
+      ],
+      [
+        0.10638235948427313,
+        0.6442472257278902,
+        0.757382535930474,
+        -1.5012115463512203
+      ],
+      [
+        -0.08791307521937985,
+        0.7648161814814083,
+        -0.6382221398147119,
+        0.9117235923538926
+      ]
+    ],
+    "center": [
+      -0.848655140807463,
+      0.2712920644121264,
+      1.8705399920778247
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0000650.jpg",
+    "seconds": 26.0,
+    "shotId": "aerial-shot-006",
+    "sourceSegmentId": "aerial-006",
+    "cameraPathGroup": "aerial-shot-006",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.990169035652507,
+        -0.002578087708255093,
+        0.13985218732202137,
+        -1.0894815202996224
+      ],
+      [
+        0.11296225989372397,
+        0.5749071662952374,
+        0.8103834141824986,
+        -1.3890380335352108
+      ],
+      [
+        -0.08249126423257175,
+        0.8182145828608465,
+        -0.5689640478265423,
+        0.8584387997194182
+      ]
+    ],
+    "center": [
+      -0.8510482891146856,
+      0.09337199639619254,
+      1.766440572006149
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0000700.jpg",
+    "seconds": 28.0,
+    "shotId": "aerial-shot-007",
+    "sourceSegmentId": "aerial-007",
+    "cameraPathGroup": "aerial-shot-007",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9930020809506336,
+        -0.01769953108115399,
+        -0.11676298140771552,
+        1.1470193785834408
+      ],
+      [
+        -0.027968930552380207,
+        0.9253314733295773,
+        -0.37812617390160896,
+        -6.868642661677635
+      ],
+      [
+        0.11473711758392482,
+        0.37874581326428014,
+        0.9183610416297676,
+        7.1500397049578694
+      ]
+    ],
+    "center": [
+      -2.1514761657751196,
+      3.6680253361203174,
+      -9.029602078321005
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0000750.jpg",
+    "seconds": 30.0,
+    "shotId": "aerial-shot-007",
+    "sourceSegmentId": "aerial-007",
+    "cameraPathGroup": "aerial-shot-007",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9929846660274131,
+        -0.018315210522415554,
+        -0.11681612088212143,
+        1.1434384078663455
+      ],
+      [
+        -0.01709426076283857,
+        0.9553168025239271,
+        -0.29508912732330894,
+        -5.756416548917389
+      ],
+      [
+        0.11700102257415909,
+        0.295015863775119,
+        0.9483018511200015,
+        7.325247126521411
+      ]
+    ],
+    "center": [
+      -2.090879895516219,
+      3.3590796582701445,
+      -8.511629306646636
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0000800.jpg",
+    "seconds": 32.0,
+    "shotId": "aerial-shot-007",
+    "sourceSegmentId": "aerial-007",
+    "cameraPathGroup": "aerial-shot-007",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9927965481618453,
+        -0.01936944886225448,
+        -0.11823636669272822,
+        1.1341913873392018
+      ],
+      [
+        -0.004465335296927892,
+        0.9801783774666387,
+        -0.198066678488719,
+        -4.5437463588937765
+      ],
+      [
+        0.11972917246273271,
+        0.19716787973105582,
+        0.9730312186480705,
+        7.387270984783734
+      ]
+    ],
+    "center": [
+      -2.0307824870680227,
+      3.019118038688968,
+      -7.953907369235777
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0000850.jpg",
+    "seconds": 34.0,
+    "shotId": "aerial-shot-007",
+    "sourceSegmentId": "aerial-007",
+    "cameraPathGroup": "aerial-shot-007",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9929416949147666,
+        -0.014541094729614307,
+        -0.1177087382646466,
+        1.1022784646205255
+      ],
+      [
+        0.003165739764164996,
+        0.9953516297420221,
+        -0.09625544795826446,
+        -3.3982895527817014
+      ],
+      [
+        0.11856124405359571,
+        0.09520341240714514,
+        0.9883721675940186,
+        7.294715383171581
+      ]
+    ],
+    "center": [
+      -1.9486106774066883,
+      2.7040395832521846,
+      -7.407249731154846
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0000900.jpg",
+    "seconds": 36.0,
+    "shotId": "aerial-shot-007",
+    "sourceSegmentId": "aerial-007",
+    "cameraPathGroup": "aerial-shot-007",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9929426914511063,
+        -0.012222471975317567,
+        -0.11796364979367906,
+        1.0740329134503042
+      ],
+      [
+        0.011104198282924629,
+        0.9998870089386169,
+        -0.010132429929668575,
+        -2.4561956364896553
+      ],
+      [
+        0.11807416429654148,
+        0.008751030487818364,
+        0.992966218554828,
+        7.009486174638854
+      ]
+    ],
+    "center": [
+      -1.8668182706378265,
+      2.407705218304733,
+      -6.858373368554643
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0000950.jpg",
+    "seconds": 38.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9450296832410934,
+        -0.23135992499801072,
+        0.23106597087878095,
+        0.1995729633404584
+      ],
+      [
+        0.26211600033868065,
+        0.9584772254546443,
+        -0.11232368695524436,
+        -0.02318435342348504
+      ],
+      [
+        -0.19548427087541226,
+        0.16671530640490645,
+        0.9664325669443402,
+        2.3516828826218177
+      ]
+    ],
+    "center": [
+      0.27719162930019625,
+      -0.32366667177008895,
+      -2.3214615974828865
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001000.jpg",
+    "seconds": 40.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.8712635191660596,
+        -0.3115973743531587,
+        0.3792188767276635,
+        -0.39590121352536234
+      ],
+      [
+        0.3645094472484941,
+        0.9281914250345761,
+        -0.07478998167455536,
+        -0.10466761467547935
+      ],
+      [
+        -0.3286833476721489,
+        0.20339064577433363,
+        0.9222795141249365,
+        2.400570425875074
+      ]
+    ],
+    "center": [
+      1.1721141428077735,
+      -0.5144637653626275,
+      -2.0716918014940466
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001050.jpg",
+    "seconds": 42.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.7179001303078616,
+        -0.4065955819170753,
+        0.5650658684343536,
+        -0.990835496063633
+      ],
+      [
+        0.4884175031938271,
+        0.8725791405287673,
+        0.007347522574687321,
+        -0.28976865887001946
+      ],
+      [
+        -0.4960521600374936,
+        0.2707132731869506,
+        0.8250130776191031,
+        2.60579242509945
+      ]
+    ],
+    "center": [
+      2.1454579776867764,
+      -0.8554458444415456,
+      -1.587796426446579
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001100.jpg",
+    "seconds": 44.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.512130645262822,
+        -0.4775807668471221,
+        0.7138899168081874,
+        -1.5952186751330395
+      ],
+      [
+        0.5845280556876032,
+        0.8027877937140571,
+        0.11772302399185504,
+        -0.59737246918543
+      ],
+      [
+        -0.6293243633427488,
+        0.356999116807635,
+        0.69029158788284,
+        2.973542742918399
+      ]
+    ],
+    "center": [
+      3.0374642309250213,
+      -1.343834564607617,
+      -0.8434765208430557
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001150.jpg",
+    "seconds": 46.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.2300840583637358,
+        -0.5207246899898542,
+        0.8221357085796988,
+        -1.9275942916470483
+      ],
+      [
+        0.6495191229386325,
+        0.7112725661891603,
+        0.2687308049400294,
+        -1.046795709655248
+      ],
+      [
+        -0.7246973402903469,
+        0.47216219016526156,
+        0.5018731225662922,
+        3.515598730718375
+      ]
+    ],
+    "center": [
+      3.67116759841185,
+      -1.919121665700032,
+      0.10166583980512822
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001200.jpg",
+    "seconds": 48.0,
+    "shotId": "aerial-shot-008",
+    "sourceSegmentId": "aerial-008",
+    "cameraPathGroup": "aerial-shot-008",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.12463652193541086,
+        -0.5046397812051658,
+        0.8542859173748837,
+        -1.8651323144783714
+      ],
+      [
+        0.6530081239471958,
+        0.60652273702879,
+        0.45355325985607153,
+        -1.5755902566482354
+      ],
+      [
+        -0.7470248506300229,
+        0.6143849450404101,
+        0.25393899237589423,
+        4.212804984233506
+      ]
+    ],
+    "center": [
+      3.943479647057868,
+      -2.5738726069031346,
+      1.2381749146275638
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001250.jpg",
+    "seconds": 50.0,
+    "shotId": "aerial-shot-009",
+    "sourceSegmentId": "aerial-009",
+    "cameraPathGroup": "aerial-shot-009",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9842538850540752,
+        0.14157959817057236,
+        -0.1058277238620337,
+        -4.015960675246827
+      ],
+      [
+        -0.04151036924362679,
+        0.3968261405570286,
+        0.9169546899470394,
+        -1.2236539720130468
+      ],
+      [
+        0.17181728376742939,
+        0.906909163892654,
+        -0.3847006491368452,
+        1.3081406706543763
+      ]
+    ],
+    "center": [
+      -4.2282804018583064,
+      -0.13220878011565418,
+      1.2002778362919257
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001300.jpg",
+    "seconds": 52.0,
+    "shotId": "aerial-shot-009",
+    "sourceSegmentId": "aerial-009",
+    "cameraPathGroup": "aerial-shot-009",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9183723980063401,
+        0.2555201545034752,
+        -0.30216152836290294,
+        -4.147133078816473
+      ],
+      [
+        -0.17340450413292827,
+        0.4265061975726756,
+        0.8877067879533823,
+        -1.7298086326651034
+      ],
+      [
+        0.35570074012644187,
+        0.8676415815730699,
+        -0.34738317374173966,
+        2.2375512054496047
+      ]
+    ],
+    "center": [
+      -4.904467778485487,
+      -0.1439422792549836,
+      1.0597464348163732
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001350.jpg",
+    "seconds": 54.0,
+    "shotId": "aerial-shot-009",
+    "sourceSegmentId": "aerial-009",
+    "cameraPathGroup": "aerial-shot-009",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.8037028401265736,
+        0.35307068512627904,
+        -0.47896016126285434,
+        -4.088210844975171
+      ],
+      [
+        -0.2901732836921186,
+        0.47017313455469323,
+        0.8335086616072731,
+        -2.2715737849953745
+      ],
+      [
+        0.5194816745601454,
+        0.8088747213552134,
+        -0.27542780351430207,
+        3.1552735826483405
+      ]
+    ],
+    "center": [
+      -5.583963495893395,
+      -0.040760669124530136,
+      0.8043363720433385
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001500.jpg",
+    "seconds": 60.0,
+    "shotId": "aerial-shot-011",
+    "sourceSegmentId": "aerial-011",
+    "cameraPathGroup": "aerial-shot-011",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9400272059646602,
+        0.20578973108481236,
+        -0.27202837834740035,
+        -0.563452503924529
+      ],
+      [
+        -0.17950175949327007,
+        0.3796951985640874,
+        0.9075299854694603,
+        -0.4772914068396458
+      ],
+      [
+        0.29004822079284676,
+        0.9019324491154641,
+        -0.31998419780902543,
+        1.361657145583374
+      ]
+    ],
+    "center": [
+      -1.0102815626830244,
+      -0.9309447694169788,
+      0.7155899620159323
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001550.jpg",
+    "seconds": 62.0,
+    "shotId": "aerial-shot-011",
+    "sourceSegmentId": "aerial-011",
+    "cameraPathGroup": "aerial-shot-011",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.892362786263456,
+        0.25883544603353825,
+        -0.3697199880568289,
+        -1.078319983728991
+      ],
+      [
+        -0.24958818201603747,
+        0.3995072715547159,
+        0.8820995858591228,
+        -0.5835344435255864
+      ],
+      [
+        0.3760244634196713,
+        0.8794305838731821,
+        -0.29190315356025653,
+        1.4819381534649518
+      ]
+    ],
+    "center": [
+      -1.6651409250450537,
+      -0.7910280482191497,
+      0.5486414598404128
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001600.jpg",
+    "seconds": 64.0,
+    "shotId": "aerial-shot-011",
+    "sourceSegmentId": "aerial-011",
+    "cameraPathGroup": "aerial-shot-011",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.7463030097307395,
+        0.3594998405238456,
+        -0.5601711187933287,
+        -1.4003024066510779
+      ],
+      [
+        -0.3851787516015968,
+        0.45310128712569,
+        0.8039505910935563,
+        -0.8647769862595777
+      ],
+      [
+        0.54283436422308,
+        0.8157567580280121,
+        -0.19967915452082652,
+        1.7887626910219465
+      ]
+    ],
+    "center": [
+      -2.349145478725016,
+      -0.5639551962824165,
+      0.2680076252664274
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001650.jpg",
+    "seconds": 66.0,
+    "shotId": "aerial-shot-011",
+    "sourceSegmentId": "aerial-011",
+    "cameraPathGroup": "aerial-shot-011",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.5294444329448846,
+        0.43803141343208224,
+        -0.7265102017661985,
+        -1.5829480752833962
+      ],
+      [
+        -0.5008995013136746,
+        0.5297605020481273,
+        0.684436629684172,
+        -1.2358291561790224
+      ],
+      [
+        0.6846811535359961,
+        0.7262797610538301,
+        -0.061069032055614425,
+        2.236478616290408
+      ]
+    ],
+    "center": [
+      -2.98838401299889,
+      -0.27623469801230494,
+      -0.16760159872901692
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001700.jpg",
+    "seconds": 68.0,
+    "shotId": "aerial-shot-012",
+    "sourceSegmentId": "aerial-012",
+    "cameraPathGroup": "aerial-shot-012",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.8121481514689646,
+        0.23912569151852386,
+        -0.5321975983798983,
+        -1.1607612593978796
+      ],
+      [
+        -0.5462822927864692,
+        0.6320144297643336,
+        -0.5496666418454211,
+        -1.1354733182060601
+      ],
+      [
+        0.2049171458260683,
+        0.7371408713573356,
+        0.6439194818617044,
+        -0.13370791603637944
+      ]
+    ],
+    "center": [
+      0.3498201879778353,
+      1.0937649302944799,
+      -1.155789028252426
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001800.jpg",
+    "seconds": 72.0,
+    "shotId": "aerial-shot-013",
+    "sourceSegmentId": "aerial-013",
+    "cameraPathGroup": "aerial-shot-013",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.016365565536176963,
+        -0.5016148449318125,
+        0.8649362494477352,
+        3.042791157344086
+      ],
+      [
+        0.7065542737683836,
+        0.6062782249653129,
+        0.36497639944596616,
+        -2.0610484731641123
+      ],
+      [
+        -0.7074695940351875,
+        0.6170974487687849,
+        0.34449602644841026,
+        2.055663598841328
+      ]
+    ],
+    "center": [
+      2.9603590970015046,
+      1.5073332620566084,
+      -2.5877542621823597
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001850.jpg",
+    "seconds": 74.0,
+    "shotId": "aerial-shot-013",
+    "sourceSegmentId": "aerial-013",
+    "cameraPathGroup": "aerial-shot-013",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.026557781594588548,
+        -0.4994932452837772,
+        0.8659106086384751,
+        3.078464337929308
+      ],
+      [
+        0.7074527964897043,
+        0.6025996311072171,
+        0.369302349475796,
+        -2.240501126533277
+      ],
+      [
+        -0.7062614423679598,
+        0.6223987327311377,
+        0.3373641838118009,
+        2.262600576960779
+      ]
+    ],
+    "center": [
+      3.2647935180246535,
+      1.4795575632098115,
+      -2.601572995434784
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0001900.jpg",
+    "seconds": 76.0,
+    "shotId": "aerial-shot-014",
+    "sourceSegmentId": "aerial-014",
+    "cameraPathGroup": "aerial-shot-014",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.5602842863320154,
+        0.4452458483758756,
+        -0.698453758665147,
+        -1.5222488030103454
+      ],
+      [
+        -0.5038753515110789,
+        0.4860549512679767,
+        0.7140449667125114,
+        0.2999366582479381
+      ],
+      [
+        0.6574124646133593,
+        0.7520018077451222,
+        -0.04798054313007816,
+        -0.18286468070121423
+      ]
+    ],
+    "center": [
+      -0.5815438746781574,
+      0.6695038323873683,
+      -1.2861626059399598
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0001950.jpg",
+    "seconds": 78.0,
+    "shotId": "aerial-shot-014",
+    "sourceSegmentId": "aerial-014",
+    "cameraPathGroup": "aerial-shot-014",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.7067072382786481,
+        0.3959139686555405,
+        -0.5863591124797038,
+        -0.7378643850912225
+      ],
+      [
+        -0.4432160174637446,
+        0.3982551134639959,
+        0.8030893016740775,
+        0.8518062689215139
+      ],
+      [
+        0.5514747874818431,
+        0.8274327731140455,
+        -0.10597435892071583,
+        -0.734511048097125
+      ]
+    ],
+    "center": [
+      0.26114440450248155,
+      0.5606531281622738,
+      -1.1945693450845276
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002000.jpg",
+    "seconds": 80.0,
+    "shotId": "aerial-shot-014",
+    "sourceSegmentId": "aerial-014",
+    "cameraPathGroup": "aerial-shot-014",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.8446381232330538,
+        0.3190864215077868,
+        -0.4298491553914004,
+        0.24681446191374226
+      ],
+      [
+        -0.32131370955723787,
+        0.34006374284240926,
+        0.8838066252606274,
+        1.2675879318174914
+      ],
+      [
+        0.4281868059993352,
+        0.8846131959299313,
+        -0.1847039597700093,
+        -1.1582986547382792
+      ]
+    ],
+    "center": [
+      1.1117304858255745,
+      0.5148304349052177,
+      -1.2281519723751442
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002050.jpg",
+    "seconds": 82.0,
+    "shotId": "aerial-shot-014",
+    "sourceSegmentId": "aerial-014",
+    "cameraPathGroup": "aerial-shot-014",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9490472611589218,
+        0.21417212253253087,
+        -0.23117006297671738,
+        1.4449662243529418
+      ],
+      [
+        -0.16293662456283936,
+        0.2944130424567092,
+        0.9416860500227516,
+        1.4447621412075764
+      ],
+      [
+        0.26974238165853215,
+        0.9313706364070614,
+        -0.24451540887209555,
+        -1.3351097021556404
+      ]
+    ],
+    "center": [
+      1.9668815751087263,
+      0.5086536720932624,
+      -1.352934315604965
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002100.jpg",
+    "seconds": 84.0,
+    "shotId": "aerial-shot-015",
+    "sourceSegmentId": "aerial-015",
+    "cameraPathGroup": "aerial-shot-015",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.2579029063542937,
+        0.4587940853771326,
+        -0.8502905845162398,
+        -1.6988903451143795
+      ],
+      [
+        -0.5703551005273217,
+        0.7826514508162707,
+        0.24930255882693075,
+        -2.0183994736045063
+      ],
+      [
+        0.7798596990462305,
+        0.4206717173261675,
+        0.4635236305145358,
+        3.3099556898107902
+      ]
+    ],
+    "center": [
+      -3.2943567252019457,
+      0.9667393740799326,
+      -2.4756009892551116
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0002150.jpg",
+    "seconds": 86.0,
+    "shotId": "aerial-shot-015",
+    "sourceSegmentId": "aerial-015",
+    "cameraPathGroup": "aerial-shot-015",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.2638894983445341,
+        0.45884861200163884,
+        -0.8484222321035911,
+        -1.6976279745301135
+      ],
+      [
+        -0.5693459231661693,
+        0.7841195766987865,
+        0.24698524087843468,
+        -1.4628479991661838
+      ],
+      [
+        0.7785933164608677,
+        0.4178689276578068,
+        0.46816450833075973,
+        2.7040398380449706
+      ]
+    ],
+    "center": [
+      -2.490227695308394,
+      0.7960677662213098,
+      -2.344938931274852
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002200.jpg",
+    "seconds": 88.0,
+    "shotId": "aerial-shot-015",
+    "sourceSegmentId": "aerial-015",
+    "cameraPathGroup": "aerial-shot-015",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.2662516715747947,
+        0.4590469111345522,
+        -0.8475765338666792,
+        -1.7019847642487096
+      ],
+      [
+        -0.5693891218423722,
+        0.7844071146218139,
+        0.24597053981778505,
+        -0.883514759461681
+      ],
+      [
+        0.7777570798849727,
+        0.41711079092791037,
+        0.47022602307857575,
+        2.030983203598043
+      ]
+    ],
+    "center": [
+      -1.6295189702744504,
+      0.6271811016074814,
+      -2.180264899621341
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002250.jpg",
+    "seconds": 90.0,
+    "shotId": "aerial-shot-015",
+    "sourceSegmentId": "aerial-015",
+    "cameraPathGroup": "aerial-shot-015",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.26770207171131655,
+        0.4613882354136538,
+        -0.8458466155416975,
+        -1.7132030887410625
+      ],
+      [
+        -0.5684457994132222,
+        0.7844545161118082,
+        0.24799291377225247,
+        -0.3045466415744643
+      ],
+      [
+        0.7779492103800429,
+        0.4144297387660106,
+        0.47227430344599974,
+        1.3701541432543278
+      ]
+    ],
+    "center": [
+      -0.7804005768538469,
+      0.46152211471117477,
+      -2.0206702189426924
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002300.jpg",
+    "seconds": 92.0,
+    "shotId": "aerial-shot-016",
+    "sourceSegmentId": "aerial-016",
+    "cameraPathGroup": "aerial-shot-016",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.5362528298106104,
+        0.38026560239155915,
+        -0.7535456019099955,
+        -2.5439801226325836
+      ],
+      [
+        -0.48323358818208484,
+        0.8702901504705235,
+        0.09529088753212935,
+        1.2867346218664313
+      ],
+      [
+        0.6920391620224826,
+        0.3130385369755269,
+        0.6504526674520152,
+        -0.6396990031888379
+      ]
+    ],
+    "center": [
+      2.4287066902197214,
+      0.04780610618819933,
+      -1.6235251939016293
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0002350.jpg",
+    "seconds": 94.0,
+    "shotId": "aerial-shot-016",
+    "sourceSegmentId": "aerial-016",
+    "cameraPathGroup": "aerial-shot-016",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.6403548247073985,
+        0.3329857233206749,
+        -0.6921460875700766,
+        -2.9801042494894254
+      ],
+      [
+        -0.43189838103846745,
+        0.9012805185978414,
+        0.03401786666381226,
+        1.244783447386615
+      ],
+      [
+        0.6351452486875014,
+        0.27715326961920017,
+        0.7209553233100363,
+        -0.6262036612140093
+      ]
+    ],
+    "center": [
+      2.843674370092131,
+      0.04398749023761206,
+      -1.6535475111451086
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002400.jpg",
+    "seconds": 96.0,
+    "shotId": "aerial-shot-016",
+    "sourceSegmentId": "aerial-016",
+    "cameraPathGroup": "aerial-shot-016",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.7556714066415775,
+        0.2672716314957766,
+        -0.5979352809309092,
+        -3.4956292000790725
+      ],
+      [
+        -0.3570783484948973,
+        0.9334543256194303,
+        -0.03403050129709037,
+        1.0656715525946974
+      ],
+      [
+        0.549049886823134,
+        0.2392256194055318,
+        0.8008216560505488,
+        -0.4308434436600712
+      ]
+    ],
+    "center": [
+      3.2586298167396843,
+      0.04259558862670869,
+      -1.7088659305763443
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002450.jpg",
+    "seconds": 98.0,
+    "shotId": "aerial-shot-016",
+    "sourceSegmentId": "aerial-016",
+    "cameraPathGroup": "aerial-shot-016",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.8444716472601657,
+        0.20090940658136652,
+        -0.49649073236146674,
+        -3.9925980506137435
+      ],
+      [
+        -0.27861703043682073,
+        0.9564671329947293,
+        -0.08685144703118401,
+        0.8403937127501842
+      ],
+      [
+        0.4574277946564574,
+        0.21167435803130713,
+        0.8636861575987912,
+        -0.16561346771535843
+      ]
+    ],
+    "center": [
+      3.6815400565961904,
+      0.03339766450574988,
+      -1.7662604605682288
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002500.jpg",
+    "seconds": 100.0,
+    "shotId": "aerial-shot-016",
+    "sourceSegmentId": "aerial-016",
+    "cameraPathGroup": "aerial-shot-016",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9040612345558983,
+        0.14418476816920775,
+        -0.4023481537192099,
+        -4.461364006551476
+      ],
+      [
+        -0.20884734060550372,
+        0.9703671963636186,
+        -0.12153309237989132,
+        0.6132706635424796
+      ],
+      [
+        0.37290222913690646,
+        0.19390269943815194,
+        0.9073839709049989,
+        0.11067993198579404
+      ]
+    ],
+    "center": [
+      4.120153405360172,
+      0.026701863023623734,
+      -1.8209180870839021
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002600.jpg",
+    "seconds": 104.0,
+    "shotId": "aerial-shot-017",
+    "sourceSegmentId": "aerial-017",
+    "cameraPathGroup": "aerial-shot-017",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.11326547740804815,
+        -0.5020053211241841,
+        0.8574156455246964,
+        -0.5528196168560442
+      ],
+      [
+        0.6410501746037013,
+        0.6962423189923883,
+        0.32295712855527053,
+        -4.739375761810124
+      ],
+      [
+        -0.7590952544102032,
+        0.5130665559234069,
+        0.40067081741100474,
+        5.893263860898615
+      ]
+    ],
+    "center": [
+      7.574341667239955,
+      -0.0014010105637010106,
+      -0.3566474725409945
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0002650.jpg",
+    "seconds": 106.0,
+    "shotId": "aerial-shot-017",
+    "sourceSegmentId": "aerial-017",
+    "cameraPathGroup": "aerial-shot-017",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.11791735181311225,
+        -0.5018301014439996,
+        0.8568909192108923,
+        -0.5949865368092887
+      ],
+      [
+        0.6406843956349653,
+        0.6977331601801469,
+        0.3204558352954192,
+        -4.345802078869365
+      ],
+      [
+        -0.7586955933253087,
+        0.5112093372286256,
+        0.4037895617757191,
+        5.389023405483658
+      ]
+    ],
+    "center": [
+      6.943075125301999,
+      -0.021291019544695367,
+      -0.27355520364207386
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002700.jpg",
+    "seconds": 108.0,
+    "shotId": "aerial-shot-017",
+    "sourceSegmentId": "aerial-017",
+    "cameraPathGroup": "aerial-shot-017",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.12087865692590205,
+        -0.5039748086588218,
+        0.8552179503127223,
+        -0.6104926134842665
+      ],
+      [
+        0.64040013281245,
+        0.6978667841695916,
+        0.32073294412421843,
+        -3.940732083175705
+      ],
+      [
+        -0.7584695248944328,
+        0.5089119214462328,
+        0.4071027339828571,
+        4.858834350512827
+      ]
+    ],
+    "center": [
+      6.282718657999382,
+      -0.03028559721703461,
+      -0.1920179034368097
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002750.jpg",
+    "seconds": 110.0,
+    "shotId": "aerial-shot-017",
+    "sourceSegmentId": "aerial-017",
+    "cameraPathGroup": "aerial-shot-017",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.12467472074361163,
+        -0.5024794511930288,
+        0.8555528125932701,
+        -0.6385868808974083
+      ],
+      [
+        0.6393024288408129,
+        0.700109630199562,
+        0.31802344281525846,
+        -3.544895809025598
+      ],
+      [
+        -0.7587810082531983,
+        0.5073075071695521,
+        0.4085223062253456,
+        4.3578634579488
+      ]
+    ],
+    "center": [
+      5.652540170196261,
+      -0.049837938936798665,
+      -0.10657965841175976
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002800.jpg",
+    "seconds": 112.0,
+    "shotId": "aerial-shot-017",
+    "sourceSegmentId": "aerial-017",
+    "cameraPathGroup": "aerial-shot-017",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.12353412670433972,
+        -0.502074183576989,
+        0.8559560933394286,
+        -0.6347309963912106
+      ],
+      [
+        0.638221920828152,
+        0.7006985740286323,
+        0.31889541879535604,
+        -3.1926247525392446
+      ],
+      [
+        -0.759876371072177,
+        0.5068954749647518,
+        0.4069949362663352,
+        3.900723152050917
+      ]
+    ],
+    "center": [
+      5.080081394718136,
+      -0.05887335015621353,
+      -0.026159299151697013
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002850.jpg",
+    "seconds": 114.0,
+    "shotId": "aerial-shot-018",
+    "sourceSegmentId": "aerial-018",
+    "cameraPathGroup": "aerial-shot-018",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9927722055850154,
+        -0.012925013372622432,
+        -0.11931593291418094,
+        1.0270951077912187
+      ],
+      [
+        0.011511852431817144,
+        0.9998552836535148,
+        -0.012525534069950849,
+        -1.3784381642296184
+      ],
+      [
+        0.11946055864364549,
+        0.011061454672282714,
+        0.992777326065156,
+        5.115788435098974
+      ]
+    ],
+    "center": [
+      -1.6149380431340956,
+      1.3349258378099564,
+      -4.973555626524287
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0002900.jpg",
+    "seconds": 116.0,
+    "shotId": "aerial-shot-018",
+    "sourceSegmentId": "aerial-018",
+    "cameraPathGroup": "aerial-shot-018",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9927799586902194,
+        -0.01358259312979252,
+        -0.1191782983051728,
+        1.0235001261293148
+      ],
+      [
+        0.012119551741287019,
+        0.9998421457593837,
+        -0.012992306525845959,
+        -1.1607774441181864
+      ],
+      [
+        0.11933595471875401,
+        0.011454113983271938,
+        0.9927878591039587,
+        4.737586969606057
+      ]
+    ],
+    "center": [
+      -1.5674067747250535,
+      1.1202311351021947,
+      -4.596520997889059
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0002950.jpg",
+    "seconds": 118.0,
+    "shotId": "aerial-shot-018",
+    "sourceSegmentId": "aerial-018",
+    "cameraPathGroup": "aerial-shot-018",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.992845569419004,
+        -0.014817957152098264,
+        -0.11848250263601025,
+        1.0249987943641083
+      ],
+      [
+        0.013240499336524193,
+        0.999813063355267,
+        -0.014089979470401262,
+        -0.9413001143930346
+      ],
+      [
+        0.11866913862657426,
+        0.0124204061928508,
+        0.9928561673513598,
+        4.355665681703847
+      ]
+    ],
+    "center": [
+      -1.5220853226972604,
+      0.9022134021167808,
+      -4.216368011932461
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003000.jpg",
+    "seconds": 120.0,
+    "shotId": "aerial-shot-018",
+    "sourceSegmentId": "aerial-018",
+    "cameraPathGroup": "aerial-shot-018",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9929529021996084,
+        -0.013975574659833127,
+        -0.1176826976505144,
+        1.0193078785603384
+      ],
+      [
+        0.012501476279001101,
+        0.9998339960034708,
+        -0.013254943476946052,
+        -0.7183103060528006
+      ],
+      [
+        0.11784840730455601,
+        0.011690327140798587,
+        0.9929627833645733,
+        3.975938915005729
+      ]
+    ],
+    "center": [
+      -1.4717028456729624,
+      0.685956450421175,
+      -3.837525633151845
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003050.jpg",
+    "seconds": 122.0,
+    "shotId": "aerial-shot-018",
+    "sourceSegmentId": "aerial-018",
+    "cameraPathGroup": "aerial-shot-018",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9930832307686612,
+        -0.012027562284471108,
+        -0.11679483940470613,
+        1.00957535464949
+      ],
+      [
+        0.010686758632779132,
+        0.9998696896703542,
+        -0.012099457361151684,
+        -0.49693098194682345
+      ],
+      [
+        0.11692514680770193,
+        0.010767609948487881,
+        0.9930823574205689,
+        3.60223563560647
+      ]
+    ],
+    "center": [
+      -1.4184737039677389,
+      0.47022148889891474,
+      -3.465416060806719
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003100.jpg",
+    "seconds": 124.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9424074363184669,
+        -0.21490546573736602,
+        0.25628863565882226,
+        -0.3957177237745957
+      ],
+      [
+        0.2497104567924594,
+        0.9618597728436772,
+        -0.11167123691269394,
+        0.5916628748265873
+      ],
+      [
+        -0.22251496969902052,
+        0.16923775637048477,
+        0.9601279446399467,
+        -1.456826985143043
+      ]
+    ],
+    "center": [
+      -0.0989828936277105,
+      -0.407588489723462,
+      1.5662299795408112
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0003150.jpg",
+    "seconds": 126.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.8914226667240875,
+        -0.2710055001759597,
+        0.36321019826664325,
+        -0.8539326050092299
+      ],
+      [
+        0.32184800953405257,
+        0.9428391897219535,
+        -0.0864182913706275,
+        0.5345983024697193
+      ],
+      [
+        -0.31902897675522324,
+        0.19393370310193164,
+        0.9276908055983346,
+        -1.3769149505243357
+      ]
+    ],
+    "center": [
+      0.1498797126650647,
+      -0.4684304478527711,
+      1.6337074423331366
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003200.jpg",
+    "seconds": 128.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.7929842344789162,
+        -0.34890813964410206,
+        0.4994387990114295,
+        -1.3729856620717356
+      ],
+      [
+        0.42087674005315256,
+        0.9064421201896892,
+        -0.035006462664089064,
+        0.3763786670730529
+      ],
+      [
+        -0.4404983241172642,
+        0.2379617465814895,
+        0.8656416311694861,
+        -1.2096240060809675
+      ]
+    ],
+    "center": [
+      0.3975096102745488,
+      -0.5323671088934168,
+      1.7459988936071695
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003250.jpg",
+    "seconds": 130.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.6774003465471692,
+        -0.4042330642789756,
+        0.6145928735686778,
+        -1.9000705409979801
+      ],
+      [
+        0.49556145667437773,
+        0.8682175053117553,
+        0.024843633570816148,
+        0.20982868914165045
+      ],
+      [
+        -0.5436429095983356,
+        0.2877394536970238,
+        0.7884531651465383,
+        -0.9459901646309664
+      ]
+    ],
+    "center": [
+      0.6688445865416004,
+      -0.6780495849895523,
+      1.908425846210241
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003300.jpg",
+    "seconds": 132.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.5200890042625139,
+        -0.4600426709906297,
+        0.7196305778057476,
+        -2.405369066555538
+      ],
+      [
+        0.5712669560830864,
+        0.8137169408865681,
+        0.10732569590629551,
+        -0.09835422491541894
+      ],
+      [
+        -0.6349499921511866,
+        0.3552822553717154,
+        0.6860124098623839,
+        -0.6239068976187331
+      ]
+    ],
+    "center": [
+      0.9110428416479799,
+      -0.8048768613470494,
+      2.169540941200995
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003350.jpg",
+    "seconds": 134.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.34307341736528263,
+        -0.49491742897639485,
+        0.798346647010371,
+        -2.8832813665879717
+      ],
+      [
+        0.6240622277609751,
+        0.7553266547836072,
+        0.2000699389099079,
+        -0.4221701862522259
+      ],
+      [
+        -0.7020306020248087,
+        0.4295793094049115,
+        0.5679917699684424,
+        -0.18353562809153137
+      ]
+    ],
+    "center": [
+      1.1237900311057085,
+      -1.0292666980692422,
+      2.4905683010280337
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003400.jpg",
+    "seconds": 136.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.1678766519394823,
+        -0.5151526958580943,
+        0.8404969540002676,
+        -3.252277942656962
+      ],
+      [
+        0.6514601939203395,
+        0.697871295650311,
+        0.2976159781406736,
+        -0.8269059418624195
+      ],
+      [
+        -0.7398763717479184,
+        0.4975875346685184,
+        0.4527577717407425,
+        0.2525123618002765
+      ]
+    ],
+    "center": [
+      1.2715057674997383,
+      -1.2239928323926061,
+      2.8653031908174658
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003450.jpg",
+    "seconds": 138.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.047691003953431954,
+        -0.5131590945904286,
+        0.8569675091746741,
+        -3.473207295225301
+      ],
+      [
+        0.6566588658768256,
+        0.63038419870424,
+        0.41402282049347733,
+        -1.3038143120268737
+      ],
+      [
+        -0.7526783522908539,
+        0.5824804766368952,
+        0.3069068137555446,
+        0.8602311962984364
+      ]
+    ],
+    "center": [
+      1.3379978840209592,
+      -1.4614718478343458,
+      3.2522238679525888
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003500.jpg",
+    "seconds": 140.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.3388814244112843,
+        -0.4715991759480591,
+        0.8140967985651894,
+        -3.3840155986250586
+      ],
+      [
+        0.6156085833761964,
+        0.5432003372469282,
+        0.570928599466147,
+        -2.0049311004490487
+      ],
+      [
+        -0.7114671125656699,
+        0.6946420739200405,
+        0.1062399965998373,
+        1.719331135487492
+      ]
+    ],
+    "center": [
+      1.3107203267317935,
+      -1.7011394634965071,
+      3.716927036352634
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003550.jpg",
+    "seconds": 142.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.5926900533787598,
+        -0.38846933673427286,
+        0.7055565711146894,
+        -3.103009884618571
+      ],
+      [
+        0.5292022527085376,
+        0.4725515487237776,
+        0.7047269042167813,
+        -2.613137927042174
+      ],
+      [
+        -0.6071766434523751,
+        0.7910667533248971,
+        -0.07449775452934304,
+        2.5325345919269338
+      ]
+    ],
+    "center": [
+      1.0814512364326623,
+      -1.973985734623678,
+      4.219565756308796
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003600.jpg",
+    "seconds": 144.0,
+    "shotId": "aerial-shot-019",
+    "sourceSegmentId": "aerial-019",
+    "cameraPathGroup": "aerial-shot-019",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.8068133462959743,
+        -0.2633448736553086,
+        0.5288683217570914,
+        -2.4852324015237457
+      ],
+      [
+        0.39731820964928216,
+        0.4206567254236073,
+        0.8155894553247837,
+        -3.1254184887780596
+      ],
+      [
+        -0.4372533184777239,
+        0.8681574723950475,
+        -0.23475974655988407,
+        3.3321232298512844
+      ]
+    ],
+    "center": [
+      0.693648947998696,
+      -2.232552586652085,
+      4.645667457240906
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003650.jpg",
+    "seconds": 146.0,
+    "shotId": "aerial-shot-020",
+    "sourceSegmentId": "aerial-020",
+    "cameraPathGroup": "aerial-shot-020",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9097777058431284,
+        -0.261700838586818,
+        0.32220676130983095,
+        1.6005690690677845
+      ],
+      [
+        0.3460160844842434,
+        0.9069063480179259,
+        -0.24040329698858445,
+        -0.36346546655220646
+      ],
+      [
+        -0.22929761278523397,
+        0.33020228195417556,
+        0.9156358761883722,
+        -0.8339266198288664
+      ]
+    ],
+    "center": [
+      -1.521614541283146,
+      1.0238638793424786,
+      0.16048065872614536
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0003700.jpg",
+    "seconds": 148.0,
+    "shotId": "aerial-shot-020",
+    "sourceSegmentId": "aerial-020",
+    "cameraPathGroup": "aerial-shot-020",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.8512232147467979,
+        -0.31514420952131816,
+        0.4196464772654601,
+        1.3360374690887653
+      ],
+      [
+        0.42739805900175987,
+        0.8803159948518782,
+        -0.20585103441439445,
+        -0.15045227032743894
+      ],
+      [
+        -0.30454874460035963,
+        0.3545812691233584,
+        0.8840374345858966,
+        -1.0361576440095337
+      ]
+    ],
+    "center": [
+      -1.3885236108407288,
+      0.920892104542634,
+      0.324367972562096
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003750.jpg",
+    "seconds": 150.0,
+    "shotId": "aerial-shot-020",
+    "sourceSegmentId": "aerial-020",
+    "cameraPathGroup": "aerial-shot-020",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.7836745967182421,
+        -0.3591568377649822,
+        0.5068140609189516,
+        1.0276842922520901
+      ],
+      [
+        0.497296992043726,
+        0.8516638477108824,
+        -0.16542186133204212,
+        0.04689822945045823
+      ],
+      [
+        -0.3722228205829983,
+        0.3816740184882294,
+        0.8460349374867943,
+        -1.2199409943788357
+      ]
+    ],
+    "center": [
+      -1.2827822995947358,
+      0.7947780957244958,
+      0.5190258458268477
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003800.jpg",
+    "seconds": 152.0,
+    "shotId": "aerial-shot-020",
+    "sourceSegmentId": "aerial-020",
+    "cameraPathGroup": "aerial-shot-020",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.690284660525454,
+        -0.4044118416767445,
+        0.59996512378211,
+        0.6697896274008268
+      ],
+      [
+        0.5706074843434243,
+        0.8141248876635897,
+        -0.10773934331531965,
+        0.23187573784844062
+      ],
+      [
+        -0.4448754727499906,
+        0.41671540600075163,
+        0.7927383453240427,
+        -1.3989746058174195
+      ]
+    ],
+    "center": [
+      -1.21702502615608,
+      0.6650693185733222,
+      0.7321525371810922
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003850.jpg",
+    "seconds": 154.0,
+    "shotId": "aerial-shot-020",
+    "sourceSegmentId": "aerial-020",
+    "cameraPathGroup": "aerial-shot-020",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.552185290587926,
+        -0.4529162321487631,
+        0.6999702075906487,
+        0.24003332059001012
+      ],
+      [
+        0.6503820857783201,
+        0.7592953750062844,
+        -0.021764098711132412,
+        0.38167297505507286
+      ],
+      [
+        -0.5216268276814084,
+        0.46726589876668057,
+        0.7138403410376837,
+        -1.563532293633439
+      ]
+    ],
+    "center": [
+      -1.1963565247877614,
+      0.5494977848629357,
+      0.9564030207731342
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0003900.jpg",
+    "seconds": 156.0,
+    "shotId": "aerial-shot-021",
+    "sourceSegmentId": "aerial-021",
+    "cameraPathGroup": "aerial-shot-021",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9938579436927144,
+        -0.02192805244836668,
+        -0.1084691120767155,
+        1.0826907978302183
+      ],
+      [
+        0.07079200361134402,
+        0.8793591064663108,
+        0.470867342358188,
+        -2.0558434847084457
+      ],
+      [
+        0.08505809769552128,
+        -0.4756539944020162,
+        0.8755103640881847,
+        -1.4007015198948465
+      ]
+    ],
+    "center": [
+      -0.8113625638712457,
+      1.1653167174450314,
+      2.3117967651053473
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0003950.jpg",
+    "seconds": 158.0,
+    "shotId": "aerial-shot-021",
+    "sourceSegmentId": "aerial-021",
+    "cameraPathGroup": "aerial-shot-021",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9938956125748354,
+        -0.01877759671621456,
+        -0.10871482495987345,
+        1.0676987713847523
+      ],
+      [
+        0.05861668470574916,
+        0.9246943924693131,
+        0.3761706591560736,
+        -1.6597562736398939
+      ],
+      [
+        0.09346440808457254,
+        -0.380246870332119,
+        0.9201503801140491,
+        -1.567473632700283
+      ]
+    ],
+    "center": [
+      -0.8173887189820022,
+      0.9587891928816332,
+      2.182737755482427
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004000.jpg",
+    "seconds": 160.0,
+    "shotId": "aerial-shot-021",
+    "sourceSegmentId": "aerial-021",
+    "cameraPathGroup": "aerial-shot-021",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9939492288376028,
+        -0.016052937725274382,
+        -0.10866109553802211,
+        1.0648980530674388
+      ],
+      [
+        0.04696269731253154,
+        0.9563915430308266,
+        0.2882875673355443,
+        -1.268724081994227
+      ],
+      [
+        0.09929469046362072,
+        -0.29164622337603296,
+        0.9513585259176641,
+        -1.6676768534441433
+      ]
+    ],
+    "center": [
+      -0.83328043664515,
+      0.7441200684698751,
+      2.0680289613003806
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004050.jpg",
+    "seconds": 162.0,
+    "shotId": "aerial-shot-021",
+    "sourceSegmentId": "aerial-021",
+    "cameraPathGroup": "aerial-shot-021",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9939293041554365,
+        -0.014328197316615306,
+        -0.10908364269103796,
+        1.0691933872765262
+      ],
+      [
+        0.0356475739646311,
+        0.9799373275957339,
+        0.19609203057484859,
+        -0.876558577511564
+      ],
+      [
+        0.10408548799677145,
+        -0.19879018272084598,
+        0.9744991916067897,
+        -1.7061635088131757
+      ]
+    ],
+    "center": [
+      -0.8538685912800733,
+      0.5351235280817075,
+      1.95117262089478
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004100.jpg",
+    "seconds": 164.0,
+    "shotId": "aerial-shot-021",
+    "sourceSegmentId": "aerial-021",
+    "cameraPathGroup": "aerial-shot-021",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "locally_usable",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        0.9937495787845889,
+        -0.01330094650838963,
+        -0.11083708534345858,
+        1.0712373490760787
+      ],
+      [
+        0.023118421687868804,
+        0.995872702081573,
+        0.0877673050025382,
+        -0.4643666357920486
+      ],
+      [
+        0.10921223944281173,
+        -0.08978110085495526,
+        0.9899555751068622,
+        -1.69218699362256
+      ]
+    ],
+    "center": [
+      -0.8689987095891365,
+      0.32477211588073657,
+      1.8346789820991825
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004200.jpg",
+    "seconds": 168.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9934877856371975,
+        0.00881430903579529,
+        0.11359721715746182,
+        -1.0672819166097018
+      ],
+      [
+        0.10288672270807749,
+        0.49775238942795297,
+        0.8611950308200546,
+        -3.0376682471822916
+      ],
+      [
+        -0.048952447130753474,
+        0.867274389553263,
+        -0.49541779453803003,
+        4.272895304545539
+      ]
+    ],
+    "center": [
+      -0.5386271358652102,
+      -2.184358685909015,
+      4.8541334234724545
+    ],
+    "breakBefore": true
+  },
+  {
+    "image": "aerial_f0004250.jpg",
+    "seconds": 170.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9935980434496141,
+        0.010292867217776093,
+        0.11250326634163385,
+        -1.091762511676744
+      ],
+      [
+        0.10264352323932655,
+        0.4982528941250024,
+        0.8609345855714459,
+        -2.850185411954691
+      ],
+      [
+        -0.04719359268075709,
+        0.8669706513951303,
+        -0.4961195969011776,
+        3.9624585810720387
+      ]
+    ],
+    "center": [
+      -0.6052173666558034,
+      -2.003984800292925,
+      4.54250339905504
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004300.jpg",
+    "seconds": 172.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9929593045409622,
+        0.008559281807880716,
+        0.1181463423913872,
+        -1.1508890685935864
+      ],
+      [
+        0.10658431153124662,
+        0.4997611618488852,
+        0.8595804590862118,
+        -2.6424750863522086
+      ],
+      [
+        -0.05168756195584952,
+        0.8661209614149664,
+        -0.4971547808647474,
+        3.6363623631788546
+      ]
+    ],
+    "center": [
+      -0.6731849163964347,
+      -1.8190724628698511,
+      4.215228215614065
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004350.jpg",
+    "seconds": 174.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9926632669090663,
+        0.010138367174887211,
+        0.12048589975780241,
+        -1.193022535784648
+      ],
+      [
+        0.10929802123621016,
+        0.501373535364103,
+        0.8582997848015282,
+        -2.3934281948245717
+      ],
+      [
+        -0.05170668315864974,
+        0.8651715387988256,
+        -0.49880319502705994,
+        3.2470834418113563
+      ]
+    ],
+    "center": [
+      -0.7547767674874089,
+      -1.5971873217650998,
+      3.8176768935061562
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004400.jpg",
+    "seconds": 176.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9927502920759614,
+        0.012324743298971007,
+        0.11956152510614856,
+        -1.2272131292434696
+      ],
+      [
+        0.1094898643953745,
+        0.5031057071634037,
+        0.8572611136720795,
+        -2.085664273137426
+      ],
+      [
+        -0.049586562471865554,
+        0.8641369961540971,
+        -0.5008077722040645,
+        2.761042208879379
+      ]
+    ],
+    "center": [
+      -0.8530465020777591,
+      -1.3214840348023942,
+      3.317437748488765
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004450.jpg",
+    "seconds": 178.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9929148343654566,
+        0.012059065305538484,
+        0.11821468031076457,
+        -1.2618042284182087
+      ],
+      [
+        0.10811552588005702,
+        0.5044802395157253,
+        0.8566275275765047,
+        -1.7487919224832615
+      ],
+      [
+        -0.04930684293988239,
+        0.8633390219850563,
+        -0.5022096856465328,
+        2.1943640698144193
+      ]
+    ],
+    "center": [
+      -0.9555954135641631,
+      -0.9970329824019055,
+      2.749257973975371
+    ],
+    "breakBefore": false
+  },
+  {
+    "image": "aerial_f0004500.jpg",
+    "seconds": 180.0,
+    "shotId": "aerial-shot-022",
+    "sourceSegmentId": "aerial-022",
+    "cameraPathGroup": "aerial-shot-022",
+    "continuousWithOtherShots": false,
+    "sourceQuality": "fragmentary_review_required",
+    "cameraModel": "SIMPLE_RADIAL",
+    "cameraParameters": [
+      1011.6122997367029,
+      640.0,
+      360.0,
+      0.011118703162086905
+    ],
+    "imageSize": [
+      1280,
+      720
+    ],
+    "worldToCamera": [
+      [
+        -0.9930840138692916,
+        0.010835779475521688,
+        0.11690477868939247,
+        -1.2942037504299986
+      ],
+      [
+        0.10629274816186343,
+        0.5058450991112582,
+        0.8560505752543597,
+        -1.4021510189515487
+      ],
+      [
+        -0.049859734109365735,
+        0.862556271548865,
+        -0.5034984462004473,
+        1.5953432192052455
+      ]
+    ],
+    "center": [
+      -1.0566711813766425,
+      -0.6527783714118887,
+      2.1548636214162187
+    ],
+    "breakBefore": false
+  }
+]

@@ -1,0 +1,3489 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceObservations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+  "sourceCameras": {
+    "aerial_f0002850.jpg": {
+      "imageId": 47,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.9927722055850154,
+          -0.012925013372622432,
+          -0.11931593291418094,
+          1.0270951077912187
+        ],
+        [
+          0.011511852431817144,
+          0.9998552836535148,
+          -0.012525534069950849,
+          -1.3784381642296184
+        ],
+        [
+          0.11946055864364549,
+          0.011061454672282714,
+          0.992777326065156,
+          5.115788435098974
+        ]
+      ],
+      "projectionCenterCampus": [
+        -6.5825127138337685,
+        79.5351887002912,
+        -57.116376466762404
+      ],
+      "sha256": "4975a304221a120fddd79caf6c34c39536ff64fbf4fa16b1e1ed20665eb6a081",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0002850.jpg"
+    },
+    "aerial_f0002950.jpg": {
+      "imageId": 49,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.992845569419004,
+          -0.014817957152098264,
+          -0.11848250263601025,
+          1.0249987943641083
+        ],
+        [
+          0.013240499336524193,
+          0.999813063355267,
+          -0.014089979470401262,
+          -0.9413001143930346
+        ],
+        [
+          0.11866913862657426,
+          0.0124204061928508,
+          0.9928561673513598,
+          4.355665681703847
+        ]
+      ],
+      "projectionCenterCampus": [
+        -6.717226161201079,
+        79.57246991786751,
+        -40.961986672972756
+      ],
+      "sha256": "ee115158048b6c4ce3e40f5417650b72149d1bb1385016c824ba68ed41dc72ad",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0002950.jpg"
+    },
+    "aerial_f0003450.jpg": {
+      "imageId": 59,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          -0.047691003953431954,
+          -0.5131590945904286,
+          0.8569675091746741,
+          -3.473207295225301
+        ],
+        [
+          0.6566588658768256,
+          0.63038419870424,
+          0.41402282049347733,
+          -1.3038143120268737
+        ],
+        [
+          -0.7526783522908539,
+          0.5824804766368952,
+          0.3069068137555446,
+          0.8602311962984364
+        ]
+      ],
+      "projectionCenterCampus": [
+        -43.12717633751446,
+        46.86735917526541,
+        104.64575706740744
+      ],
+      "sha256": "c5479148499241125338f03833a50f5269e899d0fccecc228780738ca2c60a02",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003450.jpg"
+    },
+    "aerial_f0003550.jpg": {
+      "imageId": 61,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          -0.5926900533787598,
+          -0.38846933673427286,
+          0.7055565711146894,
+          -3.103009884618571
+        ],
+        [
+          0.5292022527085376,
+          0.4725515487237776,
+          0.7047269042167813,
+          -2.613137927042174
+        ],
+        [
+          -0.6071766434523751,
+          0.7910667533248971,
+          -0.07449775452934304,
+          2.5325345919269338
+        ]
+      ],
+      "projectionCenterCampus": [
+        -36.42905049520898,
+        46.755281181247064,
+        124.24350418641153
+      ],
+      "sha256": "bef435bb95b0239d0649061ef2f1d427268159a5c320df769ce0eaa881793a66",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003550.jpg"
+    },
+    "aerial_f0003650.jpg": {
+      "imageId": 64,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.9097777058431284,
+          -0.261700838586818,
+          0.32220676130983095,
+          1.6005690690677845
+        ],
+        [
+          0.3460160844842434,
+          0.9069063480179259,
+          -0.24040329698858445,
+          -0.36346546655220646
+        ],
+        [
+          -0.22929761278523397,
+          0.33020228195417556,
+          0.9156358761883722,
+          -0.8339266198288664
+        ]
+      ],
+      "projectionCenterCampus": [
+        2.957768669494687,
+        38.407202924484956,
+        27.715827661266573
+      ],
+      "sha256": "5edceb699eadd411a9e2f2b5e65ab5700cd1d2274175976f99ee51903196fa9e",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003650.jpg"
+    },
+    "aerial_f0003800.jpg": {
+      "imageId": 66,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.690284660525454,
+          -0.4044118416767445,
+          0.59996512378211,
+          0.6697896274008268
+        ],
+        [
+          0.5706074843434243,
+          0.8141248876635897,
+          -0.10773934331531965,
+          0.23187573784844062
+        ],
+        [
+          -0.4448754727499906,
+          0.41671540600075163,
+          0.7927383453240427,
+          -1.3989746058174195
+        ]
+      ],
+      "projectionCenterCampus": [
+        -1.4396291169216013,
+        38.64607977975386,
+        40.625010383680284
+      ],
+      "sha256": "ef38bf45f1f988c87c2066f7dc02ea48c29373210aa55145bab10380dc45805c",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003800.jpg"
+    },
+    "aerial_f0003850.jpg": {
+      "imageId": 68,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.552185290587926,
+          -0.4529162321487631,
+          0.6999702075906487,
+          0.24003332059001012
+        ],
+        [
+          0.6503820857783201,
+          0.7592953750062844,
+          -0.021764098711132412,
+          0.38167297505507286
+        ],
+        [
+          -0.5216268276814084,
+          0.46726589876668057,
+          0.7138403410376837,
+          -1.563532293633439
+        ]
+      ],
+      "projectionCenterCampus": [
+        -1.351508806203796,
+        38.46414957192468,
+        45.283177547991535
+      ],
+      "sha256": "7860901f35758017403252c0f59079d2eceb95df4e3e85be877990aa14d34964",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003850.jpg"
+    },
+    "aerial_f0004100.jpg": {
+      "imageId": 72,
+      "cameraId": 1,
+      "cameraModel": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.9937495787845889,
+          -0.01330094650838963,
+          -0.11083708534345858,
+          1.0712373490760787
+        ],
+        [
+          0.023118421687868804,
+          0.995872702081573,
+          0.0877673050025382,
+          -0.4643666357920486
+        ],
+        [
+          0.10921223944281173,
+          -0.08978110085495526,
+          0.9899555751068622,
+          -1.69218699362256
+        ]
+      ],
+      "projectionCenterCampus": [
+        -5.45588302579343,
+        33.775828598177625,
+        61.90816017978109
+      ],
+      "sha256": "8cadde31e9d5238b5def87c7e25a7faea98bfc458e6b99a5530a683bc33152fa",
+      "originalFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0004100.jpg"
+    }
+  },
+  "features": [
+    {
+      "name": "图书馆北侧砖铺服务巷",
+      "kind": "road",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:282",
+        "immersive:300",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "service-lane-floor-154"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          18.139326,
+          46.312503
+        ],
+        [
+          17.860674,
+          51.604673
+        ],
+        [
+          57.160674,
+          53.673968
+        ],
+        [
+          57.439326,
+          48.381799
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-north-service-lane",
+      "regularizedSegmentId": "two-halls-north-service-lane",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "服务巷在常态可通行；保留红灰砖面，尽头的两扇卷帘门在原片关闭，不能画成穿楼道路。汽车和短时遮挡不作为截断。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel"
+    },
+    {
+      "name": "超越东侧至图书馆侧巷通行带",
+      "kind": "walkway",
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          56.962814,
+          23.950228
+        ],
+        [
+          54.006153,
+          24.049772
+        ],
+        [
+          54.820713,
+          48.243919
+        ],
+        [
+          57.439326,
+          48.381799
+        ],
+        [
+          57.250274,
+          51.972288
+        ],
+        [
+          57.905509,
+          51.950228
+        ]
+      ],
+      "holes": [],
+      "id": "east-boundary-chaoyue-library-link",
+      "regularizedSegmentId": "east-boundary-chaoyue-library-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "两帧实际窄硬地约在x54–58,z24–52；只接到图书馆北侧服务铺地。此线不是对着旧楼包络生成，不向科学馆后方延长。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel"
+    },
+    {
+      "name": "东侧巷道屋檐遮挡短接口",
+      "kind": "walkway",
+      "surfaceY": 0.075,
+      "materialRole": "paving",
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "placementBasis": "Short occluded interface between independently retained northern controls and first visible southern paving, not a facade-derived road",
+      "polygon": [
+        [
+          56.453158,
+          17.0
+        ],
+        [
+          54.97,
+          17.0
+        ],
+        [
+          53.494811,
+          17.108423
+        ],
+        [
+          54.007142,
+          24.07914
+        ],
+        [
+          54.006153,
+          24.049772
+        ],
+        [
+          55.484484,
+          24.0
+        ],
+        [
+          56.959673,
+          23.891577
+        ]
+      ],
+      "holes": [],
+      "id": "east-boundary-chaoyue-short-occluded-interface",
+      "regularizedSegmentId": "east-boundary-chaoyue-short-occluded-interface",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "北端取已有外巷z17接口，南端取114/118实际可见铺地z24。两端有约1–3米横向差，可能含视图自标定/地面假设误差；不把这7米的转折称为已测路缘。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-occluded-interface"
+    },
+    {
+      "name": "服务巷口转角铺地",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:152",
+        "aerial:154",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "side-junction-floor-152"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          21.185577,
+          51.779742
+        ],
+        [
+          17.860674,
+          51.604673
+        ],
+        [
+          17.94405,
+          50.021187
+        ],
+        [
+          14.64171,
+          53.818878
+        ],
+        [
+          17.35829,
+          56.181122
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-service-junction",
+      "regularizedSegmentId": "two-halls-service-junction",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "转角低绿篱和图书馆花坛之间的可见铺地。树遮和屋檐遮挡的小缺口不凭空扩宽。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-junction"
+    },
+    {
+      "name": "馆前花坛外侧转角通行地面",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:265",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "planter-outer-turn-154"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          17.312101,
+          56.140958
+        ],
+        [
+          16.0,
+          55.0
+        ],
+        [
+          14.476923,
+          54.365385
+        ],
+        [
+          11.976923,
+          60.365385
+        ],
+        [
+          15.023077,
+          61.634615
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-planter-outer-turn",
+      "regularizedSegmentId": "two-halls-planter-outer-turn",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿可见花坛外侧铺地转入服务巷；保留绿植岛，不从花坛中穿过。154秒给出可见地面，146秒对应处被高屋檐遮挡，不能把该屋檐当路障。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-junction"
+    },
+    {
+      "name": "弧面入口至两馆前场通行地面",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:146",
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-passage-146"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          11.268933,
+          62.361955
+        ],
+        [
+          11.172644,
+          63.149311
+        ],
+        [
+          11.053578,
+          63.940257
+        ],
+        [
+          10.913909,
+          64.736691
+        ],
+        [
+          10.75589,
+          65.540379
+        ],
+        [
+          10.581868,
+          66.352982
+        ],
+        [
+          10.394293,
+          67.17608
+        ],
+        [
+          10.195719,
+          68.0112
+        ],
+        [
+          9.988799,
+          68.859824
+        ],
+        [
+          9.776282,
+          69.723411
+        ],
+        [
+          9.561007,
+          70.603397
+        ],
+        [
+          9.34589,
+          71.5012
+        ],
+        [
+          9.133919,
+          72.418221
+        ],
+        [
+          8.928142,
+          73.355837
+        ],
+        [
+          8.731659,
+          74.3154
+        ],
+        [
+          8.547607,
+          75.298226
+        ],
+        [
+          8.379149,
+          76.305596
+        ],
+        [
+          8.22946,
+          77.338743
+        ],
+        [
+          8.101714,
+          78.398859
+        ],
+        [
+          7.999068,
+          79.48709
+        ],
+        [
+          7.92465,
+          80.604541
+        ],
+        [
+          7.881542,
+          81.752285
+        ],
+        [
+          12.080458,
+          81.847715
+        ],
+        [
+          12.118908,
+          80.824076
+        ],
+        [
+          12.185439,
+          79.825178
+        ],
+        [
+          12.277544,
+          78.848797
+        ],
+        [
+          12.392762,
+          77.892738
+        ],
+        [
+          12.528663,
+          76.95485
+        ],
+        [
+          12.68283,
+          76.033024
+        ],
+        [
+          12.852852,
+          75.125196
+        ],
+        [
+          13.036302,
+          74.229348
+        ],
+        [
+          13.23073,
+          73.343498
+        ],
+        [
+          13.433645,
+          72.465698
+        ],
+        [
+          13.642508,
+          71.594028
+        ],
+        [
+          13.854718,
+          70.726589
+        ],
+        [
+          14.067603,
+          69.861501
+        ],
+        [
+          14.278413,
+          68.996902
+        ],
+        [
+          14.484308,
+          68.130951
+        ],
+        [
+          14.682354,
+          67.261833
+        ],
+        [
+          14.869516,
+          66.387775
+        ],
+        [
+          15.042654,
+          65.507059
+        ],
+        [
+          15.198527,
+          64.618047
+        ],
+        [
+          15.3338,
+          63.719208
+        ],
+        [
+          15.445059,
+          62.809139
+        ],
+        [
+          15.528835,
+          61.886597
+        ],
+        [
+          15.581638,
+          60.950512
+        ],
+        [
+          15.594936,
+          60.262154
+        ],
+        [
+          15.023077,
+          61.634615
+        ],
+        [
+          11.976923,
+          60.365385
+        ],
+        [
+          12.129167,
+          60.0
+        ],
+        [
+          11.4,
+          60.0
+        ],
+        [
+          11.384721,
+          60.789621
+        ],
+        [
+          11.340325,
+          61.576135
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-curved-entry-passage",
+      "regularizedSegmentId": "two-halls-curved-entry-passage",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "连接入口外侧与已有两馆露天前场，依据实际灰色硬地；只表达可见通行子集，不推断两楼室内联通。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。用户确认科学馆前厅矩形主体后，重估其外侧已有弧形步行带南段；保留约0.15米名义边缘余量，不把旧手工曲线当实测路缘。",
+      "interpretationCorrection": {
+        "originalControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            8.7,
+            73
+          ],
+          [
+            7.8,
+            81.8
+          ]
+        ],
+        "currentControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            10.181,
+            73
+          ],
+          [
+            9.981,
+            81.8
+          ]
+        ],
+        "rawPixelsUnchanged": true,
+        "reasonZh": "用户确认科学馆前厅矩形主体后，重估其外侧已有弧形步行带南段；保留约0.15米名义边缘余量，不把旧手工曲线当实测路缘。"
+      },
+      "regularizationForm": "smooth-curved-library-apron"
+    },
+    {
+      "name": "图书馆弧面入口外侧铺地",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:152",
+        "aerial:146",
+        "immersive:208",
+        "immersive:265",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-apron-152"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          7.0,
+          60.0
+        ],
+        [
+          7.0,
+          65.0
+        ],
+        [
+          10.862138,
+          65.0
+        ],
+        [
+          10.913909,
+          64.736691
+        ],
+        [
+          11.053578,
+          63.940257
+        ],
+        [
+          11.172644,
+          63.149311
+        ],
+        [
+          11.268933,
+          62.361955
+        ],
+        [
+          11.340325,
+          61.576135
+        ],
+        [
+          11.384721,
+          60.789621
+        ],
+        [
+          11.4,
+          60.0
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-curved-entry-apron",
+      "regularizedSegmentId": "two-halls-curved-entry-apron",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "由主路侧人行铺地到弧面入口的外部通行区域；花坛和台阶不铺平。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "rectangular-visible-apron"
+    },
+    {
+      "name": "两馆前场入口灰地接头",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          21.407346,
+          88.677319
+        ],
+        [
+          21.554316,
+          88.509353
+        ],
+        [
+          19.651,
+          85.995
+        ],
+        [
+          16.046878,
+          81.222805
+        ],
+        [
+          17.140012,
+          84.765368
+        ],
+        [
+          18.0,
+          84.5
+        ],
+        [
+          17.407346,
+          85.177319
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-forecourt-front-link",
+      "regularizedSegmentId": "two-halls-forecourt-front-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿绿植岛外侧真实灰色硬地接入原有露天前场；只是可见通行子集，不铺满树池或未见的楼后空隙。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "two-straight-parallel-sections-with-turn"
+    },
+    {
+      "name": "两馆前场入口灰地接头",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          15.9803,
+          81.007041
+        ],
+        [
+          17.731394,
+          80.577151
+        ],
+        [
+          14.22529,
+          69.214777
+        ],
+        [
+          14.067603,
+          69.861501
+        ],
+        [
+          13.854718,
+          70.726589
+        ],
+        [
+          13.642508,
+          71.594028
+        ],
+        [
+          13.433645,
+          72.465698
+        ],
+        [
+          13.395544,
+          72.630519
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-forecourt-front-link-piece-2",
+      "regularizedSegmentId": "two-halls-forecourt-front-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿绿植岛外侧真实灰色硬地接入原有露天前场；只是可见通行子集，不铺满树池或未见的楼后空隙。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "two-straight-parallel-sections-with-turn"
+    }
+  ],
+  "rawObservedFeatures": [
+    {
+      "id": "two-halls-north-service-lane",
+      "name": "图书馆北侧砖铺服务巷",
+      "kind": "road",
+      "polygon": [
+        [
+          56.07957154985905,
+          48.81372104371124
+        ],
+        [
+          54.38356452655264,
+          53.35883158082242
+        ],
+        [
+          43.44142458378804,
+          52.78680645515692
+        ],
+        [
+          32.26092185924811,
+          52.43967964136761
+        ],
+        [
+          22.92519125505531,
+          52.128261931995844
+        ],
+        [
+          17.33995370055926,
+          53.02050401354636
+        ],
+        [
+          18.931173406988584,
+          48.662887342313695
+        ],
+        [
+          20.342011700260883,
+          47.29482368676356
+        ],
+        [
+          25.73000349807925,
+          46.75636355253887
+        ],
+        [
+          35.14832885930046,
+          46.85636907527639
+        ],
+        [
+          46.095428594385915,
+          47.588521236219144
+        ]
+      ],
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:282",
+        "immersive:300",
+        "pano:46d527f0fd082167"
+      ],
+      "notesZh": "服务巷在常态可通行；保留红灰砖面，尽头的两扇卷帘门在原片关闭，不能画成穿楼道路。汽车和短时遮挡不作为截断。",
+      "sourceSections": [
+        "service-lane-floor-154"
+      ],
+      "sourceImage": "aerial_f0003850.jpg",
+      "sourcePixels": [
+        [
+          251,
+          185
+        ],
+        [
+          330,
+          180
+        ],
+        [
+          375,
+          285
+        ],
+        [
+          438,
+          420
+        ],
+        [
+          505,
+          565
+        ],
+        [
+          578,
+          660
+        ],
+        [
+          464,
+          674
+        ],
+        [
+          420,
+          660
+        ],
+        [
+          367,
+          565
+        ],
+        [
+          311,
+          420
+        ],
+        [
+          271,
+          285
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "two-halls-service-junction",
+      "name": "服务巷口转角铺地",
+      "kind": "walkway",
+      "polygon": [
+        [
+          23.83399364569426,
+          48.7345823625442
+        ],
+        [
+          23.378406128950708,
+          50.775852213111946
+        ],
+        [
+          20.522446051446728,
+          52.74362835257884
+        ],
+        [
+          16.715513237587547,
+          56.23451916654669
+        ],
+        [
+          14.735143250450168,
+          55.29730538254786
+        ],
+        [
+          16.417696796778202,
+          52.0741888775747
+        ],
+        [
+          18.277246390018515,
+          47.99968172629917
+        ]
+      ],
+      "evidence": [
+        "aerial:152",
+        "aerial:154",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "notesZh": "转角低绿篱和图书馆花坛之间的可见铺地。树遮和屋檐遮挡的小缺口不凭空扩宽。",
+      "sourceSections": [
+        "side-junction-floor-152"
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          421,
+          563
+        ],
+        [
+          466,
+          546
+        ],
+        [
+          538,
+          566
+        ],
+        [
+          653,
+          583
+        ],
+        [
+          665,
+          627
+        ],
+        [
+          580,
+          641
+        ],
+        [
+          473,
+          664
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "two-halls-curved-entry-apron",
+      "name": "图书馆弧面入口外侧铺地",
+      "kind": "walkway",
+      "polygon": [
+        [
+          15.509932995616257,
+          59.204542901297515
+        ],
+        [
+          13.42276032999722,
+          68.757831414669
+        ],
+        [
+          11.03688521341534,
+          74.2107387268015
+        ],
+        [
+          7.48354937413769,
+          75.97392095662116
+        ],
+        [
+          7.789922248819698,
+          66.45427511924777
+        ],
+        [
+          5.535436931799221,
+          62.543389890223565
+        ],
+        [
+          8.198002414903216,
+          59.110156207516326
+        ],
+        [
+          11.508858596709707,
+          59.223557811010224
+        ]
+      ],
+      "evidence": [
+        "aerial:152",
+        "aerial:146",
+        "immersive:208",
+        "immersive:265",
+        "pano:46d527f0fd082167"
+      ],
+      "notesZh": "由主路侧人行铺地到弧面入口的外部通行区域；花坛和台阶不铺平。",
+      "sourceSections": [
+        "curved-entry-apron-152"
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          722,
+          566
+        ],
+        [
+          902,
+          490
+        ],
+        [
+          1015,
+          466
+        ],
+        [
+          1100,
+          495
+        ],
+        [
+          965,
+          599
+        ],
+        [
+          947,
+          690
+        ],
+        [
+          840,
+          690
+        ],
+        [
+          785,
+          630
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "two-halls-curved-entry-passage",
+      "name": "弧面入口至两馆前场通行地面",
+      "kind": "plaza",
+      "polygon": [
+        [
+          15.024490320821618,
+          59.29140523204488
+        ],
+        [
+          13.582306197861902,
+          64.41020059705608
+        ],
+        [
+          12.460142973524807,
+          70.08918276796513
+        ],
+        [
+          11.128422250943053,
+          75.33770808479997
+        ],
+        [
+          10.001775247738335,
+          79.78010565408965
+        ],
+        [
+          8.809482809497293,
+          82.88938782214919
+        ],
+        [
+          6.058091507393219,
+          81.84962993471649
+        ],
+        [
+          4.560223965560019,
+          77.41726602945644
+        ],
+        [
+          5.361941438107078,
+          72.264275744878
+        ],
+        [
+          7.283811498281301,
+          65.99517793575862
+        ],
+        [
+          9.261358591876881,
+          61.200177631707966
+        ],
+        [
+          11.917685950278498,
+          56.93041388594726
+        ]
+      ],
+      "evidence": [
+        "aerial:146",
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "notesZh": "连接入口外侧与已有两馆露天前场，依据实际灰色硬地；只表达可见通行子集，不推断两楼室内联通。",
+      "sourceSections": [
+        "curved-entry-passage-146"
+      ],
+      "sourceImage": "aerial_f0003650.jpg",
+      "sourcePixels": [
+        [
+          738,
+          417
+        ],
+        [
+          805,
+          364
+        ],
+        [
+          864,
+          308
+        ],
+        [
+          918,
+          263
+        ],
+        [
+          960,
+          228
+        ],
+        [
+          994,
+          207
+        ],
+        [
+          1034,
+          230
+        ],
+        [
+          1040,
+          280
+        ],
+        [
+          1001,
+          329
+        ],
+        [
+          930,
+          389
+        ],
+        [
+          860,
+          436
+        ],
+        [
+          775,
+          474
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "two-halls-planter-outer-turn",
+      "name": "馆前花坛外侧转角通行地面",
+      "kind": "walkway",
+      "polygon": [
+        [
+          17.33995370055926,
+          53.02050401354636
+        ],
+        [
+          16.73813486653633,
+          54.650893719745994
+        ],
+        [
+          16.36183067726368,
+          55.855229873406856
+        ],
+        [
+          15.987452471807764,
+          57.55360948945939
+        ],
+        [
+          16.007819135883206,
+          59.52713370116063
+        ],
+        [
+          16.22904240976355,
+          61.18184007850233
+        ],
+        [
+          15.225773393345868,
+          62.059692857382494
+        ],
+        [
+          13.477852697970622,
+          61.37913649169096
+        ],
+        [
+          12.954488446596903,
+          58.59095121823205
+        ],
+        [
+          13.905276398889432,
+          54.523478814787794
+        ],
+        [
+          15.920913286778767,
+          50.68185538736833
+        ]
+      ],
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:265",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "notesZh": "沿可见花坛外侧铺地转入服务巷；保留绿植岛，不从花坛中穿过。154秒给出可见地面，146秒对应处被高屋檐遮挡，不能把该屋檐当路障。",
+      "sourceSections": [
+        "planter-outer-turn-154"
+      ],
+      "sourceImage": "aerial_f0003850.jpg",
+      "sourcePixels": [
+        [
+          578,
+          660
+        ],
+        [
+          620,
+          655
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          690,
+          640
+        ],
+        [
+          730,
+          620
+        ],
+        [
+          760,
+          600
+        ],
+        [
+          790,
+          610
+        ],
+        [
+          800,
+          650
+        ],
+        [
+          750,
+          690
+        ],
+        [
+          650,
+          715
+        ],
+        [
+          540,
+          715
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "two-halls-forecourt-front-link",
+      "name": "两馆前场入口灰地接头",
+      "kind": "plaza",
+      "polygon": [
+        [
+          15.450406532715647,
+          64.91139129042242
+        ],
+        [
+          15.671963119574244,
+          68.84932508255454
+        ],
+        [
+          16.263277673786575,
+          72.6205210994446
+        ],
+        [
+          17.054117043092255,
+          76.73597823835095
+        ],
+        [
+          18.28768112530669,
+          80.33888253059231
+        ],
+        [
+          19.993833063456414,
+          83.47018284733008
+        ],
+        [
+          19.25680294394359,
+          85.37315752314859
+        ],
+        [
+          18.014115893135546,
+          85.22679859507457
+        ],
+        [
+          17.652447494323148,
+          83.33861418664863
+        ],
+        [
+          17.022949972364948,
+          80.74500512371564
+        ],
+        [
+          16.307244555485795,
+          77.00720509475853
+        ],
+        [
+          15.525102039376208,
+          72.92303337969499
+        ],
+        [
+          14.239156157161368,
+          70.2910007076641
+        ],
+        [
+          12.652691298102766,
+          68.65299600186891
+        ],
+        [
+          11.336102924743969,
+          66.95143797442358
+        ]
+      ],
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "notesZh": "沿绿植岛外侧真实灰色硬地接入原有露天前场；只是可见通行子集，不铺满树池或未见的楼后空隙。",
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "sourceImage": "aerial_f0003450.jpg",
+      "sourcePixels": [
+        [
+          220,
+          335
+        ],
+        [
+          270,
+          339
+        ],
+        [
+          320,
+          340
+        ],
+        [
+          375,
+          340
+        ],
+        [
+          425,
+          336
+        ],
+        [
+          470,
+          328
+        ],
+        [
+          491,
+          336
+        ],
+        [
+          485,
+          345
+        ],
+        [
+          460,
+          345
+        ],
+        [
+          425,
+          346
+        ],
+        [
+          375,
+          346
+        ],
+        [
+          320,
+          346
+        ],
+        [
+          280,
+          352
+        ],
+        [
+          250,
+          362
+        ],
+        [
+          220,
+          370
+        ]
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "east-boundary-chaoyue-library-link",
+      "name": "超越东侧至图书馆侧巷通行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          54.11651322298817,
+          24
+        ],
+        [
+          54.26743445886594,
+          30
+        ],
+        [
+          54.41835569474372,
+          36
+        ],
+        [
+          54.5692769306215,
+          42
+        ],
+        [
+          54.72019816649927,
+          48
+        ],
+        [
+          54.82081232375112,
+          52
+        ],
+        [
+          58.02375371499977,
+          52
+        ],
+        [
+          57.85643805673077,
+          48
+        ],
+        [
+          57.60546456932727,
+          42
+        ],
+        [
+          57.35449108192377,
+          36
+        ],
+        [
+          57.10351759452027,
+          30
+        ],
+        [
+          56.85254410711677,
+          24
+        ]
+      ],
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "notesZh": "两帧实际窄硬地约在x54–58,z24–52；只接到图书馆北侧服务铺地。此线不是对着旧楼包络生成，不向科学馆后方延长。",
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "reliability": "原始注册相机地面投影与连续原片/全景共同约束；保守可见铺地子集，未测路缘",
+      "materialRole": "paving",
+      "surfaceY": 0.075
+    },
+    {
+      "id": "east-boundary-chaoyue-short-occluded-interface",
+      "name": "东侧巷道屋檐遮挡短接口",
+      "kind": "walkway",
+      "polygon": [
+        [
+          53.269999999999996,
+          17.0
+        ],
+        [
+          54.11651322298817,
+          24
+        ],
+        [
+          56.85254410711677,
+          24
+        ],
+        [
+          56.67,
+          17.0
+        ]
+      ],
+      "surfaceY": 0.075,
+      "materialRole": "paving",
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "reliability": "用户确认同一条到图书馆的外巷；z17–24短段受屋檐遮挡，边界由两端保守连接，非实测",
+      "placementBasis": "Short occluded interface between independently retained northern controls and first visible southern paving, not a facade-derived road",
+      "notesZh": "北端取已有外巷z17接口，南端取114/118实际可见铺地z24。两端有约1–3米横向差，可能含视图自标定/地面假设误差；不把这7米的转折称为已测路缘。"
+    }
+  ],
+  "regularizedSegments": [
+    {
+      "id": "two-halls-north-service-lane",
+      "name": "图书馆北侧砖铺服务巷",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:282",
+        "immersive:300",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "service-lane-floor-154"
+      ],
+      "form": "straight-parallel",
+      "centerline": [
+        [
+          18.0,
+          48.95858799870954
+        ],
+        [
+          57.3,
+          51.02788329668161
+        ]
+      ],
+      "width": 5.299500483011259,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              57.160674,
+              53.673968
+            ],
+            [
+              57.439326,
+              48.381799
+            ],
+            [
+              18.139326,
+              46.312503
+            ],
+            [
+              17.860674,
+              51.604673
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "east-boundary-chaoyue-library-link",
+      "name": "超越东侧至图书馆侧巷通行带",
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "form": "straight-parallel",
+      "centerline": [
+        [
+          55.4844834235827,
+          24.0
+        ],
+        [
+          56.427177862058954,
+          52.0
+        ]
+      ],
+      "width": 2.9583367096978583,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              54.948847,
+              52.049772
+            ],
+            [
+              57.905509,
+              51.950228
+            ],
+            [
+              56.962814,
+              23.950228
+            ],
+            [
+              54.006153,
+              24.049772
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "east-boundary-chaoyue-short-occluded-interface",
+      "name": "东侧巷道屋檐遮挡短接口",
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "form": "straight-parallel-occluded-interface",
+      "centerline": [
+        [
+          54.97,
+          17.0
+        ],
+        [
+          55.4844834235827,
+          24.0
+        ]
+      ],
+      "width": 2.9583367096978583,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              54.009294,
+              24.108423
+            ],
+            [
+              56.959673,
+              23.891577
+            ],
+            [
+              56.445189,
+              16.891577
+            ],
+            [
+              53.494811,
+              17.108423
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "two-halls-service-junction",
+      "name": "服务巷口转角铺地",
+      "evidence": [
+        "aerial:152",
+        "aerial:154",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "side-junction-floor-152"
+      ],
+      "form": "straight-parallel-junction",
+      "centerline": [
+        [
+          20,
+          50.4
+        ],
+        [
+          16,
+          55
+        ]
+      ],
+      "width": 3.6,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              14.64171,
+              53.818878
+            ],
+            [
+              17.35829,
+              56.181122
+            ],
+            [
+              21.35829,
+              51.581122
+            ],
+            [
+              18.64171,
+              49.218878
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "two-halls-planter-outer-turn",
+      "name": "馆前花坛外侧转角通行地面",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:265",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "planter-outer-turn-154"
+      ],
+      "form": "straight-parallel-junction",
+      "centerline": [
+        [
+          16,
+          55
+        ],
+        [
+          13.5,
+          61
+        ]
+      ],
+      "width": 3.3,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              11.976923,
+              60.365385
+            ],
+            [
+              15.023077,
+              61.634615
+            ],
+            [
+              17.523077,
+              55.634615
+            ],
+            [
+              14.476923,
+              54.365385
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "two-halls-curved-entry-passage",
+      "name": "弧面入口至两馆前场通行地面",
+      "evidence": [
+        "aerial:146",
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-passage-146"
+      ],
+      "form": "smooth-curved-library-apron",
+      "centerline": [
+        [
+          13.5,
+          60.0
+        ],
+        [
+          13.483179253472224,
+          60.870066550925934
+        ],
+        [
+          13.43457986111111,
+          61.731365740740735
+        ],
+        [
+          13.35699609375,
+          62.585546875
+        ],
+        [
+          13.253222222222222,
+          63.434259259259264
+        ],
+        [
+          13.126052517361114,
+          64.27915219907409
+        ],
+        [
+          12.97828125,
+          65.121875
+        ],
+        [
+          12.812702690972221,
+          65.96407696759259
+        ],
+        [
+          12.632111111111112,
+          66.80740740740741
+        ],
+        [
+          12.43930078125,
+          67.653515625
+        ],
+        [
+          12.237065972222222,
+          68.50405092592592
+        ],
+        [
+          12.028200954861113,
+          69.36066261574075
+        ],
+        [
+          11.8155,
+          70.225
+        ],
+        [
+          11.601757378472222,
+          71.09871238425926
+        ],
+        [
+          11.389767361111112,
+          71.98344907407407
+        ],
+        [
+          11.18232421875,
+          72.880859375
+        ],
+        [
+          10.982222222222221,
+          73.79259259259258
+        ],
+        [
+          10.792255642361111,
+          74.72029803240741
+        ],
+        [
+          10.61521875,
+          75.665625
+        ],
+        [
+          10.453905815972222,
+          76.63022280092592
+        ],
+        [
+          10.31111111111111,
+          77.61574074074073
+        ],
+        [
+          10.18962890625,
+          78.62382812499999
+        ],
+        [
+          10.092253472222222,
+          79.65613425925926
+        ],
+        [
+          10.02177907986111,
+          80.71430844907405
+        ],
+        [
+          9.981,
+          81.8
+        ]
+      ],
+      "width": 4.2,
+      "interpretationCorrection": {
+        "originalControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            8.7,
+            73
+          ],
+          [
+            7.8,
+            81.8
+          ]
+        ],
+        "currentControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            10.181,
+            73
+          ],
+          [
+            9.981,
+            81.8
+          ]
+        ],
+        "rawPixelsUnchanged": true,
+        "reasonZh": "用户确认科学馆前厅矩形主体后，重估其外侧已有弧形步行带南段；保留约0.15米名义边缘余量，不把旧手工曲线当实测路缘。"
+      },
+      "polygons": [
+        {
+          "polygon": [
+            [
+              11.384721,
+              60.789621
+            ],
+            [
+              11.340325,
+              61.576135
+            ],
+            [
+              11.268933,
+              62.361955
+            ],
+            [
+              11.172644,
+              63.149311
+            ],
+            [
+              11.053578,
+              63.940257
+            ],
+            [
+              10.913909,
+              64.736691
+            ],
+            [
+              10.75589,
+              65.540379
+            ],
+            [
+              10.581868,
+              66.352982
+            ],
+            [
+              10.394293,
+              67.17608
+            ],
+            [
+              10.195719,
+              68.0112
+            ],
+            [
+              9.988799,
+              68.859824
+            ],
+            [
+              9.776282,
+              69.723411
+            ],
+            [
+              9.561007,
+              70.603397
+            ],
+            [
+              9.34589,
+              71.5012
+            ],
+            [
+              9.133919,
+              72.418221
+            ],
+            [
+              8.928142,
+              73.355837
+            ],
+            [
+              8.731659,
+              74.3154
+            ],
+            [
+              8.547607,
+              75.298226
+            ],
+            [
+              8.379149,
+              76.305596
+            ],
+            [
+              8.22946,
+              77.338743
+            ],
+            [
+              8.101714,
+              78.398859
+            ],
+            [
+              7.999068,
+              79.48709
+            ],
+            [
+              7.92465,
+              80.604541
+            ],
+            [
+              7.881542,
+              81.752285
+            ],
+            [
+              12.080458,
+              81.847715
+            ],
+            [
+              12.118908,
+              80.824076
+            ],
+            [
+              12.185439,
+              79.825178
+            ],
+            [
+              12.277544,
+              78.848797
+            ],
+            [
+              12.392762,
+              77.892738
+            ],
+            [
+              12.528663,
+              76.95485
+            ],
+            [
+              12.68283,
+              76.033024
+            ],
+            [
+              12.852852,
+              75.125196
+            ],
+            [
+              13.036302,
+              74.229348
+            ],
+            [
+              13.23073,
+              73.343498
+            ],
+            [
+              13.433645,
+              72.465698
+            ],
+            [
+              13.642508,
+              71.594028
+            ],
+            [
+              13.854718,
+              70.726589
+            ],
+            [
+              14.067603,
+              69.861501
+            ],
+            [
+              14.278413,
+              68.996902
+            ],
+            [
+              14.484308,
+              68.130951
+            ],
+            [
+              14.682354,
+              67.261833
+            ],
+            [
+              14.869516,
+              66.387775
+            ],
+            [
+              15.042654,
+              65.507059
+            ],
+            [
+              15.198527,
+              64.618047
+            ],
+            [
+              15.3338,
+              63.719208
+            ],
+            [
+              15.445059,
+              62.809139
+            ],
+            [
+              15.528835,
+              61.886597
+            ],
+            [
+              15.581638,
+              60.950512
+            ],
+            [
+              15.6,
+              60.0
+            ],
+            [
+              11.4,
+              60.0
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "two-halls-curved-entry-apron",
+      "name": "图书馆弧面入口外侧铺地",
+      "evidence": [
+        "aerial:152",
+        "aerial:146",
+        "immersive:208",
+        "immersive:265",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-apron-152"
+      ],
+      "form": "rectangular-visible-apron",
+      "centerline": null,
+      "width": null,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              7.0,
+              65.0
+            ],
+            [
+              13.5,
+              65.0
+            ],
+            [
+              13.5,
+              60.0
+            ],
+            [
+              7.0,
+              60.0
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    },
+    {
+      "id": "two-halls-forecourt-front-link",
+      "name": "两馆前场入口灰地接头",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "form": "two-straight-parallel-sections-with-turn",
+      "centerline": [
+        [
+          12.6,
+          67
+        ],
+        [
+          18,
+          84.5
+        ],
+        [
+          22,
+          88
+        ]
+      ],
+      "width": 1.8,
+      "interpretationCorrection": null,
+      "polygons": [
+        {
+          "polygon": [
+            [
+              18.0,
+              84.5
+            ],
+            [
+              17.407346,
+              85.177319
+            ],
+            [
+              21.407346,
+              88.677319
+            ],
+            [
+              22.592654,
+              87.322681
+            ],
+            [
+              18.784733,
+              83.99075
+            ],
+            [
+              13.459988,
+              66.734632
+            ],
+            [
+              11.740012,
+              67.265368
+            ],
+            [
+              17.140012,
+              84.765368
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "qualificationZh": "原像点约束下的规整连续通路解释；直段边线平行、恒宽，宽度与遮挡处含建模估计，不是测绘路缘。"
+    }
+  ],
+  "regularization": {
+    "policyZh": "用户要求建筑大体方正、道路基本直；可合理推断遮挡的连续通路，保留原观测作对照。",
+    "serviceLaneSharedDirection": {
+      "zSlopePerX": 0.05265382437587962,
+      "centerIntercept": 48.01081915994371,
+      "perpendicularWidth": 5.299500483011259,
+      "controlledBy": "service-lane-floor-154",
+      "straightVertexIndices": [
+        0,
+        8,
+        9,
+        10,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "eastLaneSharedDirection": {
+      "xSlopePerZ": 0.033667658517008925,
+      "centerIntercept": 54.67645961917449,
+      "perpendicularWidth": 2.9583367096978583
+    },
+    "partitionOrder": [
+      "two-halls-north-service-lane",
+      "east-boundary-chaoyue-library-link",
+      "east-boundary-chaoyue-short-occluded-interface",
+      "two-halls-service-junction",
+      "two-halls-planter-outer-turn",
+      "two-halls-curved-entry-passage",
+      "two-halls-curved-entry-apron",
+      "two-halls-forecourt-front-link"
+    ],
+    "segmentCount": 8,
+    "renderPartitionCount": 9,
+    "originalObservedUnionArea": 517.3626242483355,
+    "exactNewPavingUnionArea": 476.5066153049143,
+    "exactPairwiseRenderOverlapAreaMax": 4.6856775404620576e-08,
+    "existingForecourtOverlapArea": 0.0,
+    "existingNorthernLaneOverlapArea": 0.0,
+    "reservedPlanterOverlapArea": 0.0,
+    "unionPolygons": [
+      {
+        "polygon": [
+          [
+            18.139326,
+            46.312503
+          ],
+          [
+            17.94405,
+            50.021187
+          ],
+          [
+            14.64171,
+            53.818878
+          ],
+          [
+            16.0,
+            55.0
+          ],
+          [
+            14.476923,
+            54.365385
+          ],
+          [
+            12.129167,
+            60.0
+          ],
+          [
+            11.4,
+            60.0
+          ],
+          [
+            7.0,
+            60.0
+          ],
+          [
+            7.0,
+            65.0
+          ],
+          [
+            10.862138,
+            65.0
+          ],
+          [
+            10.75589,
+            65.540379
+          ],
+          [
+            10.581868,
+            66.352982
+          ],
+          [
+            10.394293,
+            67.17608
+          ],
+          [
+            10.195719,
+            68.0112
+          ],
+          [
+            9.988799,
+            68.859824
+          ],
+          [
+            9.776282,
+            69.723411
+          ],
+          [
+            9.561007,
+            70.603397
+          ],
+          [
+            9.34589,
+            71.5012
+          ],
+          [
+            9.133919,
+            72.418221
+          ],
+          [
+            8.928142,
+            73.355837
+          ],
+          [
+            8.731659,
+            74.3154
+          ],
+          [
+            8.547607,
+            75.298226
+          ],
+          [
+            8.379149,
+            76.305596
+          ],
+          [
+            8.22946,
+            77.338743
+          ],
+          [
+            8.101714,
+            78.398859
+          ],
+          [
+            7.999068,
+            79.48709
+          ],
+          [
+            7.92465,
+            80.604541
+          ],
+          [
+            7.881542,
+            81.752285
+          ],
+          [
+            12.080458,
+            81.847715
+          ],
+          [
+            12.118908,
+            80.824076
+          ],
+          [
+            12.185439,
+            79.825178
+          ],
+          [
+            12.277544,
+            78.848797
+          ],
+          [
+            12.392762,
+            77.892738
+          ],
+          [
+            12.528663,
+            76.95485
+          ],
+          [
+            12.68283,
+            76.033024
+          ],
+          [
+            12.852852,
+            75.125196
+          ],
+          [
+            13.036302,
+            74.229348
+          ],
+          [
+            13.23073,
+            73.343498
+          ],
+          [
+            13.395544,
+            72.63052
+          ],
+          [
+            15.9803,
+            81.007041
+          ],
+          [
+            17.731394,
+            80.577151
+          ],
+          [
+            14.22529,
+            69.214777
+          ],
+          [
+            14.278413,
+            68.996902
+          ],
+          [
+            14.484308,
+            68.130951
+          ],
+          [
+            14.682354,
+            67.261833
+          ],
+          [
+            14.869516,
+            66.387775
+          ],
+          [
+            15.042654,
+            65.507059
+          ],
+          [
+            15.198527,
+            64.618047
+          ],
+          [
+            15.3338,
+            63.719208
+          ],
+          [
+            15.445059,
+            62.809139
+          ],
+          [
+            15.528835,
+            61.886597
+          ],
+          [
+            15.581638,
+            60.950512
+          ],
+          [
+            15.594936,
+            60.262154
+          ],
+          [
+            17.312101,
+            56.140958
+          ],
+          [
+            17.35829,
+            56.181122
+          ],
+          [
+            21.185577,
+            51.779742
+          ],
+          [
+            57.160674,
+            53.673968
+          ],
+          [
+            57.250274,
+            51.972288
+          ],
+          [
+            57.905509,
+            51.950228
+          ],
+          [
+            56.962814,
+            23.950228
+          ],
+          [
+            55.484484,
+            24.0
+          ],
+          [
+            56.959673,
+            23.891577
+          ],
+          [
+            56.453158,
+            17.0
+          ],
+          [
+            54.97,
+            17.0
+          ],
+          [
+            53.494811,
+            17.108423
+          ],
+          [
+            54.007142,
+            24.079134
+          ],
+          [
+            54.007142,
+            24.07914
+          ],
+          [
+            54.820713,
+            48.243919
+          ]
+        ],
+        "holes": []
+      },
+      {
+        "polygon": [
+          [
+            19.651,
+            85.995
+          ],
+          [
+            16.046878,
+            81.222805
+          ],
+          [
+            17.140012,
+            84.765368
+          ],
+          [
+            18.0,
+            84.5
+          ],
+          [
+            17.407346,
+            85.177319
+          ],
+          [
+            21.407346,
+            88.677319
+          ],
+          [
+            21.554316,
+            88.509353
+          ]
+        ],
+        "holes": []
+      }
+    ],
+    "sourceRoadObservationsUnchanged": true,
+    "overlayPrecisionMetres": 1e-06,
+    "connectedIncludingExistingForecourtAndNorthernLane": true,
+    "northInterfaceEstimateZh": "z17–24连接北端与首次可见南段，只保留一个合理直段转折，非已测道路弯折。",
+    "closedPassagesInvented": false
+  },
+  "existingFeatureReferences": [
+    "library-science-visible-forecourt-paving",
+    "boxue-east-service-lane"
+  ],
+  "excludedPavingPolygons": [
+    {
+      "id": "library-entry-planter-reserved",
+      "polygon": [
+        [
+          23.599928440662612,
+          54.55311510564986
+        ],
+        [
+          22.1565399936153,
+          56.51079197602427
+        ],
+        [
+          20.050211993327682,
+          57.19738462846717
+        ],
+        [
+          18.03140709467286,
+          59.17201413280561
+        ],
+        [
+          16.155057760587148,
+          59.65487594823048
+        ],
+        [
+          17.338528261857334,
+          56.677624807370094
+        ],
+        [
+          19.740690829265642,
+          55.02967307062494
+        ]
+      ],
+      "sourceSections": [
+        "planter-exclusion-152"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "fromId": "two-halls-north-service-lane",
+      "toId": "east-boundary-chaoyue-library-link",
+      "sharedBoundaryLengthMetres": 6.2177031272833165,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-north-service-lane",
+      "toId": "two-halls-service-junction",
+      "sharedBoundaryLengthMetres": 4.915188337525523,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "east-boundary-chaoyue-library-link",
+      "toId": "east-boundary-chaoyue-short-occluded-interface",
+      "sharedBoundaryLengthMetres": 1.5085532685269594,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "east-boundary-chaoyue-short-occluded-interface",
+      "toId": "boxue-east-service-lane",
+      "sharedBoundaryLengthMetres": 1.483158000000003,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-service-junction",
+      "toId": "two-halls-planter-outer-turn",
+      "sharedBoundaryLengthMetres": 1.7387910144594694,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-planter-outer-turn",
+      "toId": "two-halls-curved-entry-passage",
+      "sharedBoundaryLengthMetres": 5.18266653846171,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-curved-entry-passage",
+      "toId": "two-halls-curved-entry-apron",
+      "sharedBoundaryLengthMetres": 5.036609008532339,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-curved-entry-passage",
+      "toId": "two-halls-forecourt-front-link-piece-2",
+      "sharedBoundaryLengthMetres": 3.5150990301833445,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-forecourt-front-link",
+      "toId": "library-science-visible-forecourt-paving",
+      "sharedBoundaryLengthMetres": 9.13376583758281,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    },
+    {
+      "fromId": "two-halls-forecourt-front-link-piece-2",
+      "toId": "library-science-visible-forecourt-paving",
+      "sharedBoundaryLengthMetres": 1.8030905714733265,
+      "exactOverlapAreaSquareMetres": 0.0,
+      "kind": "regularized-shared-boundary-or-junction"
+    }
+  ],
+  "eastLaneFit": {
+    "controls": [
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          52,
+          620
+        ],
+        "campusXZ": [
+          57.22390773525471,
+          24.096211280357437
+        ],
+        "xResidualMetresApproximate": 0.36733921471146824,
+        "regularizedXResidualMetresApproximate": 0.25617865874858625
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          68,
+          598
+        ],
+        "campusXZ": [
+          57.155413322427634,
+          27.473905636334436
+        ],
+        "xResidualMetresApproximate": 0.15755951323394535,
+        "regularizedXResidualMetresApproximate": 0.07396518576964572
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          86,
+          574
+        ],
+        "campusXZ": [
+          57.01326594329427,
+          31.372216795980748
+        ],
+        "xResidualMetresApproximate": -0.14764999035282012,
+        "regularizedXResidualMetresApproximate": -0.19942920227973393
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          106,
+          550
+        ],
+        "campusXZ": [
+          56.625847445230946,
+          35.51285261689982
+        ],
+        "xResidualMetresApproximate": -0.7082667904234652,
+        "regularizedXResidualMetresApproximate": -0.7262532132050581
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          122,
+          526
+        ],
+        "campusXZ": [
+          56.69879708982121,
+          39.9218055795877
+        ],
+        "xResidualMetresApproximate": -0.8197388626404933,
+        "regularizedXResidualMetresApproximate": -0.8017426913801216
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "east",
+        "pixel": [
+          135,
+          505
+        ],
+        "campusXZ": [
+          56.89092552797369,
+          44.01912500194025
+        ],
+        "xResidualMetresApproximate": -0.7989968485603325,
+        "regularizedXResidualMetresApproximate": -0.7475614043745156
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          156,
+          510
+        ],
+        "campusXZ": [
+          53.8502668120838,
+          43.012646126286484
+        ],
+        "xResidualMetresApproximate": -0.7444817526853595,
+        "regularizedXResidualMetresApproximate": -0.7943214443925781
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          143,
+          531
+        ],
+        "campusXZ": [
+          53.744254332084495,
+          38.96971700900892
+        ],
+        "xResidualMetresApproximate": -0.7488002561937044,
+        "regularizedXResidualMetresApproximate": -0.7642179674629124
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          128,
+          555
+        ],
+        "campusXZ": [
+          53.646119548018234,
+          34.617146944672925
+        ],
+        "xResidualMetresApproximate": -0.7374524980342652,
+        "regularizedXResidualMetresApproximate": -0.7158119089317534
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          111,
+          577
+        ],
+        "campusXZ": [
+          53.93065124476081,
+          30.85891793273639
+        ],
+        "xResidualMetresApproximate": -0.35838804009282665,
+        "regularizedXResidualMetresApproximate": -0.3047494411865823
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          94,
+          599
+        ],
+        "campusXZ": [
+          54.19922747148401,
+          27.302830465968185
+        ],
+        "xResidualMetresApproximate": -0.0003636274739408085,
+        "regularizedXResidualMetresApproximate": 0.08355192402438294
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-114",
+        "side": "west",
+        "pixel": [
+          75,
+          622
+        ],
+        "campusXZ": [
+          54.596500679822995,
+          23.784832429212173
+        ],
+        "xResidualMetresApproximate": 0.48539968278551415,
+        "regularizedXResidualMetresApproximate": 0.5992678889283792
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "east",
+        "pixel": [
+          14,
+          665
+        ],
+        "campusXZ": [
+          57.665919622369955,
+          33.52090696712338
+        ],
+        "xResidualMetresApproximate": 0.4151263111226484,
+        "regularizedXResidualMetresApproximate": 0.380883109855066
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "east",
+        "pixel": [
+          35,
+          635
+        ],
+        "campusXZ": [
+          57.69078125793649,
+          37.68950136638266
+        ],
+        "xResidualMetresApproximate": 0.2656201676970529,
+        "regularizedXResidualMetresApproximate": 0.2653979326914264
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "east",
+        "pixel": [
+          54,
+          605
+        ],
+        "campusXZ": [
+          57.93526535884658,
+          42.161864158727724
+        ],
+        "xResidualMetresApproximate": 0.3230301874523891,
+        "regularizedXResidualMetresApproximate": 0.35930805034466173
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "east",
+        "pixel": [
+          73,
+          574
+        ],
+        "campusXZ": [
+          58.277997955062375,
+          47.137972074731096
+        ],
+        "xResidualMetresApproximate": 0.45761759077226416,
+        "regularizedXResidualMetresApproximate": 0.5345067445006719
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "east",
+        "pixel": [
+          91,
+          546
+        ],
+        "campusXZ": [
+          58.51117997490131,
+          51.97768894804737
+        ],
+        "xResidualMetresApproximate": 0.4883595069875746,
+        "regularizedXResidualMetresApproximate": 0.6047468293297886
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "west",
+        "pixel": [
+          116,
+          550
+        ],
+        "campusXZ": [
+          55.24022111435734,
+          51.26220528706904
+        ],
+        "xResidualMetresApproximate": 0.43796693892282224,
+        "regularizedXResidualMetresApproximate": 0.31788951713986946
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "west",
+        "pixel": [
+          99,
+          578
+        ],
+        "campusXZ": [
+          55.00934534519125,
+          46.46998929124189
+        ],
+        "xResidualMetresApproximate": 0.32763236320397904,
+        "regularizedXResidualMetresApproximate": 0.2483564396610356
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "west",
+        "pixel": [
+          80,
+          608
+        ],
+        "campusXZ": [
+          54.86396143559989,
+          41.69443285390217
+        ],
+        "xResidualMetresApproximate": 0.3023706002005162,
+        "regularizedXResidualMetresApproximate": 0.2637543334307335
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "west",
+        "pixel": [
+          61,
+          637
+        ],
+        "campusXZ": [
+          54.79884995742552,
+          37.395681305508916
+        ],
+        "xResidualMetresApproximate": 0.3453879380953123,
+        "regularizedXResidualMetresApproximate": 0.3433717544371282
+      },
+      {
+        "sourceSection": "east-side-visible-pavement-118",
+        "side": "west",
+        "pixel": [
+          39,
+          666
+        ],
+        "campusXZ": [
+          55.04316302519918,
+          33.37924273810842
+        ],
+        "xResidualMetresApproximate": 0.6907286512721807,
+        "regularizedXResidualMetresApproximate": 0.7229089043525732
+      }
+    ],
+    "fitBySide": {
+      "west": [
+        53.19645317478362,
+        0.033667658517008925
+      ],
+      "east": [
+        56.156466063565354,
+        0.033667658517008925
+      ]
+    },
+    "rawIndependentSideFits": {
+      "west": [
+        53.51282827947706,
+        0.025153539312962686
+      ],
+      "east": [
+        55.84865015750277,
+        0.041828914567250006
+      ]
+    },
+    "observationMeaning": "Original visible pavement controls retained; regularized fit uses one shared direction and constant width, not surveyed curb",
+    "perViewSideFits": {
+      "east-side-visible-pavement-114": {
+        "west": [
+          55.27518703661504,
+          -0.038701855555548004
+        ],
+        "east": [
+          57.74149903809221,
+          -0.023917638531954263
+        ]
+      },
+      "east-side-visible-pavement-118": {
+        "west": [
+          54.393155661506846,
+          0.014223313525745403
+        ],
+        "east": [
+          55.91452444934241,
+          0.049454676077699065
+        ]
+      }
+    },
+    "stopAtSouthZ": 52,
+    "continueBehindScience": false,
+    "noteZh": "南段到图书馆北侧服务铺地，关闭卷帘门和图书馆主体阻止继续向南/向东穿越；不生成绕科学馆后方的连接。"
+  },
+  "unresolved": [
+    {
+      "id": "garage-and-washtrough-turn",
+      "reasonZh": "300秒两扇卷帘门关闭；303秒绕到红砖楼水槽一侧为真实右转，但该窄巷尚无独立全局相机控制，本轮不生成外接环路。",
+      "evidence": [
+        "immersive:300",
+        "immersive:303",
+        "immersive:312.9"
+      ]
+    },
+    {
+      "id": "science-closed-entry",
+      "reasonZh": "主片190–200秒只在关闭金属门外看见玻璃屋顶，不是穿过科学馆的连续通道。",
+      "evidence": [
+        "immersive:190",
+        "immersive:195"
+      ]
+    }
+  ],
+  "buildingCorrectionSuggestions": [],
+  "reviewMetrics": {
+    "featureCount": 9,
+    "semanticSegmentCount": 8,
+    "rawObservedFeatureCount": 8,
+    "areaSquareMetresApproximate": {
+      "two-halls-north-service-lane": 208.559,
+      "east-boundary-chaoyue-library-link": 73.782,
+      "east-boundary-chaoyue-short-occluded-interface": 20.64,
+      "two-halls-service-junction": 16.918,
+      "two-halls-planter-outer-turn": 20.997,
+      "two-halls-curved-entry-passage": 89.403,
+      "two-halls-curved-entry-apron": 21.055,
+      "two-halls-forecourt-front-link": 6.551,
+      "two-halls-forecourt-front-link-piece-2": 18.6
+    },
+    "serviceLane152IndependentFloorCoverage": 1.0,
+    "groundHeightAssumption": 0,
+    "groundHeightSensitivityRange": [
+      -0.25,
+      0.25
+    ],
+    "selfRoundtripMaxPixels": 2.2585944051574783e-11,
+    "overlapRasterStepMetres": 0.08,
+    "modelOverlapCount": 0,
+    "pavingUnionAreaSquareMetresApproximate": 476.507,
+    "maxExactRenderOverlapArea": 4.6856775404620576e-08,
+    "reservedPlanterOverlapSquareMetres": {
+      "two-halls-north-service-lane": 0.0,
+      "east-boundary-chaoyue-library-link": 0.0,
+      "east-boundary-chaoyue-short-occluded-interface": 0.0,
+      "two-halls-service-junction": 0.0,
+      "two-halls-planter-outer-turn": 0.0,
+      "two-halls-curved-entry-passage": 0.0,
+      "two-halls-curved-entry-apron": 0.0,
+      "two-halls-forecourt-front-link": 0.0,
+      "two-halls-forecourt-front-link-piece-2": 0.0
+    },
+    "newFeaturesConnectedToNorthernLane": true,
+    "northernLaneConnectedToExistingForecourt": true,
+    "eastLaneVisibleFitMaxResidualMetresApproximate": 0.8197388626404933,
+    "eastLaneRegularizedFitMaxResidualMetresApproximate": 0.8017426913801216
+  },
+  "supersededGroundFeatureIds": [
+    "aerial-coarse-152000-library-front-apron-visible",
+    "aerial-coarse-152000-library-side-junction-visible",
+    "aerial-coarse-152000-library-service-lane-visible"
+  ],
+  "limitationsZh": [
+    "原观测按Y=0求交保留；最终道路按用户要求规整，直段恒宽、边线平行，遮挡段允许合理连续解释，不能称测绘路缘。",
+    "原相机、自标定和整体约±15%尺度误差不在像素扰动统计中。",
+    "全景46d只用于铺装、树池与通行语义，未把未独立通过的全景位姿当米制控制。",
+    "不穿越关闭卷帘门或科学馆金属门，不推测室内互通，不把313秒剪辑跳跃补成连续路线。"
+  ]
+}

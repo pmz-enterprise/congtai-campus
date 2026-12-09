@@ -1,0 +1,2702 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinatePolicyZh": "构件只在现方正父part边的局部坐标生成，源像点/相机/真实点云不动；全景未metric定位的局部窗跨只作显式标注的显示分布估计。",
+  "facades": [
+    {
+      "id": "shiben-main-axis-end",
+      "entityId": "shiben",
+      "partId": "shiben-main",
+      "edgeIndex": 3,
+      "role": "main-axis-end",
+      "sourceIds": [
+        "panorama:12e6d2e89877d04e:r",
+        "aerial:170"
+      ],
+      "sourceObservations": {
+        "panoramaFile": "reference/panorama/cm720-201998c0555be124/scenes/12e6d2e89877d04e/l3/pano_r.png",
+        "readableName": "师本楼",
+        "visibleUpperWindowColumns": 1,
+        "visibleUpperWindowRows": 3,
+        "entranceObservationZh": "灰白石纹矩形门套、红褐双门、约三级灰阶、两根金白多球灯；门与上方中央窗不被ivy覆盖。",
+        "metricPoseAvailable": false
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 1937,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.5
+        ],
+        "windowWidth": 1.9,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 5.98,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 9.27,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 12.68,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          }
+        ],
+        "entry": {
+          "t": 0.5,
+          "outerWidth": 4.4,
+          "topY": 3.85,
+          "thresholdY": 0.45,
+          "doorWidth": 1.95,
+          "doorTopY": 3.08,
+          "stepCount": 3,
+          "stepRun": 0.22,
+          "lampSpacing": 6.2,
+          "label": "师本楼",
+          "labelWidth": 3.65,
+          "dimensionsEstimated": true,
+          "approachSurfaceY": 0.16,
+          "actualStepTopY": [
+            0.45,
+            0.35333333333333333,
+            0.25666666666666665
+          ],
+          "stepPolicyZh": "现approach顶Y0.16，三级阶顶0.45/0.353333/0.256667，最低级不埋入路面；顶台接门槛0.45，不移动既有道路。"
+        },
+        "ivy": {
+          "density": 0.82,
+          "strips": [
+            [
+              0.025,
+              0.37,
+              0.7,
+              13.9
+            ],
+            [
+              0.63,
+              0.975,
+              0.7,
+              13.9
+            ],
+            [
+              0.37,
+              0.63,
+              6.8,
+              7.6
+            ],
+            [
+              0.37,
+              0.63,
+              10.25,
+              10.8
+            ],
+            [
+              0.37,
+              0.63,
+              13.5,
+              14.2
+            ]
+          ],
+          "continuousClusters": true,
+          "clusterPolicyZh": "叶簇仅在原有源支持strip内连片分布；空间团簇信号+抖动留裸墙，窗口/门/AC有扩大排除，不是全墙刷绿。每个较大形片代表叶簇而非单叶。"
+        },
+        "rowHeightPolicyZh": "三上窗名义显示行位采用同楼已读出约6/9.3/12.7m的楼层窗高参照；此全景无metric pose，不宣称主轴窗独立测高。与门名字牌保持间隔。",
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.5
+          ],
+          "windowRows": [
+            {
+              "centerY": 5.98,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 9.27,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 12.68,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            }
+          ]
+        },
+        "completionPolicyZh": "主路端按本面的全景保留入口上方中轴三窗，撤销从另一端类比补入的四列侧窗；完整长墙规则不套用到走廊端面。"
+      }
+    },
+    {
+      "id": "chaoyue-main-axis-end",
+      "entityId": "chaoyue",
+      "partId": "chaoyue-main",
+      "edgeIndex": 1,
+      "role": "main-axis-end",
+      "sourceIds": [
+        "panorama:12e6d2e89877d04e:l",
+        "aerial:170"
+      ],
+      "sourceObservations": {
+        "panoramaFile": "reference/panorama/cm720-201998c0555be124/scenes/12e6d2e89877d04e/l3/pano_l.png",
+        "readableName": "超越楼",
+        "visibleUpperWindowColumns": 1,
+        "visibleUpperWindowRows": 3,
+        "entranceObservationZh": "灰白石纹矩形门套、红褐双门、约三级灰阶、两根金白多球灯；门与上方中央窗不被ivy覆盖。",
+        "metricPoseAvailable": false
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2054,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.5
+        ],
+        "windowWidth": 1.9,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 5.98,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 9.27,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 12.68,
+            "bays": [
+              0
+            ],
+            "width": 1.85,
+            "height": 1.85,
+            "securityBars": true,
+            "visibility": "source-visible-central-corridor-window",
+            "observedBays": [
+              0
+            ],
+            "inferredBays": []
+          }
+        ],
+        "entry": {
+          "t": 0.5,
+          "outerWidth": 4.4,
+          "topY": 3.85,
+          "thresholdY": 0.45,
+          "doorWidth": 1.95,
+          "doorTopY": 3.08,
+          "stepCount": 3,
+          "stepRun": 0.22,
+          "lampSpacing": 6.2,
+          "label": "超越楼",
+          "labelWidth": 3.65,
+          "dimensionsEstimated": true,
+          "approachSurfaceY": 0.16,
+          "actualStepTopY": [
+            0.45,
+            0.35333333333333333,
+            0.25666666666666665
+          ],
+          "stepPolicyZh": "现approach顶Y0.16，三级阶顶0.45/0.353333/0.256667，最低级不埋入路面；顶台接门槛0.45，不移动既有道路。"
+        },
+        "ivy": {
+          "density": 0.82,
+          "strips": [
+            [
+              0.025,
+              0.37,
+              0.7,
+              13.9
+            ],
+            [
+              0.63,
+              0.975,
+              0.7,
+              13.9
+            ],
+            [
+              0.37,
+              0.63,
+              6.8,
+              7.6
+            ],
+            [
+              0.37,
+              0.63,
+              10.25,
+              10.8
+            ],
+            [
+              0.37,
+              0.63,
+              13.5,
+              14.2
+            ]
+          ],
+          "continuousClusters": true,
+          "clusterPolicyZh": "叶簇仅在原有源支持strip内连片分布；空间团簇信号+抖动留裸墙，窗口/门/AC有扩大排除，不是全墙刷绿。每个较大形片代表叶簇而非单叶。"
+        },
+        "rowHeightPolicyZh": "三上窗名义显示行位采用同楼已读出约6/9.3/12.7m的楼层窗高参照；此全景无metric pose，不宣称主轴窗独立测高。与门名字牌保持间隔。",
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.5
+          ],
+          "windowRows": [
+            {
+              "centerY": 5.98,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 9.27,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 12.68,
+              "bays": [
+                0
+              ],
+              "width": 1.85,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            }
+          ]
+        },
+        "completionPolicyZh": "主路端按本面的全景保留入口上方中轴三窗，撤销从另一端类比补入的四列侧窗；完整长墙规则不套用到走廊端面。"
+      }
+    },
+    {
+      "id": "shiben-south-visible",
+      "entityId": "shiben",
+      "partId": "shiben-main",
+      "edgeIndex": 0,
+      "role": "south-long-wall",
+      "sourceIds": [
+        "aerial:170"
+      ],
+      "sourceObservations": {
+        "sourceImage": "reference/spatial-layout/south-teaching-facade-review/aerial-170.00.jpg",
+        "sourceWidth": 1920,
+        "topRowPixels": [
+          [
+            140,
+            318
+          ],
+          [
+            190,
+            318
+          ],
+          [
+            240,
+            318
+          ],
+          [
+            292,
+            318
+          ],
+          [
+            342,
+            318
+          ],
+          [
+            393,
+            318
+          ],
+          [
+            445,
+            318
+          ],
+          [
+            498,
+            318
+          ],
+          [
+            550,
+            318
+          ],
+          [
+            601,
+            318
+          ],
+          [
+            650,
+            318
+          ],
+          [
+            704,
+            318
+          ]
+        ],
+        "topRowCount": 12,
+        "lowerRowsOccludedBy": "foreground blue metal roof",
+        "airConditionerPixelsApprox": [
+          [
+            140,
+            348
+          ],
+          [
+            350,
+            350
+          ],
+          [
+            605,
+            349
+          ]
+        ],
+        "notesZh": "顶排12列；次排仅东端两窗较清楚，其余下层被前景蓝屋顶挡，不复制48全窗。"
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2036,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.041666666666666664,
+          0.125,
+          0.20833333333333334,
+          0.2916666666666667,
+          0.375,
+          0.4583333333333333,
+          0.5416666666666666,
+          0.625,
+          0.7083333333333334,
+          0.7916666666666666,
+          0.875,
+          0.9583333333333334
+        ],
+        "windowWidth": 2.0,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 2.35,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 5.85,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 9.25,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              0,
+              1
+            ],
+            "inferredBays": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 12.65,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "inferredBays": [],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          }
+        ],
+        "airConditioners": [
+          {
+            "t": 0.94,
+            "centerY": 10.96
+          },
+          {
+            "t": 0.59,
+            "centerY": 10.96
+          },
+          {
+            "t": 0.17,
+            "centerY": 10.96
+          }
+        ],
+        "ivy": {
+          "density": 0.23,
+          "strips": [
+            [
+              0.06,
+              0.28,
+              10.3,
+              13.8
+            ],
+            [
+              0.41,
+              0.56,
+              10.3,
+              13.8
+            ],
+            [
+              0.72,
+              0.88,
+              10.3,
+              13.8
+            ]
+          ]
+        },
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.041666666666666664,
+            0.125,
+            0.20833333333333334,
+            0.2916666666666667,
+            0.375,
+            0.4583333333333333,
+            0.5416666666666666,
+            0.625,
+            0.7083333333333334,
+            0.7916666666666666,
+            0.875,
+            0.9583333333333334
+          ],
+          "windowRows": [
+            {
+              "centerY": 12.65,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "width": 2.0,
+              "height": 1.9,
+              "securityBars": false,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 9.25,
+              "bays": [
+                0,
+                1
+              ],
+              "width": 2.0,
+              "height": 1.9,
+              "securityBars": false,
+              "visibility": "source-visible-east-end-only"
+            }
+          ]
+        },
+        "completionPolicyZh": "补齐本面四层重复窗格；原观察另存，新增隐藏窗格标推断，门/桥接点留位，北墙列数按同栋长墙节奏估计。"
+      }
+    },
+    {
+      "id": "chaoyue-south-visible",
+      "entityId": "chaoyue",
+      "partId": "chaoyue-main",
+      "edgeIndex": 0,
+      "role": "south-long-wall",
+      "sourceIds": [
+        "aerial:170"
+      ],
+      "sourceObservations": {
+        "sourceImage": "reference/spatial-layout/south-teaching-facade-review/aerial-170.00.jpg",
+        "sourceWidth": 1920,
+        "topRowPixels": [
+          [
+            1257,
+            319
+          ],
+          [
+            1309,
+            319
+          ],
+          [
+            1362,
+            319
+          ],
+          [
+            1412,
+            319
+          ],
+          [
+            1463,
+            319
+          ],
+          [
+            1514,
+            319
+          ],
+          [
+            1565,
+            319
+          ],
+          [
+            1618,
+            319
+          ],
+          [
+            1670,
+            319
+          ],
+          [
+            1723,
+            319
+          ],
+          [
+            1777,
+            319
+          ],
+          [
+            1831,
+            319
+          ]
+        ],
+        "topRowCount": 12,
+        "lowerRowsOccludedBy": "right half foreground structure/trees",
+        "airConditionerPairPixelsApprox": [
+          [
+            1287,
+            346
+          ],
+          [
+            1392,
+            346
+          ],
+          [
+            1497,
+            346
+          ],
+          [
+            1600,
+            346
+          ],
+          [
+            1704,
+            346
+          ],
+          [
+            1810,
+            346
+          ]
+        ],
+        "notesZh": "顶排12列与六组上下双机清楚；二排仅左侧约七跨、三排左侧约五跨、底排左侧约三跨不完全被挡，按局部渲染。"
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2153,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.041666666666666664,
+          0.125,
+          0.20833333333333334,
+          0.2916666666666667,
+          0.375,
+          0.4583333333333333,
+          0.5416666666666666,
+          0.625,
+          0.7083333333333334,
+          0.7916666666666666,
+          0.875,
+          0.9583333333333334
+        ],
+        "windowWidth": 2.02,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 2.35,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              9,
+              10,
+              11
+            ],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 5.85,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 9.28,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 12.75,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "inferredBays": [],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          }
+        ],
+        "airConditioners": [
+          {
+            "t": 0.08333333333333333,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.08333333333333333,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.25,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.25,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.4166666666666667,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.4166666666666667,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.5833333333333334,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.5833333333333334,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.75,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.75,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.9166666666666666,
+            "centerY": 11.2
+          },
+          {
+            "t": 0.9166666666666666,
+            "centerY": 10.65
+          },
+          {
+            "t": 0.76,
+            "centerY": 7.8
+          },
+          {
+            "t": 0.76,
+            "centerY": 7.2
+          },
+          {
+            "t": 0.93,
+            "centerY": 7.8
+          },
+          {
+            "t": 0.93,
+            "centerY": 7.2
+          }
+        ],
+        "ivy": {
+          "density": 0.32,
+          "strips": [
+            [
+              0.06,
+              0.25,
+              10.4,
+              14
+            ],
+            [
+              0.43,
+              0.62,
+              10.4,
+              14
+            ],
+            [
+              0.78,
+              0.96,
+              1,
+              14
+            ]
+          ]
+        },
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.041666666666666664,
+            0.125,
+            0.20833333333333334,
+            0.2916666666666667,
+            0.375,
+            0.4583333333333333,
+            0.5416666666666666,
+            0.625,
+            0.7083333333333334,
+            0.7916666666666666,
+            0.875,
+            0.9583333333333334
+          ],
+          "windowRows": [
+            {
+              "centerY": 12.75,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "width": 2.02,
+              "height": 1.9,
+              "securityBars": false,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 9.28,
+              "bays": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "width": 2.02,
+              "height": 1.9,
+              "securityBars": false,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 5.85,
+              "bays": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "width": 2.02,
+              "height": 1.9,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 2.35,
+              "bays": [
+                9,
+                10,
+                11
+              ],
+              "width": 2.02,
+              "height": 1.65,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            }
+          ]
+        },
+        "completionPolicyZh": "补齐本面四层重复窗格；原观察另存，新增隐藏窗格标推断，门/桥接点留位，北墙列数按同栋长墙节奏估计。"
+      }
+    },
+    {
+      "id": "shiben-north-local-patch",
+      "entityId": "shiben",
+      "partId": "shiben-main",
+      "edgeIndex": 2,
+      "role": "garden-north-partial",
+      "sourceIds": [
+        "panorama:15f56832827668b7:f",
+        "panorama:15f56832827668b7:r",
+        "aerial:68"
+      ],
+      "sourceObservations": {
+        "panoramaFiles": [
+          "reference/panorama/cm720-201998c0555be124/scenes/15f56832827668b7/l3/pano_f.png",
+          "reference/panorama/cm720-201998c0555be124/scenes/15f56832827668b7/l3/pano_r.png"
+        ],
+        "visibleLocalWindowBays": 6,
+        "fullBuildingBayCountKnown": false,
+        "metricPoseAvailable": false,
+        "notesZh": "局部六个连续窗跨，边缘一跨截断；低两排密白竖防盗栅，3个较清楚低外机和至少2个高外机。局部不能映射全楼第几列。"
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2374,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.041666666666666664,
+          0.125,
+          0.20833333333333334,
+          0.2916666666666667,
+          0.375,
+          0.4583333333333333,
+          0.5416666666666666,
+          0.625,
+          0.7083333333333334,
+          0.7916666666666666,
+          0.875,
+          0.9583333333333334
+        ],
+        "windowWidth": 2.03,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 1.95,
+            "bays": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 5.45,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 8.95,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 12.45,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          }
+        ],
+        "airConditioners": [
+          {
+            "t": 0.32,
+            "centerY": 3.5
+          },
+          {
+            "t": 0.52,
+            "centerY": 3.5
+          },
+          {
+            "t": 0.73,
+            "centerY": 3.5
+          },
+          {
+            "t": 0.36,
+            "centerY": 7
+          },
+          {
+            "t": 0.66,
+            "centerY": 7
+          }
+        ],
+        "ivy": {
+          "density": 0.59,
+          "strips": [
+            [
+              0.08,
+              0.22,
+              0.6,
+              13.9
+            ],
+            [
+              0.28,
+              0.7,
+              0.6,
+              12.4
+            ],
+            [
+              0.78,
+              0.94,
+              0.6,
+              13.9
+            ]
+          ],
+          "continuousClusters": true,
+          "clusterPolicyZh": "叶簇仅在原有源支持strip内连片分布；空间团簇信号+抖动留裸墙，窗口/门/AC有扩大排除，不是全墙刷绿。每个较大形片代表叶簇而非单叶。"
+        },
+        "placementConfidenceZh": "局部六跨形态来自原全景；在current north墙上的u分布为解释估计，非精确全景外参。",
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.25,
+            0.35,
+            0.45,
+            0.55,
+            0.65,
+            0.75
+          ],
+          "windowRows": [
+            {
+              "centerY": 1.95,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "width": 2.03,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-local-patch-position-estimated"
+            },
+            {
+              "centerY": 5.45,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "width": 2.03,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-local-patch-position-estimated"
+            },
+            {
+              "centerY": 8.95,
+              "bays": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "width": 2.03,
+              "height": 1.85,
+              "securityBars": false,
+              "visibility": "partial-upper-row-visible;display-placement-estimated"
+            }
+          ]
+        },
+        "completionPolicyZh": "补齐本面四层重复窗格；原观察另存，新增隐藏窗格标推断，门/桥接点留位，北墙列数按同栋长墙节奏估计。",
+        "groundDoorCandidates": [
+          {
+            "t": 0.20833333333333334,
+            "width": 1.9,
+            "height": 2.45,
+            "bottomY": 0.16,
+            "canopyWidth": 2.4,
+            "canopyDepth": 0.5,
+            "sourceIds": [
+              "panorama:15f56832827668b7:r"
+            ],
+            "positionEstimated": true,
+            "policyZh": "北墙地面双门有实景；无已解全景外参，暂留西侧第三窗跨作门位，后续可按校友定位调整。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chaoyue-north-local-patch",
+      "entityId": "chaoyue",
+      "partId": "chaoyue-main",
+      "edgeIndex": 2,
+      "role": "garden-north-partial",
+      "sourceIds": [
+        "panorama:4712c49ee900a84f:r",
+        "panorama:4712c49ee900a84f:b",
+        "aerial:57.5"
+      ],
+      "sourceObservations": {
+        "panoramaFiles": [
+          "reference/panorama/cm720-201998c0555be124/scenes/4712c49ee900a84f/l3/pano_r.png",
+          "reference/panorama/cm720-201998c0555be124/scenes/4712c49ee900a84f/l3/pano_b.png"
+        ],
+        "visibleLocalWindowBaysApprox": 4,
+        "completeMiddleBays": 2,
+        "fullBuildingBayCountKnown": false,
+        "metricPoseAvailable": false,
+        "notesZh": "局部约四跨，左右截断、中间两窗完整；两低排密白竖栅，左中同跨上下各1空调；此face不含完整高层，未复制南列12。"
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2491,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.041666666666666664,
+          0.125,
+          0.20833333333333334,
+          0.2916666666666667,
+          0.375,
+          0.4583333333333333,
+          0.5416666666666666,
+          0.625,
+          0.7083333333333334,
+          0.7916666666666666,
+          0.875,
+          0.9583333333333334
+        ],
+        "windowWidth": 2.02,
+        "windowHeight": 1.9,
+        "divisions": 3,
+        "windowRows": [
+          {
+            "centerY": 2.0,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 5.5,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": true,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 9.0,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          },
+          {
+            "centerY": 12.5,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "visibility": "observed-and-pattern-completed",
+            "observedBays": [],
+            "inferredBays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "securityBars": false,
+            "inferenceBasis": "用户确认整栋有窗；延续同楼窗距/四层及门位，遮挡窗格为解释补全。"
+          }
+        ],
+        "airConditioners": [
+          {
+            "t": 0.38,
+            "centerY": 3.5
+          },
+          {
+            "t": 0.38,
+            "centerY": 7.0
+          }
+        ],
+        "ivy": {
+          "density": 0.64,
+          "strips": [
+            [
+              0.08,
+              0.27,
+              0.6,
+              14.2
+            ],
+            [
+              0.28,
+              0.64,
+              0.6,
+              10
+            ],
+            [
+              0.66,
+              0.95,
+              0.6,
+              14.2
+            ]
+          ],
+          "continuousClusters": true,
+          "clusterPolicyZh": "叶簇仅在原有源支持strip内连片分布；空间团簇信号+抖动留裸墙，窗口/门/AC有扩大排除，不是全墙刷绿。每个较大形片代表叶簇而非单叶。"
+        },
+        "placementConfidenceZh": "仅局部约四跨的u分布估计；全楼北窗数量未定。",
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.31,
+            0.41,
+            0.51,
+            0.61
+          ],
+          "windowRows": [
+            {
+              "centerY": 2.0,
+              "bays": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "width": 2.02,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-local-patch-position-estimated"
+            },
+            {
+              "centerY": 5.5,
+              "bays": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "width": 2.02,
+              "height": 1.85,
+              "securityBars": true,
+              "visibility": "source-local-patch-position-estimated"
+            }
+          ]
+        },
+        "completionPolicyZh": "补齐本面四层重复窗格；原观察另存，新增隐藏窗格标推断，门/桥接点留位，北墙列数按同栋长墙节奏估计。"
+      }
+    },
+    {
+      "id": "shiben-west-bridge-end-visible",
+      "entityId": "shiben",
+      "partId": "shiben-main",
+      "edgeIndex": 1,
+      "role": "outer-bridge-end",
+      "sourceIds": [
+        "aerial:112",
+        "user:second-storey-southward-continuous-links"
+      ],
+      "sourceObservations": {
+        "sourceImage": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0002800.jpg",
+        "sourceWidth": 1280,
+        "observedTopTwoRowsCount": [
+          5,
+          5
+        ],
+        "bridgeRowWindowCount": 4,
+        "bridgeDoorAtCentralBay": 2,
+        "rawPixels1920": {
+          "top": [
+            [
+              581,
+              369
+            ],
+            [
+              641,
+              370
+            ],
+            [
+              699,
+              370
+            ],
+            [
+              759,
+              368
+            ],
+            [
+              823,
+              368
+            ]
+          ],
+          "middle": [
+            [
+              597,
+              431
+            ],
+            [
+              657,
+              430
+            ],
+            [
+              717,
+              429
+            ],
+            [
+              777,
+              429
+            ],
+            [
+              837,
+              428
+            ]
+          ],
+          "bridgeSides": [
+            [
+              609,
+              487
+            ],
+            [
+              666,
+              486
+            ],
+            [
+              787,
+              485
+            ],
+            [
+              849,
+              483
+            ]
+          ],
+          "doorTop": [
+            721,
+            481
+          ],
+          "doorBottom": [
+            725,
+            520
+          ]
+        },
+        "wallPlaneAssumedX": -54.26887835,
+        "sourceHeightRanges": {
+          "top": [
+            12.63,
+            12.73
+          ],
+          "middle": [
+            9.21,
+            9.34
+          ],
+          "bridgeRow": [
+            5.89,
+            6.07
+          ]
+        },
+        "notesZh": "顶5中5、桥层左右2+2，中间为红双门。地面被前景lab屋顶挡，绝不补底层5窗；桥门由既有link surface表达，本模块不叠门。"
+      },
+      "confidence": "source-visible-form; approximate-display-placement",
+      "seed": 2946,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.12,
+          0.31,
+          0.5,
+          0.69,
+          0.88
+        ],
+        "windowWidth": 1.8,
+        "windowHeight": 1.9,
+        "divisions": 2,
+        "windowRows": [
+          {
+            "centerY": 12.68,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "width": 1.8,
+            "height": 1.9,
+            "securityBars": false,
+            "visibility": "source-visible-outer-end-window",
+            "observedBays": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 9.27,
+            "bays": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "width": 1.8,
+            "height": 1.9,
+            "securityBars": true,
+            "visibility": "source-visible-outer-end-window",
+            "observedBays": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "inferredBays": []
+          },
+          {
+            "centerY": 5.98,
+            "bays": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "width": 1.8,
+            "height": 1.9,
+            "securityBars": true,
+            "visibility": "source-visible-outer-end-window",
+            "observedBays": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "inferredBays": []
+          }
+        ],
+        "reservedEntry": {
+          "t": 0.5,
+          "bottomY": 3.632,
+          "topY": 6.15,
+          "width": 1.8,
+          "generatedElsewhere": true
+        },
+        "ivy": {
+          "density": 0.16,
+          "strips": [
+            [
+              0.035,
+              0.23,
+              5,
+              13.8
+            ],
+            [
+              0.75,
+              0.97,
+              5,
+              13.8
+            ]
+          ]
+        },
+        "beforeCompletionWindowGrid": {
+          "bayFractions": [
+            0.12,
+            0.31,
+            0.5,
+            0.69,
+            0.88
+          ],
+          "windowRows": [
+            {
+              "centerY": 12.68,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "width": 1.8,
+              "height": 1.9,
+              "securityBars": false,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 9.27,
+              "bays": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "width": 1.8,
+              "height": 1.9,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            },
+            {
+              "centerY": 5.98,
+              "bays": [
+                0,
+                1,
+                3,
+                4
+              ],
+              "width": 1.8,
+              "height": 1.9,
+              "securityBars": true,
+              "visibility": "source-visible-window-group"
+            }
+          ]
+        },
+        "completionPolicyZh": "师本外端保留112秒原片可见5/5/4窗；地面层被挡，不再类比补五个底窗。"
+      }
+    },
+    {
+      "id": "chaoyue-east-bridge-end-completed",
+      "entityId": "chaoyue",
+      "partId": "chaoyue-main",
+      "edgeIndex": 3,
+      "role": "outer-bridge-end",
+      "sourceIds": [
+        "aerial:114",
+        "user:straight-exterior-gallery-connections",
+        "user:complete-teaching-window-rhythm"
+      ],
+      "sourceObservations": {
+        "observedFullWindowGrid": false,
+        "rawPixels": null,
+        "basisZh": "用户确认侧面不应密排；保留二楼中走廊端门及稀疏上窗解释，尚无该面精确窗数。"
+      },
+      "confidence": "pattern-completed-occluded-end",
+      "seed": 2946,
+      "display": {
+        "masonrySurface": true,
+        "bayFractions": [
+          0.5
+        ],
+        "windowWidth": 1.8,
+        "windowHeight": 1.9,
+        "divisions": 2,
+        "windowRows": [
+          {
+            "centerY": 9.27,
+            "bays": [
+              0
+            ],
+            "observedBays": [],
+            "inferredBays": [
+              0
+            ],
+            "visibility": "sparse-corridor-end-interpretation",
+            "securityBars": false
+          },
+          {
+            "centerY": 12.68,
+            "bays": [
+              0
+            ],
+            "observedBays": [],
+            "inferredBays": [
+              0
+            ],
+            "visibility": "sparse-corridor-end-interpretation",
+            "securityBars": false
+          }
+        ],
+        "reservedEntry": {
+          "t": 0.5,
+          "bottomY": 3.664,
+          "topY": 6.15,
+          "width": 1.8,
+          "generatedElsewhere": true
+        },
+        "ivy": {
+          "strips": [],
+          "density": 0,
+          "continuousClusters": false
+        },
+        "completionPolicyZh": "超越外端侧窗未拍清；按用户侧面偏稀的纠正暂保留桥门上方两中轴窗，不再借用师本五列。",
+        "airConditioners": []
+      }
+    }
+  ],
+  "sourceReview": "reference/spatial-layout/south-teaching-facade-review/",
+  "limitationsZh": [
+    "两长墙依完整节奏补窗，主路窄端面单独按本面来源保留中轴三窗，不统一套满五列。",
+    "两南长墙顶排各12列、师本西端5/5/4、主路端中轴三窗保留独立源观察。",
+    "两北长墙12列为同栋节奏续排；局部全景只支持窗型/防盗网/外机，未提供精确全楼列序。",
+    "师本外端保留原片5/5/4，超越外端暂用桥门上方两中轴窗的稀疏解释；师本北地门落点仍为估计。",
+    "主路地门/二楼桥门留位，原门/平台/桥轴、主体、道路与科学馆不动。"
+  ],
+  "independentSourceReview": "reference/spatial-layout/south-teaching-facades-review/facade-observations.json",
+  "independentSourceObservations": [
+    {
+      "id": "shiben-south",
+      "entityId": "shiben",
+      "orientation": "south",
+      "sourceFile": "reference/spatial-layout/south-teaching-facade-review/aerial-170.00.jpg",
+      "videoId": "aerial",
+      "timestampSeconds": 170,
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "identityZh": "从科学馆向北回看，画面左为师本，蓝顶大馆遮其南墙下部；画面右为超越。身份不随画面左右固定。",
+      "observations": {
+        "topRowColumns": 12,
+        "topRowWindowCentres": [
+          [
+            140,
+            318
+          ],
+          [
+            190,
+            318
+          ],
+          [
+            240,
+            318
+          ],
+          [
+            292,
+            318
+          ],
+          [
+            342,
+            318
+          ],
+          [
+            393,
+            318
+          ],
+          [
+            445,
+            318
+          ],
+          [
+            498,
+            318
+          ],
+          [
+            550,
+            318
+          ],
+          [
+            601,
+            318
+          ],
+          [
+            650,
+            318
+          ],
+          [
+            704,
+            318
+          ]
+        ],
+        "lowerRowsVisibleOnlyAtRightEnd": [
+          [
+            653,
+            371
+          ],
+          [
+            705,
+            372
+          ]
+        ],
+        "floorCount": 4,
+        "floorCountEvidence": "same-building end/main-axis views; not four unobstructed rows in this frame",
+        "airConditionersVisibleApprox": [
+          [
+            140,
+            348
+          ],
+          [
+            350,
+            350
+          ],
+          [
+            605,
+            349
+          ]
+        ],
+        "airConditionerPolicy": "3 clearly visible upper-row single/individual units; lower facade occluded, not a total-building count"
+      },
+      "reliabilityZh": "顶排12列高可信；下部被前景蓝顶馆遮，不能称48窗均可见。",
+      "detailsZh": [
+        "白灰铝框，横向上亮子与下部较大窗扇；局部蓝绿色窗帘。",
+        "灰棕/红褐旧砖，冬季爬山虎为细枝网；浅色连续水平檐线。"
+      ]
+    },
+    {
+      "id": "chaoyue-south",
+      "entityId": "chaoyue",
+      "orientation": "south",
+      "sourceFile": "reference/spatial-layout/south-teaching-facade-review/aerial-170.00.jpg",
+      "videoId": "aerial",
+      "timestampSeconds": 170,
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "identityZh": "同170秒画面右，近图书馆；非右后方博学U楼。",
+      "observations": {
+        "topRowColumns": 12,
+        "topRowWindowCentres": [
+          [
+            1257,
+            319
+          ],
+          [
+            1309,
+            319
+          ],
+          [
+            1362,
+            319
+          ],
+          [
+            1412,
+            319
+          ],
+          [
+            1463,
+            319
+          ],
+          [
+            1514,
+            319
+          ],
+          [
+            1565,
+            319
+          ],
+          [
+            1618,
+            319
+          ],
+          [
+            1670,
+            319
+          ],
+          [
+            1723,
+            319
+          ],
+          [
+            1777,
+            319
+          ],
+          [
+            1831,
+            319
+          ]
+        ],
+        "representativeFourRowFirstColumnCentres": [
+          [
+            1257,
+            319
+          ],
+          [
+            1253,
+            373
+          ],
+          [
+            1249,
+            428
+          ],
+          [
+            1245,
+            482
+          ]
+        ],
+        "floorCount": 4,
+        "lowerRowsRightSideOccluded": true,
+        "topAirConditionerStackCentresApprox": [
+          [
+            1287,
+            323
+          ],
+          [
+            1392,
+            323
+          ],
+          [
+            1497,
+            323
+          ],
+          [
+            1600,
+            323
+          ],
+          [
+            1704,
+            323
+          ],
+          [
+            1810,
+            323
+          ]
+        ],
+        "airConditionerPolicy": "6 visible upper-row gaps each carry two stacked units; lower-left stacks visible but lower-right occluded"
+      },
+      "reliabilityZh": "顶排12列与左侧4行直接可见；低行右侧受图书馆屋面/树挡，不填为已见。",
+      "detailsZh": [
+        "灰棕砖、白灰窗框、蓝绿色帘；多处同窗间上下双机，不能复制师本稀疏AC布置。",
+        "水平浅色檐线，冬季落叶ivy分布不均。"
+      ]
+    },
+    {
+      "id": "shiben-west",
+      "entityId": "shiben",
+      "orientation": "west",
+      "sourceFile": "reference/spatial-layout/south-teaching-facades-review/aerial-112.jpg",
+      "videoId": "aerial",
+      "timestampSeconds": 112,
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "identityZh": "师本临操场/Lab侧的端面，左前可见接励志的蓝栏桥，前景Lab屋顶挡住地面层。",
+      "observations": {
+        "upperRows": [
+          [
+            [
+              581,
+              369
+            ],
+            [
+              641,
+              370
+            ],
+            [
+              699,
+              370
+            ],
+            [
+              759,
+              368
+            ],
+            [
+              823,
+              368
+            ]
+          ],
+          [
+            [
+              597,
+              431
+            ],
+            [
+              656,
+              430
+            ],
+            [
+              716,
+              429
+            ],
+            [
+              776,
+              429
+            ],
+            [
+              837,
+              428
+            ]
+          ],
+          [
+            [
+              609,
+              487
+            ],
+            [
+              666,
+              486
+            ],
+            [
+              787,
+              485
+            ],
+            [
+              849,
+              483
+            ]
+          ]
+        ],
+        "upperRowCounts": [
+          5,
+          5,
+          4
+        ],
+        "bridgeRowPattern": "2 windows + central red double door + 2 windows",
+        "doorPixels1920": {
+          "topCentre": [
+            721,
+            481
+          ],
+          "bottomCentre": [
+            725,
+            520
+          ]
+        },
+        "groundFloor": "not visible behind foreground Lab roof; do not mistake three visible rows for a three-storey building"
+      },
+      "planeCheck": {
+        "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "imageId": 46,
+        "cameraId": 1,
+        "assumedWallX": -54.26887835,
+        "windowCentresCampus": [
+          [
+            [
+              -54.268878349999994,
+              12.696347508955299,
+              30.441292552717833
+            ],
+            [
+              -54.268878349999994,
+              12.635125509961917,
+              33.28789316314708
+            ],
+            [
+              -54.268878349999994,
+              12.628422447941531,
+              36.054599515101444
+            ],
+            [
+              -54.268878349999994,
+              12.730809388551812,
+              38.93186208324922
+            ],
+            [
+              -54.268878349999994,
+              12.722833355661926,
+              41.99926630216856
+            ]
+          ],
+          [
+            [
+              -54.268878349999994,
+              9.213321046831418,
+              30.757574733546896
+            ],
+            [
+              -54.268878349999994,
+              9.259559204380466,
+              33.64884411246738
+            ],
+            [
+              -54.268878349999994,
+              9.305469582123592,
+              36.59504380494564
+            ],
+            [
+              -54.268878349999994,
+              9.293393781091929,
+              39.54367429033458
+            ],
+            [
+              -54.268878349999994,
+              9.33878362689805,
+              42.5519245809541
+            ]
+          ],
+          [
+            [
+              -54.268878349999994,
+              5.893812345500962,
+              30.93677361710883
+            ],
+            [
+              -54.268878349999994,
+              5.93858284310415,
+              33.80357067293756
+            ],
+            [
+              -54.268878349999994,
+              5.96515182401415,
+              39.903838330245364
+            ],
+            [
+              -54.268878349999994,
+              6.069309507490772,
+              43.04389065128997
+            ]
+          ]
+        ],
+        "doorTopBottomCampus": [
+          [
+            -54.268878349999994,
+            6.226780928851213,
+            36.59466613814093
+          ],
+          [
+            -54.268878349999994,
+            3.818286034427828,
+            36.60737357843398
+          ]
+        ],
+        "qualificationZh": "基于当前近似端墙plane的射线检查，不独立测高；门底Y3.818与已建桥层约3.63仅差约0.19m，保留系统误差。"
+      },
+      "reliabilityZh": "5/5/2+门+2的可见布局高可信，门样红色双扇；无证据将其复制到另一端或超越。",
+      "detailsZh": [
+        "上两排普通白框窗；桥层侧窗可见防盗竖栅。",
+        "红褐砖与落叶ivy枝网；一根浅色竖落水管可见，电线横跨不作建筑梁。"
+      ]
+    },
+    {
+      "id": "shiben-main-axis",
+      "entityId": "shiben",
+      "orientation": "east",
+      "sourceFile": "reference/panorama/cm720-201998c0555be124/scenes/12e6d2e89877d04e/l3/pano_r.png",
+      "sourceSize": [
+        2560,
+        2560
+      ],
+      "identityZh": "金色“师本楼”可读；同站正向能看科学馆端景，因此是主轴西侧师本东端面。",
+      "observations": {
+        "visibleCentralWindowColumn": 1,
+        "visibleUpperRows": 3,
+        "windowCentres2560": [
+          [
+            1260,
+            225
+          ],
+          [
+            1260,
+            570
+          ],
+          [
+            1260,
+            890
+          ]
+        ],
+        "doorRectangle2560": [
+          1126,
+          1135,
+          1378,
+          1374
+        ],
+        "denseIvyHidesLateralOpenings": true,
+        "stepsVisibleApprox": 3,
+        "decorativeLamps": {
+          "count": 2,
+          "style": "gold crown with multiple white flame/petal globes"
+        }
+      },
+      "reliabilityZh": "楼名/门套/三上层中轴窗高可信；强逆光，侧窗是否存在不能从ivy下断言。",
+      "detailsZh": [
+        "浅灰矩形石纹门套/横楣，红棕门，深灰台阶；门套上方金字。",
+        "两侧矮绿篱，浅色短立边，ivy覆盖端墙大部分，中央窗带较少。"
+      ]
+    },
+    {
+      "id": "chaoyue-main-axis",
+      "entityId": "chaoyue",
+      "orientation": "west",
+      "sourceFile": "reference/panorama/cm720-201998c0555be124/scenes/12e6d2e89877d04e/l3/pano_l.png",
+      "sourceSize": [
+        2560,
+        2560
+      ],
+      "identityZh": "金色“超越楼”直接可读；在主轴东侧，邻侧可见图书馆白壳。",
+      "observations": {
+        "visibleCentralWindowColumn": 1,
+        "visibleUpperRows": 3,
+        "windowCentres2560": [
+          [
+            1340,
+            220
+          ],
+          [
+            1340,
+            550
+          ],
+          [
+            1340,
+            870
+          ]
+        ],
+        "doorRectangle2560": [
+          1270,
+          1138,
+          1410,
+          1357
+        ],
+        "denseIvyHidesLateralOpenings": true,
+        "stepsVisibleApprox": 3,
+        "decorativeLamps": {
+          "count": 2,
+          "style": "gold crown with multiple white flame/petal globes"
+        }
+      },
+      "reliabilityZh": "楼名、窗栅、门框和门前高差直接可辨；不从对称记忆补隐蔽侧窗。",
+      "detailsZh": [
+        "中央三个上层窗有白色密竖栅，横向上亮子。",
+        "浅灰矩形门套、金字、门口红幅、深棕红门；灰阶短出挑，不占满主路步道。"
+      ]
+    },
+    {
+      "id": "shiben-north-partial",
+      "entityId": "shiben",
+      "orientation": "north",
+      "sourceFile": "reference/panorama/cm720-201998c0555be124/scenes/15f56832827668b7/l3/pano_f.png",
+      "sourceSize": [
+        2560,
+        2560
+      ],
+      "identityZh": "庭园A内灰棕ivy长墙；与68秒V柱庭园相对关系、对面励志浅色高翼区分。",
+      "identityConfidence": "medium-high-semantic-cross-source;no-accepted-panorama-pose",
+      "identityChecksZh": [
+        "64/68航拍中庭园位于励志浅色U楼与师本灰棕砖长楼之间，V棚不与桥混同。",
+        "主片114白柱廊对面灰墙，经120–140秒V柱/马赛克庭园连续视角可追；材料与白色励志高翼/开廊有区别。",
+        "仍未建立全景面到校园的已接受计量姿态，不能只以场景标题给所有窗精确归列。"
+      ],
+      "observations": {
+        "continuousVisibleLocalBays": 6,
+        "lastBayPartlyClipped": true,
+        "totalFacadeColumns": null,
+        "representativeWindowCentres2560": [
+          [
+            840,
+            1220
+          ],
+          [
+            1020,
+            1210
+          ],
+          [
+            1220,
+            1210
+          ],
+          [
+            1550,
+            1190
+          ],
+          [
+            2000,
+            1190
+          ],
+          [
+            2450,
+            1160
+          ]
+        ],
+        "representativeAirConditioners2560": [
+          [
+            890,
+            1220
+          ],
+          [
+            1085,
+            1170
+          ],
+          [
+            1370,
+            1270
+          ],
+          [
+            1710,
+            365
+          ],
+          [
+            905,
+            610
+          ]
+        ],
+        "visibleRoles": "lower two barred rows, one higher unbarred/glazed row and cropped upper wall; no complete four-row facade count"
+      },
+      "reliabilityZh": "只确认六跨局部，不知其全楼列序；未解全景metric pose，严禁把face像点直接当campus坐标。",
+      "detailsZh": [
+        "低两排密白竖栅，部分外机遮窗一角；局部双风扇大外机和普通单风扇机混合。",
+        "灰棕砖、疏密不一ivy、浅色金属窗；靠墙灌木带、窄砖道及低白拱圈铁栏。"
+      ]
+    },
+    {
+      "id": "chaoyue-north-partial",
+      "entityId": "chaoyue",
+      "orientation": "north",
+      "sourceFile": "reference/panorama/cm720-201998c0555be124/scenes/4712c49ee900a84f/l3/pano_r.png",
+      "sourceSize": [
+        2560,
+        2560
+      ],
+      "identityZh": "庭园B三圆棚/孔子像旁的灰棕ivy长墙，与对侧博学浅色白柱廊区分。",
+      "identityConfidence": "medium-semantic-cross-source;no-accepted-panorama-pose",
+      "identityChecksZh": [
+        "主片327从博学白柱廊进入三圆棚园，343/348连续可见白柱廊对面的灰棕ivy墙及近墙外机。",
+        "54/170跨向航拍区分浅色博学U翼与南侧超越灰棕砖楼；不因全景r面就宣称校园方向。",
+        "没有该面精确世界窗序，保持候选归属下的局部窗/ivy角色，不推广成整面已测北窗。"
+      ],
+      "observations": {
+        "localVisibleBays": 4,
+        "onlyMiddleTwoComplete": true,
+        "totalFacadeColumns": null,
+        "representativeWindowCentres2560": [
+          [
+            125,
+            1090
+          ],
+          [
+            880,
+            1090
+          ],
+          [
+            1650,
+            1090
+          ],
+          [
+            2420,
+            1080
+          ]
+        ],
+        "representativeAirConditioners2560": [
+          [
+            860,
+            440
+          ],
+          [
+            860,
+            1450
+          ]
+        ],
+        "visibleRoles": "two lower barred rows; upper one clipped by cube edge, not a complete elevation"
+      },
+      "reliabilityZh": "两完整窗跨+两侧截断跨，只作为局部窗/AC类型；总列数和全楼窗序均未认证。",
+      "detailsZh": [
+        "低层竖栅在下部窗扇前，顶部横亮子露出；同跨上下各一台外机。",
+        "常绿ivy叶形大且覆盖不均，外机支架/短冷凝管，灰棕墙底局部露出。"
+      ]
+    }
+  ],
+  "windowCompletion": {
+    "schemaVersion": 3,
+    "authorizationZh": "用户确认主路端和外连廊端都不应统一密排；各面独立按原片与用户纠正处理。",
+    "sourceBaseline": "reference/spatial-layout/complete-teaching-windows-review/before-facade-details.json",
+    "baselineDigest": "713f3ab6ad82d1f9b528c98fa063453148cd80bc02cfb6514b25a80308337f39",
+    "script": "scripts/complete-south-teaching-windows.py",
+    "facadeCounts": {
+      "shiben-main-axis-end": 3,
+      "chaoyue-main-axis-end": 3,
+      "shiben-south-visible": 48,
+      "chaoyue-south-visible": 48,
+      "shiben-north-local-patch": 47,
+      "chaoyue-north-local-patch": 48,
+      "shiben-west-bridge-end-visible": 14,
+      "chaoyue-east-bridge-end-completed": 2
+    }
+  }
+}

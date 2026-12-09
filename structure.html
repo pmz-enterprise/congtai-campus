@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <meta name="description" content="邯郸一中丛台校区的全校结构核对：依据原片与航拍查看楼位、道路和未核实边界。" />
+    <title>全校结构核对 · 重返一中</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/structure-viewer.css" />
+    <link rel="stylesheet" href="./src/photo-upload-modal.css" />
+  </head>
+  <body>
+    <main class="structure-app">
+      <aside class="structure-sidebar" aria-label="结构模型说明与图层">
+        <header class="structure-heading">
+          <a class="structure-home" href="./">重返一中 <span>／ 彩色校园漫游首页 ↗</span></a>
+          <a class="structure-home" href="./reconstruction.html">原片核查 <span>／ 逐段视频与局部重建 ↗</span></a>
+          <a class="structure-home" href="./panorama.html">校园全景 <span>／ 28处实景对照 ↗</span></a>
+          <a class="structure-home" href="./detail.html">局部实景 <span>／ 实际网格与点云 ↗</span></a>
+          <p class="structure-kicker">丛台校区 · 全校布局</p>
+          <h1>全校结构核对</h1>
+          <p class="structure-intro">先核对楼位、院落与道路。<br />未看清的边界，保留待核实。</p>
+          <button type="button" class="photo-upload-trigger-sidebar" data-open-photo-upload>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 16V5m0 0-3.5 3.5M12 5l3.5 3.5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+            <span>上传校园老照片</span>
+            <span class="trigger-badge">共建</span>
+          </button>
+        </header>
+
+        <details class="structure-settings" id="structure-settings" open>
+          <summary>视图与图层 <span aria-hidden="true">＋</span></summary>
+          <div class="settings-content">
+            <div class="mode-controls" aria-label="显示方式">
+              <button type="button" id="mode-white" aria-pressed="true">结构与细节</button>
+              <button type="button" id="mode-evidence" aria-pressed="false">证据标记</button>
+            </div>
+            <fieldset class="classroom-section-controls">
+              <legend>教室</legend>
+              <label class="classroom-section-toggle"><input type="checkbox" id="structure-classrooms" />教室剖视</label>
+              <div class="classroom-section-selects">
+                <label for="structure-classroom-building">楼栋
+                  <select id="structure-classroom-building" disabled><option value="boxue">博学楼</option><option value="lizhi">励志楼</option></select>
+                </label>
+                <label for="structure-classroom-floor">楼层
+                  <select id="structure-classroom-floor" disabled><option value="1">一楼</option><option value="2">二楼</option><option value="3">三楼</option><option value="4">四楼</option></select>
+                </label>
+              </div>
+              <p id="structure-classroom-status" aria-live="polite">查看各层教室与隔墙</p>
+            </fieldset>
+            <fieldset class="layer-controls">
+              <legend>显示内容</legend>
+              <label><input type="checkbox" data-layer="buildings" checked />建筑与院落</label>
+              <label><input type="checkbox" data-layer="roads" checked />道路、步道与围栏</label>
+              <label><input type="checkbox" data-layer="landscape" checked />庭园与可见绿化</label>
+              <label><input type="checkbox" data-layer="sports" checked />运动场地</label>
+              <label><input type="checkbox" id="structure-labels" checked />名称</label>
+              <label><input type="checkbox" id="structure-points" />原片定位点 <span id="point-count"></span></label>
+            </fieldset>
+            <p class="structure-help">楼体采用规整形体，直路保持平行边；遮挡处结合连续影像合理补全。点选可查看依据。</p>
+            <div class="point-size-control" hidden id="point-size-control">
+              <label for="structure-point-size">点大小</label>
+              <input id="structure-point-size" type="range" min="0.08" max="0.8" step="0.02" value="0.25" />
+            </div>
+            <a class="structure-points-download" id="structure-points-download" href="./reconstruction/structure/campus-qualified.ply" download hidden>单独下载原片定位点 <span>PLY ↓</span></a>
+            <div class="structure-legend" id="structure-legend" hidden>
+              <span><i class="legend-anchor"></i>明确位置锚点</span>
+              <span><i class="legend-inferred"></i>含估计或待核对</span>
+              <span><i class="legend-observed"></i>影像结构</span>
+              <p>颜色说明证据状态，不代表测量精度。</p>
+            </div>
+            <button type="button" class="structure-export" id="structure-export">下载结构模型 <span>GLB ↗</span></button>
+            <a class="structure-plan-download" href="./reconstruction/structure/campus-plan.png" download>下载俯视核对图 <span>PNG ↓</span></a>
+            <a class="structure-plan-download" href="./models/handan-no1-congtai.blend" download>上次导出的 Blender 工程 <span>BLEND ↓</span></a>
+          </div>
+        </details>
+
+        <details class="structure-object-list">
+          <summary>按名称选择 <span id="structure-object-count"></span></summary>
+          <div id="structure-object-list"></div>
+        </details>
+
+        <details class="structure-boundaries" id="structure-boundaries" hidden>
+          <summary>本次保留的边界 <span id="structure-boundary-count"></span></summary>
+          <div id="structure-boundary-notes"></div>
+        </details>
+
+        <div class="structure-limitations">
+          <span class="status-dot" aria-hidden="true"></span>
+          <p>结合视频、全景与校友确认还原。建筑尺寸、树下路缘和局部连接仍含估计，可点选核对来源。</p>
+        </div>
+        <a class="source-link" href="./reconstruction.html">逐段查看原片与真实局部重建 <span aria-hidden="true">↗</span></a>
+      </aside>
+
+      <section class="structure-stage" id="structure-viewport" aria-label="可旋转、缩放的校园结构模型">
+        <div class="structure-upload-floating">
+          <button type="button" class="photo-upload-floating-btn" data-open-photo-upload>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 18h16"/></svg>
+            <span>上传校园照片</span>
+          </button>
+        </div>
+        <div class="structure-toolbar" aria-label="相机视角">
+          <button type="button" id="structure-oblique" aria-pressed="true">斜视</button>
+          <button type="button" id="structure-top" aria-pressed="false">俯视</button>
+          <button type="button" id="structure-library-science" aria-pressed="false">两馆局部</button>
+          <button type="button" id="structure-main-axis" aria-pressed="false">全校路网</button>
+          <button type="button" id="structure-reset" aria-label="回到全校范围">全校范围</button>
+        </div>
+        <div class="structure-compass" aria-hidden="true"><span id="structure-north-arrow">↑</span><small>北</small></div>
+        <div class="structure-labels" id="structure-label-layer"></div>
+        <div class="structure-loading" id="structure-loading" role="status">
+          <span class="loading-line"></span><p>正在展开校园结构…</p>
+        </div>
+        <div class="structure-error" id="structure-error" role="alert" hidden>
+          <h2>暂时无法显示结构模型</h2><p id="structure-error-message"></p>
+        </div>
+        <section class="structure-inspector" id="structure-inspector" aria-label="所选对象与证据" hidden>
+          <button type="button" id="structure-close-selection" aria-label="关闭对象说明">×</button>
+          <p class="structure-kicker" id="structure-selection-type"></p>
+          <h2 id="structure-selection-name"></h2>
+          <p class="selection-reliability" id="structure-selection-reliability"></p>
+          <div id="structure-selection-notes"></div>
+          <div id="structure-selection-evidence"></div>
+          <button type="button" class="focus-selection" id="structure-focus-selection">靠近查看</button>
+          <button type="button" class="inspector-upload-btn" id="structure-selection-upload" data-open-photo-upload>＋ 补充此处校园老照片</button>
+        </section>
+        <footer class="structure-stage-footer">
+          <p id="structure-status" role="status">楼位与路径依据影像逐项核对</p>
+          <p class="structure-gestures">拖动旋转 · 滚轮缩放 · 点击对象查看证据</p>
+        </footer>
+        <div class="structure-toast" id="structure-toast" role="status" hidden></div>
+      </section>
+    </main>
+    <dialog class="structure-image-dialog" id="structure-image-dialog">
+      <button type="button" id="structure-close-image" aria-label="关闭证据图片">×</button>
+      <img id="structure-evidence-image" alt="" />
+      <p id="structure-evidence-caption"></p>
+    </dialog>
+    <script type="module" src="./src/structure-viewer.js"></script>
+  </body>
+</html>

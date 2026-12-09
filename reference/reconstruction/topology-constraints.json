@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "status": "evidence constraints pending metric placement",
+  "coordinateConvention": "East/north labels refer to the satellite and exam-plan cross-check, not arbitrary local SfM axes",
+  "buildings": [
+    {
+      "entityId": "lizhi",
+      "evidence": [
+        "aerial:63",
+        "aerial:73",
+        "user:aerial-lizhi-063-073",
+        "user:immersive-lizhi-courtyard-567-583",
+        "immersive:567.8",
+        "immersive:580"
+      ],
+      "observedTopology": "Three substantial four-storey wings form a U; the remaining side is a lower gallery/terrace with an external cyan curved staircase. The courtyard must stay open.",
+      "highWingSidesHypothesis": [
+        "north",
+        "south",
+        "east"
+      ],
+      "lowerSideHypothesis": "west, towards the athletics-field building",
+      "separateNeighbor": "The long northern dormitory is separated by a lane; it must not be fused to the U roof merely because it overlaps in an oblique image.",
+      "confidence": "Building identity user-confirmed; visible mass-height split direct image evidence; geographic side assignment cross-checked but dimensions pending",
+      "unresolved": [
+        "Precise gallery elevations and supports",
+        "Which elevated connections meet the field-side building",
+        "Ground wall footprint versus roof projection"
+      ],
+      "groundCourtyardObservation": "User identifies the separate 567.233–582.833s ground shot as Lizhi: blue railings on open courtyard galleries, white columns, green painted base edging, observed across a close metal security mesh. It is not the Boxue court filmed at 415–425s."
+    },
+    {
+      "entityId": "boxue",
+      "evidence": [
+        "aerial:51",
+        "immersive:410",
+        "immersive:425",
+        "user:aerial-boxue-051"
+      ],
+      "observedTopology": "Three substantial four-storey wings form a U; the remaining side is a lower gallery/terrace with an external cyan curved staircase. A named entrance on the avenue side leads to a locked courtyard view.",
+      "highWingSidesHypothesis": [
+        "north",
+        "south",
+        "west"
+      ],
+      "lowerSideHypothesis": "east, towards the park-side lane",
+      "separateNeighbor": "The long northern dormitory is separated by a lane and steps, not part of one filled rectangular building mass.",
+      "confidence": "Building identity user-confirmed plus direct main-video name plaque; visible mass-height split direct image evidence; dimensions pending",
+      "unresolved": [
+        "Precise height of the lower east gallery",
+        "Roof and support continuity beyond the U ends",
+        "Adjacent garden paths and gates"
+      ]
+    },
+    {
+      "entityId": "dorm-male",
+      "evidence": [
+        "user:portrait-male-dormitory-032",
+        "portrait:3",
+        "portrait:4",
+        "portrait:21",
+        "aerial:31",
+        "reference/male-dorm-location/evidence.json"
+      ],
+      "observedTopology": "An independent long dormitory bar; the end facade has the inscription 为历史开篇, an offset vertical window stack, raised entry stairs, and an adjoining low gatehouse. Do not turn this end wall into an inner courtyard.",
+      "qualitativeLocation": "West of the north-gate main avenue; its eastern end faces the avenue. High-confidence qualitative correspondence, not solved camera-to-map projection.",
+      "separateNeighbor": "Keep the lane and low gatehouse distinct from the neighboring U-building roof and street-side building.",
+      "unresolved": [
+        "Exact ground footprint under roof parallax",
+        "Gatehouse dimensions and connection detail",
+        "Metric camera placement and absolute scale"
+      ]
+    }
+  ],
+  "crossVideoLocations": [
+    {
+      "id": "immersive-garden-A",
+      "mappedEntityId": "garden-lizhi-shiben",
+      "evidence": [
+        "immersive:120",
+        "immersive:126",
+        "immersive:138",
+        "aerial:68.4"
+      ],
+      "matchingObjects": [
+        "White V-shaped supports and mosaic triangular/conical element",
+        "Dark timber pergola",
+        "Ivy wall and adjacent low column arcade"
+      ],
+      "identitySource": "User confirms aerial garden location; independent visual object comparison links the ground route",
+      "confidence": "high for identity, unmeasured for footprint and path widths"
+    },
+    {
+      "id": "immersive-garden-B",
+      "mappedEntityId": "garden-boxue-chaoyue",
+      "evidence": [
+        "immersive:327",
+        "immersive:355",
+        "aerial:57.5"
+      ],
+      "matchingObjects": [
+        "Three circular shelter roofs of differing height",
+        "Confucius statue with square-bordered paved area",
+        "Garden between a classroom wall and low side arcade"
+      ],
+      "identitySource": "User confirms aerial garden location; independent visual object comparison links the ground route",
+      "confidence": "high for identity, unmeasured for footprint and path widths"
+    },
+    {
+      "id": "immersive-final-garden",
+      "mappedEntityId": "garden-boxue-chaoyue",
+      "evidence": [
+        "user:immersive-final-garden-boxue-chaoyue",
+        "immersive:586",
+        "immersive:600",
+        "immersive:620"
+      ],
+      "identitySource": "User confirms the final timecoded garden photos identify the Boxue–Chaoyue garden, same identity as garden B; not a solved geometric loop closure.",
+      "confidence": "User-confirmed identity; boundary and path dimensions unmeasured"
+    }
+  ],
+  "roadRules": [
+    {
+      "id": "garden-B-side-slot",
+      "evidence": [
+        "immersive:343"
+      ],
+      "claim": "A narrow branch beside the low arcade ends at a visible green gate; the video does not demonstrate a through-road."
+    },
+    {
+      "id": "boxue-court-entry",
+      "evidence": [
+        "immersive:415",
+        "immersive:425"
+      ],
+      "claim": "The camera approaches and retreats from the locked courtyard gate; do not fabricate a camera route through the courtyard."
+    },
+    {
+      "id": "athletics-fence",
+      "evidence": [
+        "immersive:535",
+        "immersive:545"
+      ],
+      "claim": "The field is seen across fencing; the photographer does not traverse the pitch from the dining lane."
+    },
+    {
+      "id": "edit-313",
+      "evidence": [
+        "immersive:312.9",
+        "immersive:313"
+      ],
+      "claim": "Same-location jump cut; a missing distance cannot be measured from elapsed video time."
+    },
+    {
+      "id": "lizhi-courtyard-hard-cut",
+      "evidence": [
+        "immersive:567.233",
+        "user:immersive-lizhi-courtyard-567-583"
+      ],
+      "claim": "User-confirmed Lizhi court follows a hard cut from the sports-field-side lane; no continuous passage or connecting road is established."
+    },
+    {
+      "id": "final-garden-hard-cut",
+      "evidence": [
+        "immersive:582.833",
+        "user:immersive-final-garden-boxue-chaoyue"
+      ],
+      "claim": "The hard cut from user-confirmed Lizhi court to user-confirmed Boxue–Chaoyue garden does not establish a direct connecting road or traversed corridor."
+    }
+  ],
+  "userLayoutConstraints": [
+    {
+      "id": "satellite-distortion-rectilinearity",
+      "source": "explicit-user-observation",
+      "claim": "卫星图有畸变；楼和操场大体上放得正，但不一定完全齐。",
+      "implementation": "地面多视图解水平与方向，楼体在各自局部坐标保留正交直边，允许不同楼群真实微旋转。卫星屋顶不作地面精确足迹。"
+    },
+    {
+      "id": "boxue-boundary-lane",
+      "evidence": [
+        "user:immersive-boxue-boundary-lane-070-092",
+        "immersive:70",
+        "immersive:82",
+        "immersive:92"
+      ],
+      "claim": "博学楼外廊与独立一层围墙矮楼间有巷道；分离三类实体，保留可通行带，不在两栋大型楼群之间虚造连接。"
+    },
+    {
+      "id": "library-science-missing-corner-review",
+      "source": "user-requested-hypothesis-review",
+      "claim": "用户观察图书馆和科学馆可能还缺体量，记忆中两馆似由一个缺角的楼相连；这是待核假说，不作为已确认接墙事实。",
+      "implementation": "分层追踪图书馆后返翼与科学馆东端退台，多视角核对可见接墙及遮挡接点；保留两入口间开敞前场。"
+    },
+    {
+      "id": "library-science-c-right-three-storeys",
+      "source": "explicit-user-correction-with-qualified-memory",
+      "evidence": [
+        "user:library-science-connector-c-right",
+        "aerial:138"
+      ],
+      "claim": "C左归图书馆后翼；C右为候选连接小楼；科学馆左侧降至三层，连接小楼约三层。",
+      "doesNotEstablish": "内部联通用户仍明确为猜测；不能据此生成室内穿行通道或填满前场。"
+    },
+    {
+      "id": "library-science-whole-building-massing",
+      "source": "explicit-user-correction-latest",
+      "evidence": [
+        "user:library-science-complete-wings-and-notched-join",
+        "aerial:126",
+        "aerial:138",
+        "aerial:146"
+      ],
+      "claim": "两馆仅余小块由外侧缺角的小楼补齐；科学馆的不同屋高属于同馆连续楼翼。优先修正图书馆主/后翼比例与科学馆缺失主体，不以树挡和可见屋面截止线制造独立楼或大间隙。",
+      "implementation": "在同一视频坐标组装完整楼翼；原始实测/反投与解释性延拓分别保存；保留两入口间真实露天前场。"
+    },
+    {
+      "id": "science-avenue-rectangular-foyer",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "claim": "主路应正对科学馆；前厅主体是矩形，只有最前面是拱形，应一起修正。",
+      "doesNotEstablish": [
+        "未给精确前厅宽深或弧厅半径",
+        "不要求移动原始测量点或相机"
+      ]
+    },
+    {
+      "id": "boxue-lizhi-bilateral-plan",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "claim": "两楼形状和位置应大体对称；博学楼也应与励志一样缺角，且从中间进门。",
+      "doesNotEstablish": [
+        "平面对称不证明楼高、屋面及楼梯也完全相同",
+        "未给退角的精确尺寸"
+      ]
+    },
+    {
+      "id": "dormitories-common-dimensions",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "claim": "两栋宿舍楼大小应该一样。",
+      "doesNotEstablish": [
+        "未提供实际长宽高",
+        "未要求两栋宿舍位置也完全镜像"
+      ]
+    },
+    {
+      "id": "science-continuous-main-east-descending",
+      "claim": "用户再次确认主楼结构较简单，是同一栋连续楼体，仅东侧阶梯式减少层数；与图书馆相接的角落有缺角楼。",
+      "source": "explicit-user-geometry-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未给三层段具体屋高或新增楼层",
+        "缺角尺寸与被树遮住的室内联通仍未实测"
+      ]
+    },
+    {
+      "id": "science-curtain-window-spacing",
+      "claim": "用户确认本轮玻璃问题是中央竖向玻璃与旁边普通窗挤在一起或重叠。",
+      "source": "explicit-user-clarification-2026-10-28",
+      "doesNotEstablish": [
+        "未要求扩大玻璃Y范围或重新改变前厅形状"
+      ]
+    },
+    {
+      "id": "science-equal-width-aerial-124-window-bays",
+      "claim": "用户指出左侧退台楼宽没有变，要求仔细数窗并分析航拍视频02:04左右；原口述主漫游时码已更正为航拍。",
+      "source": "explicit-user-width-correction-and-timecode-clarification-2026-10-28",
+      "doesNotEstablish": [
+        "没有提供绝对进深或精确退台界线",
+        "树挡端部与背面窗列仍需区分可见与估计"
+      ]
+    },
+    {
+      "id": "science-rear-local-lowered-roofs",
+      "claim": "用户明确从校门看过去为科学馆正面，最高处和退台背面各有一小部分比旁边低，要求继续细看。",
+      "source": "explicit-user-rear-roof-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未给每处准确位置尺寸或降高",
+        "不推翻正面窗列与完整楼脚进深"
+      ]
+    },
+    {
+      "id": "second-storey-southward-continuous-links",
+      "claim": "用户确认现有两层连廊正确；约二楼离地3.5米的步行层继续延伸，分别连接师本楼和超越楼，人不用下到地面一楼。",
+      "source": "explicit-user-topology-and-height-confirmation-2026-10-28",
+      "doesNotEstablish": [
+        "未提供门位、桥宽、柱距及精确路线",
+        "不推造邻楼内部房间或通往其它楼的路线"
+      ]
+    },
+    {
+      "id": "straight-exterior-gallery-connections",
+      "claim": "用户纠正连廊与原连廊接起后也是直的；与师本/超越在楼体外侧接合，两楼正常走廊在中间，不应在楼体上打洞。",
+      "source": "explicit-user-geometry-and-connection-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未指定平台的精确宽深",
+        "超越端门外观仍受树影遮挡"
+      ]
+    },
+    {
+      "id": "south-teaching-narrow-ends-fewer-windows",
+      "source": "explicit-user-correction-2026-10-28",
+      "claim": "用户记忆中超越/师本的侧面窗没有那么多；范围答复1和2，指主大道窄端面和二楼连廊外侧窄端面。",
+      "doesNotEstablish": [
+        "未给精确外端窗数，不能从整栋有窗推广到四端同样五列。"
+      ]
+    }
+  ]
+}

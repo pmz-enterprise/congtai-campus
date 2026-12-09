@@ -1,0 +1,1200 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "userScope": {
+    "date": "2026-10-27",
+    "confirmedEntities": [
+      "boxue",
+      "lizhi"
+    ],
+    "claimZh": "两楼蓝栏杆连廊比现模长，需结合地面漫游与航拍复核"
+  },
+  "adoptedAdditions": {
+    "boxue": [
+      {
+        "id": "boxue-nw-gallery-corner",
+        "nameZh": "博学楼北西转角接墙楼板",
+        "parentGalleryId": "boxue-north-open-gallery",
+        "kind": "gallery-corner",
+        "structure": "open",
+        "polygon": [
+          [
+            23.262,
+            -20.4466
+          ],
+          [
+            24.911,
+            -20.513
+          ],
+          [
+            24.978,
+            -18.864
+          ],
+          [
+            23.329,
+            -18.7976
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "floors": 4,
+        "levels": [
+          0.0,
+          3.442,
+          6.884,
+          10.326,
+          13.768
+        ],
+        "supportEdges": [],
+        "blueRailEdges": [],
+        "evidence": [
+          "aerial:50",
+          "aerial:52",
+          "aerial:54",
+          "pano:9461803bf8443b52",
+          "pano:2183f449afbb737d:f"
+        ],
+        "notesZh": "补到西横翼真实东侧接墙线，跨两条现有内廊之间缺失的转角地板。内院孔洞与原院缘栏杆不变；不在转角交通面横插新栏杆。墙端使用既有同楼局部轴与宽度规整，约±0.3m解释，不声称树后墙脚测绘。",
+        "connectionTo": "boxue-west-cross-wing",
+        "extensionLengthMetres": 1.6503404193056914,
+        "areaSquareMetres": 2.7236565865879543,
+        "observedFactZh": "三面柱廊在内院角连续转接、没有露天裂缝，全景与航拍共同可见。",
+        "estimatedPartZh": "接墙最后约1.65m依相邻廊宽及同楼墙线规整补全。",
+        "name": "博学楼北西转角接墙楼板",
+        "reviewedFeatureSource": "src/data/gallery-refinements.json"
+      },
+      {
+        "id": "boxue-sw-gallery-corner",
+        "nameZh": "博学楼南西转角接墙楼板",
+        "parentGalleryId": "boxue-south-open-gallery",
+        "kind": "gallery-corner",
+        "structure": "open",
+        "polygon": [
+          [
+            24.043,
+            -1.0876
+          ],
+          [
+            25.692,
+            -1.154
+          ],
+          [
+            25.758,
+            0.495
+          ],
+          [
+            24.109,
+            0.5614
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "floors": 4,
+        "levels": [
+          0.0,
+          3.442,
+          6.884,
+          10.326,
+          13.768
+        ],
+        "supportEdges": [],
+        "blueRailEdges": [],
+        "evidence": [
+          "aerial:50",
+          "aerial:52",
+          "aerial:54",
+          "pano:9461803bf8443b52",
+          "pano:2183f449afbb737d:f"
+        ],
+        "notesZh": "补到西横翼真实东侧接墙线，跨两条现有内廊之间缺失的转角地板。内院孔洞与原院缘栏杆不变；不在转角交通面横插新栏杆。墙端使用既有同楼局部轴与宽度规整，约±0.3m解释，不声称树后墙脚测绘。",
+        "connectionTo": "boxue-west-cross-wing",
+        "extensionLengthMetres": 1.6503404193056914,
+        "areaSquareMetres": 2.723590157910515,
+        "observedFactZh": "三面柱廊在内院角连续转接、没有露天裂缝，全景与航拍共同可见。",
+        "estimatedPartZh": "接墙最后约1.65m依相邻廊宽及同楼墙线规整补全。",
+        "name": "博学楼南西转角接墙楼板",
+        "reviewedFeatureSource": "src/data/gallery-refinements.json"
+      },
+      {
+        "id": "boxue-low-front-south-stair-landing",
+        "name": "博学低廊南端转台",
+        "kind": "stair-landing",
+        "polygon": [
+          [
+            48.15,
+            4.15
+          ],
+          [
+            50.550000000000004,
+            4.15
+          ],
+          [
+            50.55,
+            4.6
+          ],
+          [
+            50.539734,
+            4.756631
+          ],
+          [
+            50.509111,
+            4.910583
+          ],
+          [
+            50.458655,
+            5.05922
+          ],
+          [
+            50.38923,
+            5.2
+          ],
+          [
+            50.302024,
+            5.330514
+          ],
+          [
+            50.198528,
+            5.448528
+          ],
+          [
+            50.080514,
+            5.552024
+          ],
+          [
+            49.95,
+            5.63923
+          ],
+          [
+            49.80922,
+            5.708655
+          ],
+          [
+            49.660583,
+            5.759111
+          ],
+          [
+            49.506631,
+            5.789734
+          ],
+          [
+            49.35,
+            5.8
+          ],
+          [
+            49.193369,
+            5.789734
+          ],
+          [
+            49.039417,
+            5.759111
+          ],
+          [
+            48.89078,
+            5.708655
+          ],
+          [
+            48.75,
+            5.63923
+          ],
+          [
+            48.619486,
+            5.552024
+          ],
+          [
+            48.501472,
+            5.448528
+          ],
+          [
+            48.397976,
+            5.330514
+          ],
+          [
+            48.31077,
+            5.2
+          ],
+          [
+            48.241345,
+            5.05922
+          ],
+          [
+            48.190889,
+            4.910583
+          ],
+          [
+            48.160266,
+            4.756631
+          ],
+          [
+            48.15,
+            4.6
+          ]
+        ],
+        "baseY": 6.988,
+        "height": 0.16,
+        "floors": 1,
+        "blueRailPaths": [
+          [
+            [
+              50.55,
+              4.6
+            ],
+            [
+              50.539734,
+              4.756631
+            ],
+            [
+              50.509111,
+              4.910583
+            ],
+            [
+              50.458655,
+              5.05922
+            ],
+            [
+              50.38923,
+              5.2
+            ],
+            [
+              50.302024,
+              5.330514
+            ],
+            [
+              50.198528,
+              5.448528
+            ],
+            [
+              50.080514,
+              5.552024
+            ],
+            [
+              49.95,
+              5.63923
+            ],
+            [
+              49.80922,
+              5.708655
+            ],
+            [
+              49.660583,
+              5.759111
+            ],
+            [
+              49.506631,
+              5.789734
+            ],
+            [
+              49.35,
+              5.8
+            ],
+            [
+              49.193369,
+              5.789734
+            ],
+            [
+              49.039417,
+              5.759111
+            ],
+            [
+              48.89078,
+              5.708655
+            ],
+            [
+              48.75,
+              5.63923
+            ],
+            [
+              48.619486,
+              5.552024
+            ],
+            [
+              48.501472,
+              5.448528
+            ],
+            [
+              48.397976,
+              5.330514
+            ],
+            [
+              48.31077,
+              5.2
+            ],
+            [
+              48.241345,
+              5.05922
+            ],
+            [
+              48.190889,
+              4.910583
+            ],
+            [
+              48.160266,
+              4.756631
+            ],
+            [
+              48.15,
+              4.6
+            ]
+          ],
+          [
+            [
+              51.321,
+              4.325
+            ],
+            [
+              50.55,
+              4.325
+            ],
+            [
+              50.55,
+              4.6
+            ]
+          ]
+        ],
+        "blueRailLevels": [
+          7.148
+        ],
+        "galleryFasciaHeight": 0.24,
+        "evidence": [
+          "aerial:50",
+          "aerial:52",
+          "aerial:54",
+          "pano:9461803bf8443b52:f",
+          "pano:9461803bf8443b52:r",
+          "immersive:425"
+        ],
+        "reliability": "局部实景罩端与连续楼梯支持端部位置；转台半径1.2米、板厚和护栏为照片参照估计",
+        "reviewedFeatureSource": "src/data/gallery-refinements.json",
+        "notesZh": "只在南端补到约Z5.8的独立转台，原低廊直跨26.89米不整条拉长。圆弧端与外栏按可见楼梯形体解释；罩点9–13米高度未当踏步高度。"
+      }
+    ],
+    "lizhi": [
+      {
+        "id": "lizhi-northeast-gallery-corner",
+        "name": "励志东北内廊转角板",
+        "polygon": [
+          [
+            -32.27,
+            -21.557
+          ],
+          [
+            -30.619965188304388,
+            -21.56545010968952
+          ],
+          [
+            -30.611,
+            -19.916
+          ],
+          [
+            -32.261,
+            -19.907
+          ]
+        ],
+        "connects": [
+          "lizhi-north-open-gallery",
+          "lizhi-east-open-gallery",
+          "lizhi-east-cross-wing"
+        ],
+        "levels": [
+          0.0,
+          3.54175,
+          7.0835,
+          10.62525,
+          14.167
+        ],
+        "height": 14.167,
+        "floors": 4,
+        "relation": "Fill missing L-turn slab; retain original inner-courtyard rail turn",
+        "kind": "gallery-corner",
+        "structure": "open",
+        "baseY": 0,
+        "supportEdges": [],
+        "blueRailEdges": [],
+        "evidence": [
+          "pano:63922959c3819dc9:f",
+          "pano:48fdd1c6f6be0134:f",
+          "immersive:580",
+          "aerial:62",
+          "aerial:64",
+          "aerial:66"
+        ],
+        "measurementBasis": "Existing camera-constrained high-wing wall lines and observed continuous corner topology; no whole-building rescale",
+        "reliability": "连续接合由实景确认；以原相机约束的现楼墙线延拓，1.65m廊宽与板厚仍为估计。",
+        "areaSquareMetresApproximate": 2.722153428983711,
+        "existingClearCourtyardCoveredSquareMetres": 0.0,
+        "oldGalleryFootprintOverlapSquareMetres": 0.0,
+        "notesZh": "只补楼板端接和转角，不自动补立柱、不沿所有边围栏；保留原廊内缘蓝栏杆的连续L形，避免横封行走路线。",
+        "reviewedFeatureSource": "src/data/gallery-refinements.json"
+      },
+      {
+        "id": "lizhi-southeast-gallery-corner",
+        "name": "励志东南内廊转角板",
+        "polygon": [
+          [
+            -32.168,
+            -1.771
+          ],
+          [
+            -30.518,
+            -1.779
+          ],
+          [
+            -30.509507984881125,
+            -0.12944297770288998
+          ],
+          [
+            -32.16,
+            -0.121
+          ]
+        ],
+        "connects": [
+          "lizhi-south-open-gallery",
+          "lizhi-east-open-gallery",
+          "lizhi-east-cross-wing"
+        ],
+        "levels": [
+          0.0,
+          3.54175,
+          7.0835,
+          10.62525,
+          14.167
+        ],
+        "height": 14.167,
+        "floors": 4,
+        "relation": "Fill missing L-turn slab; no blue rail across the walking connection",
+        "kind": "gallery-corner",
+        "structure": "open",
+        "baseY": 0,
+        "supportEdges": [],
+        "blueRailEdges": [],
+        "evidence": [
+          "pano:63922959c3819dc9:f",
+          "pano:48fdd1c6f6be0134:f",
+          "immersive:580",
+          "aerial:62",
+          "aerial:64",
+          "aerial:66"
+        ],
+        "measurementBasis": "Existing camera-constrained high-wing wall lines and observed continuous corner topology; no whole-building rescale",
+        "reliability": "连续接合由实景确认；以原相机约束的现楼墙线延拓，1.65m廊宽与板厚仍为估计。",
+        "areaSquareMetresApproximate": 2.7226081958394706,
+        "existingClearCourtyardCoveredSquareMetres": 0.0,
+        "oldGalleryFootprintOverlapSquareMetres": 0.0,
+        "notesZh": "只补楼板端接和转角，不自动补立柱、不沿所有边围栏；保留原廊内缘蓝栏杆的连续L形，避免横封行走路线。",
+        "reviewedFeatureSource": "src/data/gallery-refinements.json"
+      },
+      {
+        "id": "lizhi-northwest-low-span-end-connection",
+        "name": "励志北廊接低跨端板",
+        "polygon": [
+          [
+            -54.75018389657111,
+            -21.4418751441968
+          ],
+          [
+            -54.14,
+            -21.445
+          ],
+          [
+            -54.131,
+            -19.795
+          ],
+          [
+            -54.7417706239963,
+            -19.79187213946559
+          ]
+        ],
+        "connects": [
+          "lizhi-north-open-gallery",
+          "lizhi-low-front-wing"
+        ],
+        "levels": [
+          0,
+          3.542,
+          7.084
+        ],
+        "height": 7.084,
+        "floors": 2,
+        "relation": "Bridge only the approximately 0.61 m lower-level gap to the two-storey low span; do not invent a four-storey west bridge",
+        "kind": "gallery-corner",
+        "structure": "open",
+        "baseY": 0,
+        "supportEdges": [],
+        "blueRailEdges": [],
+        "evidence": [
+          "pano:63922959c3819dc9:f",
+          "pano:48fdd1c6f6be0134:f",
+          "immersive:580",
+          "aerial:62",
+          "aerial:64",
+          "aerial:66"
+        ],
+        "measurementBasis": "Existing camera-constrained high-wing wall lines and observed continuous corner topology; no whole-building rescale",
+        "reliability": "连续接合由实景确认；以原相机约束的现楼墙线延拓，1.65m廊宽与板厚仍为估计。",
+        "areaSquareMetresApproximate": 1.0073156166916317,
+        "existingClearCourtyardCoveredSquareMetres": 7.77395304837659e-05,
+        "oldGalleryFootprintOverlapSquareMetres": 0.0,
+        "notesZh": "只补楼板端接和转角，不自动补立柱、不沿所有边围栏；保留原廊内缘蓝栏杆的连续L形，避免横封行走路线。",
+        "blueRailPaths": [
+          [
+            [
+              -54.7417706239963,
+              -19.79187213946559
+            ],
+            [
+              -54.131,
+              -19.795
+            ]
+          ]
+        ],
+        "blueRailLevels": [
+          3.542,
+          7.084
+        ],
+        "reviewedFeatureSource": "src/data/gallery-refinements.json"
+      }
+    ]
+  },
+  "adoptedLowFrontChanges": [
+    {
+      "entityId": "boxue",
+      "partId": "boxue-low-front-gallery",
+      "before": {
+        "id": "boxue-low-front-gallery",
+        "name": "low-front-gallery",
+        "polygon": [
+          [
+            47.113,
+            -22.421
+          ],
+          [
+            50.238,
+            -22.547
+          ],
+          [
+            51.321,
+            4.325
+          ],
+          [
+            48.196,
+            4.451
+          ]
+        ],
+        "height": 7.148,
+        "baseY": 0,
+        "kind": "low-gallery",
+        "floors": 2,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响；低翼全跨度按其自有屋缘反投影，不截成内院净宽",
+        "structure": "open",
+        "supportSpacing": 3.8
+      },
+      "after": {
+        "id": "boxue-low-front-gallery",
+        "name": "low-front-gallery",
+        "polygon": [
+          [
+            47.113,
+            -22.421
+          ],
+          [
+            50.238,
+            -22.547
+          ],
+          [
+            51.321,
+            4.325
+          ],
+          [
+            48.196,
+            4.451
+          ]
+        ],
+        "height": 7.148,
+        "baseY": 0,
+        "kind": "low-gallery",
+        "floors": 2,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season",
+          "pano:9461803bf8443b52",
+          "immersive:425",
+          "aerial:52"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响；低翼全跨度按其自有屋缘反投影，不截成内院净宽",
+        "structure": "open",
+        "supportSpacing": 3.8,
+        "blueRailEdges": [
+          1,
+          3
+        ],
+        "galleryFasciaHeight": 0.5,
+        "reviewedFeatureSource": "src/data/gallery-refinements.json",
+        "blueRailLevels": [
+          3.574,
+          7.148
+        ],
+        "notesZh": "地面漫游/内院全景与航拍共同确认两层开廊及顶上平台。保留原直跨长度，补内外两条长边蓝栏杆，二层不再封成实心房间。",
+        "blueRailOpenings": [
+          {
+            "pathIndex": 1,
+            "fractionRange": [
+              0.8965505186381532,
+              0.9668031512621036
+            ],
+            "connectsTo": "boxue-north-open-gallery",
+            "marginEstimateMetres": 0.12,
+            "notesZh": "低跨内侧护栏在高廊接入处留通行缺口，不横封新接板；外侧长栏保持完整。"
+          },
+          {
+            "pathIndex": 1,
+            "fractionRange": [
+              0.1761355305675962,
+              0.24638666584047475
+            ],
+            "connectsTo": "boxue-south-open-gallery",
+            "marginEstimateMetres": 0.12,
+            "notesZh": "低跨内侧护栏在高廊接入处留通行缺口，不横封新接板；外侧长栏保持完整。"
+          }
+        ]
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "partId": "lizhi-low-front-wing",
+      "before": {
+        "id": "lizhi-low-front-wing",
+        "name": "low-front-wing",
+        "polygon": [
+          [
+            -57.84,
+            -23.351
+          ],
+          [
+            -54.76,
+            -23.367
+          ],
+          [
+            -54.634,
+            1.344
+          ],
+          [
+            -57.714,
+            1.36
+          ]
+        ],
+        "height": 7.084,
+        "baseY": 0,
+        "kind": "low-wing",
+        "floors": 2,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响；低翼全跨度按其自有屋缘反投影，不截成内院净宽",
+        "openGroundFloor": true
+      },
+      "after": {
+        "id": "lizhi-low-front-wing",
+        "name": "low-front-wing",
+        "polygon": [
+          [
+            -57.84,
+            -23.351
+          ],
+          [
+            -54.76,
+            -23.367
+          ],
+          [
+            -54.634,
+            1.344
+          ],
+          [
+            -57.714,
+            1.36
+          ]
+        ],
+        "height": 7.084,
+        "baseY": 0,
+        "kind": "low-gallery",
+        "floors": 2,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season",
+          "pano:48fdd1c6f6be0134",
+          "pano:63922959c3819dc9",
+          "aerial:64"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响；低翼全跨度按其自有屋缘反投影，不截成内院净宽",
+        "openGroundFloor": true,
+        "structure": "open",
+        "blueRailEdges": [
+          1,
+          3
+        ],
+        "galleryFasciaHeight": 0.5,
+        "reviewedFeatureSource": "src/data/gallery-refinements.json",
+        "blueRailLevels": [
+          3.542,
+          7.084
+        ],
+        "levels": [
+          0,
+          3.542,
+          7.084
+        ],
+        "notesZh": "地面漫游/内院全景与航拍共同确认两层开廊及顶上平台。保留原直跨长度，补内外两条长边蓝栏杆，二层不再封成实心房间。",
+        "blueRailOpenings": [
+          {
+            "pathIndex": 0,
+            "fractionRange": [
+              0.07304896012569961,
+              0.14953311179273052
+            ],
+            "connectsTo": "lizhi-north-open-gallery",
+            "marginEstimateMetres": 0.12,
+            "notesZh": "低跨内侧护栏在高廊接入处留通行缺口，不横封新接板；外侧长栏保持完整。"
+          },
+          {
+            "pathIndex": 0,
+            "fractionRange": [
+              0.8737405638545739,
+              0.9502245091838919
+            ],
+            "connectsTo": "lizhi-south-open-gallery",
+            "marginEstimateMetres": 0.12,
+            "notesZh": "低跨内侧护栏在高廊接入处留通行缺口，不横封新接板；外侧长栏保持完整。"
+          }
+        ]
+      }
+    }
+  ],
+  "effectiveLengths": {
+    "boxue": [
+      {
+        "partId": "boxue-north-open-gallery",
+        "beforePolygon": [
+          [
+            24.911,
+            -20.513
+          ],
+          [
+            47.153,
+            -21.409
+          ],
+          [
+            47.22,
+            -19.761
+          ],
+          [
+            24.978,
+            -18.864
+          ]
+        ],
+        "alternativeMergedPolygon": [
+          [
+            23.262,
+            -20.4466
+          ],
+          [
+            47.153,
+            -21.409
+          ],
+          [
+            47.22,
+            -19.761
+          ],
+          [
+            23.329,
+            -18.7976
+          ]
+        ],
+        "beforeLengthMetres": 22.26003998199464,
+        "mergedLengthMetres": 23.91038040130033,
+        "warningZh": "推荐独立corner-floor；若改原polygon，teachingRails须仍用原内院边线，不能自动把栏杆延到西墙，否则横封西廊转角。",
+        "preserveBlueRailPolylineXZ": [
+          [
+            47.22,
+            -19.761
+          ],
+          [
+            24.978,
+            -18.864
+          ]
+        ]
+      },
+      {
+        "partId": "boxue-south-open-gallery",
+        "beforePolygon": [
+          [
+            25.692,
+            -1.154
+          ],
+          [
+            47.934,
+            -2.05
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            25.758,
+            0.495
+          ]
+        ],
+        "alternativeMergedPolygon": [
+          [
+            24.043,
+            -1.0876
+          ],
+          [
+            47.934,
+            -2.05
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            24.109,
+            0.5614
+          ]
+        ],
+        "beforeLengthMetres": 22.26003998199464,
+        "mergedLengthMetres": 23.91038040130033,
+        "warningZh": "推荐独立corner-floor；若改原polygon，teachingRails须仍用原内院边线，不能自动把栏杆延到西墙，否则横封西廊转角。",
+        "preserveBlueRailPolylineXZ": [
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            25.758,
+            0.495
+          ]
+        ]
+      }
+    ],
+    "lizhi": {
+      "northLowerLevels": {
+        "old": 21.87082523758781,
+        "recommended": 24.131108337282228,
+        "levels": [
+          0,
+          3.542,
+          7.084
+        ],
+        "increase": 2.260283099694419
+      },
+      "northUpperLevels": {
+        "old": 21.87082523758781,
+        "recommended": 23.520342009370495,
+        "levels": [
+          10.62525,
+          14.167
+        ],
+        "increase": 1.649516771782686
+      },
+      "south": {
+        "old": 22.481755665905865,
+        "recommended": 24.131108337282228,
+        "levels": [
+          0.0,
+          3.54175,
+          7.0835,
+          10.62525,
+          14.167
+        ],
+        "increase": 1.6493526713763629
+      },
+      "east": {
+        "old": 18.13723843367272,
+        "recommended": 21.43621556772341,
+        "levels": [
+          0.0,
+          3.54175,
+          7.0835,
+          10.62525,
+          14.167
+        ],
+        "increase": 3.2989771340506877
+      },
+      "lowFront": {
+        "old": 24.711526346300072,
+        "recommended": 24.711526346300072,
+        "levels": [
+          0,
+          3.542,
+          7.084
+        ],
+        "increase": 0.0
+      }
+    }
+  },
+  "sourceReviews": [
+    {
+      "path": "reference/spatial-layout/gallery-length-review/boxue-review.json",
+      "sha256": "078226110bff265a3fc0901552cbcbdbc8f9f353b2a3e533c4d8b3dce9a1264d"
+    },
+    {
+      "path": "reference/spatial-layout/gallery-length-review/lizhi-review.json",
+      "sha256": "c67f4b599fd28f73bfc4a6569f04db3b51151be8e6d3fbf89e5a28e07451175d"
+    },
+    {
+      "path": "reference/spatial-layout/gallery-length-review/cross-review.md",
+      "sha256": "0ff5a5755dc3b07edd30a6b0686a7462c117b2c3faa537403274fcf46acff849"
+    }
+  ],
+  "deferredStairDetails": {
+    "boxue": {
+      "id": "boxue-visible-curved-stair-and-blue-canopy",
+      "sourceImage": "aerial_f0001300.jpg",
+      "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+      "sourceAlignment": "artifacts/detailed-reconstruction/boxue/alignment.json",
+      "sourceROI": [
+        [
+          733.0,
+          373.0
+        ],
+        [
+          771.0,
+          383.0
+        ],
+        [
+          736.0,
+          493.0
+        ],
+        [
+          691.0,
+          480.0
+        ],
+        [
+          700.0,
+          440.0
+        ]
+      ],
+      "rawPointCount": 32,
+      "uniqueSourcePixelPointCount": 29,
+      "duplicatePolicy": "Same source pixel rounded to0.1px: keep lower source reprojection error, without choosing by geometry. Full raw32 retained separately.",
+      "groups": [
+        {
+          "id": "upper-canopy",
+          "pointIds": [
+            16968,
+            6900,
+            682,
+            1102,
+            6008,
+            6658,
+            6732,
+            1964
+          ],
+          "pointCount": 8,
+          "medianCampusXYZ": [
+            48.785970259088494,
+            13.35372902254787,
+            0.4333903065233251
+          ],
+          "p10p90CampusXYZ": [
+            [
+              47.65536693726376,
+              13.133080791325986,
+              -0.1654708606504215
+            ],
+            [
+              49.12982160594606,
+              13.52091701705292,
+              0.8142215186728258
+            ]
+          ]
+        },
+        {
+          "id": "middle-canopy",
+          "pointIds": [
+            11968,
+            6925,
+            202,
+            5250,
+            741,
+            5244,
+            3169,
+            5540,
+            1130,
+            8302,
+            1410,
+            1128,
+            1705,
+            1923
+          ],
+          "pointCount": 14,
+          "medianCampusXYZ": [
+            48.7477524053984,
+            11.886720662417854,
+            4.460653474698535
+          ],
+          "p10p90CampusXYZ": [
+            [
+              47.730362817178914,
+              11.314733068477366,
+              2.9143121668008063
+            ],
+            [
+              49.45995222775208,
+              12.03660840451277,
+              5.078698768112632
+            ]
+          ]
+        },
+        {
+          "id": "lower-canopy",
+          "pointIds": [
+            8716,
+            759,
+            3592,
+            9307,
+            258,
+            1149,
+            9427
+          ],
+          "pointCount": 7,
+          "medianCampusXYZ": [
+            48.697815296018035,
+            9.936772675843741,
+            5.278686992447923
+          ],
+          "p10p90CampusXYZ": [
+            [
+              48.10803682177244,
+              9.465644852727298,
+              5.0939618545281435
+            ],
+            [
+              49.7857514037371,
+              10.585975687034333,
+              5.475033548413902
+            ]
+          ]
+        }
+      ],
+      "observedCanopyPlanBoundsP05P95": [
+        [
+          47.50451859544824,
+          -0.0297913616987088
+        ],
+        [
+          49.85086370654231,
+          5.379578760867696
+        ]
+      ],
+      "approximateCentreXZ": [
+        48.9,
+        2.9
+      ],
+      "runAxisXZ": [
+        0.04,
+        0.9992
+      ],
+      "canopyPlanRunEstimateMetres": 5.6,
+      "canopyWidthEstimateMetres": 2.4,
+      "canopyObservedCenterlineUpperToLower": [
+        [
+          48.785970259088494,
+          13.35372902254787,
+          0.4333903065233251
+        ],
+        [
+          48.7477524053984,
+          11.886720662417854,
+          4.460653474698535
+        ],
+        [
+          48.697815296018035,
+          9.936772675843741,
+          5.278686992447923
+        ]
+      ],
+      "nominalStairFloorLevelsEstimate": [
+        0,
+        3.442,
+        6.884,
+        10.326
+      ],
+      "lowTerraceFloorY": 7.148,
+      "clearanceInterpretationZh": "9–13.4m为蓝色罩/立架真实观测高程，不是踏步高程。踏步层位随原高翼0/3.442/6.884/10.326和低露台7.148近似接合；最高蓝罩只解释为可见上部楼梯罩，不推断屋顶可通行。",
+      "geometrySuggestionZh": "在低前跨南端、贴南高翼东端布置独立弧梯及半圆/折返平台，从内院层位接到低露台及高翼上层；蓝罩沿实点上高下低并向南伸，局部罩面/扶栏可以分段曲面。墙内遮挡段用短接，不制造邻楼桥。精确踏步数/弧半径未知，用合理楼梯尺度明确估计。",
+      "evidence": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "pano:9461803bf8443b52:f",
+        "pano:9461803bf8443b52:r",
+        "immersive:425"
+      ],
+      "confidence": "visible-plan-and-canopy-height-supported; stair-tread-layout-interpreted"
+    },
+    "lizhi": {
+      "observed": true,
+      "sourceIds": [
+        "pano:63922959c3819dc9:f",
+        "pano:48fdd1c6f6be0134:r",
+        "aerial:62",
+        "aerial:64",
+        "aerial:66"
+      ],
+      "locationHypothesisZh": "低跨与南高翼相接的内院西南侧返回梯；玻璃罩是更高处独立覆盖，不能合为一根长玻璃廊。",
+      "positionAndRadiusMetricStatus": "Not independently established in this review; do not use unaccepted panorama pose as a metric anchor",
+      "safeHeightInterpretation": {
+        "ground": 0,
+        "secondStoreyEstimate": 3.542,
+        "lowTerraceEstimate": 7.084,
+        "highThirdStoreyEstimate": 10.62525
+      },
+      "provisionalDimensions": {
+        "stairWidthRange": [
+          1.2,
+          1.6
+        ],
+        "curvedLandingOuterRadiusRange": [
+          1.8,
+          2.4
+        ],
+        "status": "photo-informed estimate only; no default world footprint"
+      },
+      "geometryPolicyZh": "弧梯、梯栏和玻璃罩分别建件；实际位置和罩尖不作为低跨长度端点。"
+    },
+    "scopeZh": "本批补端平台和连续走廊；完整踏步、弧梯与罩的分件在后续立面细化使用原始观测，不把罩顶高度当踏步。"
+  },
+  "limitationsZh": [
+    "增加的是有照片支持的接合楼板与端平台，整个建筑没有统一缩放。",
+    "保留原院缘护栏转折，端板不横加栏杆挡住走路接口。",
+    "低前直跨原已接近完整，外侧栏杆、通透楼层和局部转台分别补齐。"
+  ]
+}

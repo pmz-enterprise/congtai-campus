@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "sourceData": "src/data/north-sports-detail-observations.json",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "evidence": [
+    "aerial:76",
+    "aerial:80",
+    "aerial:82",
+    "pano:bc4fb12b3d87ba04",
+    "immersive:535",
+    "user:north-sports-white-school-building"
+  ],
+  "facadeSource": "src/data/reconstructed-north-sports.json:facades",
+  "curvedStairWindow": {
+    "centerXZ": [
+      -82.5577,
+      -37.4472
+    ],
+    "radius": 2.466300000000004,
+    "theta": 1.8287095675712761,
+    "bottomY": 0.35983949805191884,
+    "topY": 9.506131473179899,
+    "widthEstimate": 1.05,
+    "sourceImage": "aerial_f0002050.jpg",
+    "sourceSeconds": 82,
+    "sourceConstrainedCylinderIntersections": [
+      {
+        "sourcePixel": [
+          681,
+          285
+        ],
+        "campusXYZ": [
+          -83.07694218951112,
+          9.506131473179899,
+          -35.03617879755645
+        ],
+        "theta": 1.7829184040404804
+      },
+      {
+        "sourcePixel": [
+          676,
+          375
+        ],
+        "campusXYZ": [
+          -83.2952645837383,
+          0.35983949805191884,
+          -35.09376970045534
+        ],
+        "theta": 1.874500731102072
+      }
+    ],
+    "methodZh": "原注册相机像素射线与已解释半圆筒相交；不是新增三角化点或独立精度验证。",
+    "archTop": {
+      "shape": "semicircular head on curved vertical glazing",
+      "apexY": 9.506131473179899,
+      "radiusEstimate": 0.525,
+      "source": "aerial:82"
+    }
+  },
+  "limitationsZh": [
+    "主楼两排大窗、竖壁柱、低平屋面与圆筒竖窗分别建件，不把竖窗格数当楼层数。",
+    "立面开间数及窗框截面为原片参照估计，背面未镜像填窗。",
+    "圆筒竖窗位置以82秒原相机射线和已解释圆筒求交，宽度、门檐及白楼入口台阶仍为估计。",
+    "两栋归校身份已确认；白楼具体用途未知，保留描述名称。"
+  ],
+  "serviceWindow": {
+    "source": "pano:bc4fb12b3d87ba04:f",
+    "type": "barred service window with small grey corrugated canopy",
+    "placement": "east-facing side of the rounded stair mass, approximate within source-constrained footprint",
+    "notRedDoorCanopy": "The burgundy doorway on bc4/l is a different building face and has not been copied here."
+  },
+  "whiteEntry": {
+    "floorCount": 3,
+    "frontBayCount": 6,
+    "groundWindows": 5,
+    "doorBayIndexFromEast": 3,
+    "source": "aerial:82",
+    "canopy": "small green canopy and three interpreted steps"
+  },
+  "verticalDiningName": {
+    "text": "学生餐厅",
+    "source": "pano:bc4fb12b3d87ba04:f",
+    "positionEstimated": true
+  }
+}

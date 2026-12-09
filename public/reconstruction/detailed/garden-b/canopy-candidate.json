@@ -1,0 +1,526 @@
+{
+  "schemaVersion": "multi-view-canopy-circle-1",
+  "status": "source_constrained_primitive_requires_review",
+  "accepted": false,
+  "sourceModel": "artifacts/local-sfm-v1/immersive-017/models/1",
+  "coordinateFrame": "Original immersive017 model1 arbitrary local units; no campus orientation/metric scale",
+  "absoluteScaleKnown": false,
+  "primitive": "planar circular underside boundary",
+  "center": [
+    0.6718665376213785,
+    -0.6501456512254788,
+    2.3678538846717583
+  ],
+  "radius": 0.4606387656268396,
+  "normal": [
+    -0.017210131132490196,
+    -0.9958815030509868,
+    -0.08901597197868476
+  ],
+  "planeBasisU": [
+    0.0,
+    -0.08902915766650922,
+    0.9960290202023192
+  ],
+  "planeBasisV": [
+    -0.9998518947256152,
+    0.01714179004944764,
+    0.0015322034780557686
+  ],
+  "diskPlaneNormalFitted": true,
+  "diskNormalToColumnAxisDegrees": 3.264665601586994,
+  "axisEvidence": {
+    "columnAxis": [
+      -0.06530933883785175,
+      -0.9907307260255983,
+      -0.11911053173147121
+    ],
+    "lines": [
+      {
+        "image": "immersive_f0010540.jpg",
+        "pixels": [
+          [
+            780,
+            85
+          ],
+          [
+            776,
+            370
+          ]
+        ],
+        "identity": "other taller canopy visible same frame; common axial direction only"
+      },
+      {
+        "image": "immersive_f0010540.jpg",
+        "pixels": [
+          [
+            1060,
+            95
+          ],
+          [
+            1042,
+            345
+          ]
+        ],
+        "identity": "middle canopy"
+      },
+      {
+        "image": "immersive_f0010610.jpg",
+        "pixels": [
+          [
+            333,
+            45
+          ],
+          [
+            331,
+            570
+          ]
+        ],
+        "identity": "taller canopy"
+      },
+      {
+        "image": "immersive_f0010610.jpg",
+        "pixels": [
+          [
+            805,
+            78
+          ],
+          [
+            782,
+            640
+          ]
+        ],
+        "identity": "middle canopy"
+      },
+      {
+        "image": "immersive_f0010630.jpg",
+        "pixels": [
+          [
+            400,
+            147
+          ],
+          [
+            363,
+            700
+          ]
+        ],
+        "identity": "middle canopy"
+      }
+    ],
+    "singularValues": [
+      2.152989864427427,
+      0.6032540571932006,
+      0.02681764629333341
+    ],
+    "linePlaneAngularResidualsDegrees": [
+      0.1127387846597451,
+      0.9226509864440795,
+      0.47578999807899935,
+      0.9442156644072414,
+      0.6157992831601095
+    ]
+  },
+  "views": [
+    {
+      "image": "immersive_f0010540.jpg",
+      "seconds": 351.333333,
+      "role": "fit",
+      "pixels": [
+        [
+          865,
+          80
+        ],
+        [
+          900,
+          86
+        ],
+        [
+          930,
+          89
+        ],
+        [
+          1044,
+          89
+        ],
+        [
+          1080,
+          85
+        ],
+        [
+          1130,
+          81
+        ],
+        [
+          1180,
+          74
+        ],
+        [
+          1210,
+          63
+        ],
+        [
+          1220,
+          56
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            942,
+            1034
+          ],
+          "reason": "foreground trunk; no edge invented behind it"
+        }
+      ],
+      "imageId": 49,
+      "cameraId": 1,
+      "errorsPixels": [
+        0.679495699543599,
+        0.8548977777756737,
+        1.078998398381826,
+        0.04473172031260577,
+        -1.8808741045487698,
+        -0.7332722238753043,
+        1.0948778834417676,
+        0.07108721639544012,
+        0.37687346150053347
+      ],
+      "medianAbsPixels": 0.7332722238753043,
+      "maxAbsPixels": 1.8808741045487698,
+      "cameraParams": [
+        1065.922627600146,
+        640.0,
+        360.0,
+        0.01814135373047972
+      ],
+      "camFromWorld": [
+        [
+          0.9516349800389055,
+          -0.022283733055121043,
+          -0.30642176816845146,
+          1.0431850013374684
+        ],
+        [
+          0.016764975567650987,
+          0.999646590772546,
+          -0.020630781639141494,
+          -0.07840644824205388
+        ],
+        [
+          0.3067732067188531,
+          0.014495820016610931,
+          0.9516722496960168,
+          0.3087309590823247
+        ]
+      ]
+    },
+    {
+      "image": "immersive_f0010630.jpg",
+      "seconds": 354.333333,
+      "role": "fit",
+      "pixels": [
+        [
+          15,
+          65
+        ],
+        [
+          70,
+          88
+        ],
+        [
+          130,
+          108
+        ],
+        [
+          190,
+          126
+        ],
+        [
+          250,
+          138
+        ],
+        [
+          300,
+          145
+        ],
+        [
+          445,
+          159
+        ],
+        [
+          500,
+          156
+        ],
+        [
+          550,
+          150
+        ],
+        [
+          600,
+          141
+        ],
+        [
+          640,
+          128
+        ],
+        [
+          670,
+          107
+        ],
+        [
+          681,
+          86
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            320,
+            440
+          ],
+          "reason": "column cap/shaft meets underside, obscures rim; omit interval"
+        }
+      ],
+      "imageId": 59,
+      "cameraId": 1,
+      "errorsPixels": [
+        0.6482188155962593,
+        -1.3005736694356607,
+        -1.7143545135136045,
+        0.4594392193089517,
+        0.2923838325047567,
+        -0.4638529163869912,
+        2.785323657095403,
+        0.9707948979481779,
+        -0.6003399617134256,
+        -0.46995419893582424,
+        -0.047714856109917346,
+        -0.6919412365442263,
+        0.2756823756129911
+      ],
+      "medianAbsPixels": 0.6003399617134256,
+      "maxAbsPixels": 2.785323657095403,
+      "cameraParams": [
+        1065.922627600146,
+        640.0,
+        360.0,
+        0.01814135373047972
+      ],
+      "camFromWorld": [
+        [
+          0.16466389210318744,
+          0.051033498490612075,
+          -0.985028621243687,
+          1.8508189877058878
+        ],
+        [
+          0.07080584592599762,
+          0.9954725420914854,
+          0.06341096218020711,
+          0.055778492354701364
+        ],
+        [
+          0.983805028865036,
+          -0.08018728062307928,
+          0.16030491323144713,
+          0.385825195622088
+        ]
+      ]
+    },
+    {
+      "image": "immersive_f0010610.jpg",
+      "seconds": 353.666667,
+      "role": "heldout",
+      "pixels": [
+        [
+          565,
+          40
+        ],
+        [
+          600,
+          54
+        ],
+        [
+          650,
+          67
+        ],
+        [
+          700,
+          75
+        ],
+        [
+          745,
+          81
+        ],
+        [
+          855,
+          82
+        ],
+        [
+          900,
+          77
+        ],
+        [
+          950,
+          67
+        ],
+        [
+          1000,
+          55
+        ],
+        [
+          1040,
+          41
+        ],
+        [
+          1060,
+          28
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            760,
+            850
+          ],
+          "reason": "column cap intersects lower arc; omit"
+        }
+      ],
+      "imageId": 56,
+      "cameraId": 1,
+      "errorsPixels": [
+        -9.315070375537255,
+        -6.185623864776908,
+        -3.798388837854485,
+        -2.6083274308332713,
+        -0.21209485921449006,
+        0.5648346914950442,
+        -0.9244507097919016,
+        -4.131647148851775,
+        -5.031951619497842,
+        -4.79005149036541,
+        -6.566196324985255
+      ],
+      "medianAbsPixels": 4.131647148851775,
+      "maxAbsPixels": 9.315070375537255,
+      "cameraParams": [
+        1065.922627600146,
+        640.0,
+        360.0,
+        0.01814135373047972
+      ],
+      "camFromWorld": [
+        [
+          0.6182675983747831,
+          0.010790684293320755,
+          -0.7858935919909003,
+          1.689406814572806
+        ],
+        [
+          0.010977211034962856,
+          0.9996896716912325,
+          0.022362047128330197,
+          0.028908215069960812
+        ],
+        [
+          0.7858910087523407,
+          -0.022452648983085535,
+          0.6179572808179142,
+          -0.23404772602310014
+        ]
+      ]
+    }
+  ],
+  "multiStartCosts": [
+    9.863729450193869,
+    9.86372945019843,
+    9.8637294502005,
+    9.863729450206499,
+    9.86372945022108,
+    9.863729450253768,
+    9.863729450562094,
+    9.863729450592501,
+    196.35916850128592,
+    220.76008591125392,
+    269.20350946672494,
+    282.80226163511253,
+    288.9624329949966,
+    450.2570500808357,
+    846.4295104667382
+  ],
+  "sensitivity": {
+    "pixelSigma": 2,
+    "samples": 100,
+    "parametersP05": [
+      0.658865773011951,
+      -0.6587255805772658,
+      2.3603423542917086,
+      0.45164895970662033
+    ],
+    "parametersP95": [
+      0.6919402295720706,
+      -0.6451170874959203,
+      2.3824296687518194,
+      0.4771676086322345
+    ],
+    "fixedOriginalCamerasAndAxis": true,
+    "notAbsoluteAccuracy": true
+  },
+  "panoramaIndependentAppearance": {
+    "sceneId": "4712c49ee900a84f",
+    "face": "l",
+    "cropPixels": [
+      1150,
+      650,
+      2000,
+      1850
+    ],
+    "supports": [
+      "three separate round orange-underside shelters with individual round white columns",
+      "middle height shelter at panorama right, tallest overhead left, lowest behind left",
+      "ribbed pale perimeter distinct from orange soffit"
+    ],
+    "notUsedForFit": true,
+    "reason": "whole-scene common-center panorama pose remains unaccepted"
+  },
+  "limits": [
+    "manual contour reading about +/-2 pixels; source SfM camera/shape error additional",
+    "assumes one planar circular underside and common column axis; this is a source-constrained primitive fit, not dense mesh",
+    "only visible rim portions used; no hidden disk surface pixels sampled as measurements"
+  ],
+  "type": "source-constrained-approximate-canopy",
+  "acceptedPose": false,
+  "interpretedCandidateReviewed": true,
+  "measuredScan": false,
+  "onlyThisOneCanopy": true,
+  "zeroThickness": true,
+  "doubleSided": true,
+  "primitiveFile": "/reconstruction/detailed/garden-b/canopy-candidate.glb",
+  "primitiveSha256": "ac5117a2e86f4ab117be777fe90bef1a65cfae7d11f09b6a071b4a1b951fdab6",
+  "sourceObservations": "artifacts/detailed-reconstruction/garden-panorama/canopy/contours.json",
+  "sourceObservationsSha256": "5b0aaf6e7925429d42481db3330fad234bca7db0750b9d4ff63d81d62701505b",
+  "evidenceFrames": [
+    {
+      "image": "/reconstruction/detailed/garden-b/canopy-candidate-immersive_f0010540.jpg",
+      "sourceImage": "artifacts/local-sfm-v1/immersive-017/images/immersive_f0010540.jpg",
+      "frameIndex": 10540,
+      "seconds": 351.333333,
+      "role": "fit"
+    },
+    {
+      "image": "/reconstruction/detailed/garden-b/canopy-candidate-immersive_f0010630.jpg",
+      "sourceImage": "artifacts/local-sfm-v1/immersive-017/images/immersive_f0010630.jpg",
+      "frameIndex": 10630,
+      "seconds": 354.333333,
+      "role": "fit"
+    },
+    {
+      "image": "/reconstruction/detailed/garden-b/canopy-candidate-immersive_f0010610.jpg",
+      "sourceImage": "artifacts/local-sfm-v1/immersive-017/images/immersive_f0010610.jpg",
+      "frameIndex": 10610,
+      "seconds": 353.666667,
+      "role": "heldout"
+    }
+  ],
+  "independentVisualReviewZh": "第三视图353.667秒的紫色轮廓确对应同一座中等高度圆棚下缘，未误配到前高/后低棚。主要可见下弧基本重合，左右端约9像素尾差与边缘厚度/人工读线及原相机误差同量级；因此只作为近似源约束圆盘候选，自动4/8px门槛未通过的原数据仍保留。"
+}

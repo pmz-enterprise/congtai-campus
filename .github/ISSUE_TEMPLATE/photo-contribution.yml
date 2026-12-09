@@ -1,0 +1,44 @@
+name: 📸 上传校园老照片 / 补充记忆线索
+description: 上传你珍藏的邯郸一中丛台老校区照片或视频截图，帮助核对三维校园的建筑与道路细节
+title: "[校园照片投稿] "
+labels: ["photo-contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你一起还原记忆中的**邯郸一中丛台老校区**！你可以直接把电脑或手机相册里的照片拖拽/粘贴到下方的上传框中。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 拍摄区域 / 对应建筑
+      options:
+        - 科学馆 · 前厅 / 背侧 / 连接楼
+        - 图书馆 · 弧面立面 / 露天前场
+        - 博学楼 · 立面 / 内院连廊 / 教室
+        - 励志楼 · 立面 / 内院连廊 / 教室
+        - 师本楼 / 超越楼 · 南教学楼与连桥
+        - 男生 / 女生宿舍及两侧横巷
+        - 四重北校门 / 门房 / 主林荫大道
+        - 田径场 / 看台 / 学生餐厅与北侧建筑
+        - 实验楼 / 庭园步道 / 巷道细节
+        - 校园航拍 / 全景 / 多区域综合老照片
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: 大致拍摄年份或届别
+      placeholder: "例如：2014年夏 / 2015届"
+  - type: textarea
+    id: photos
+    attributes:
+      label: 上传照片与位置说明
+      description: 请将照片文件直接拖入或点击下方框底部附加图片，并简单描述拍摄位置、朝向或校园记忆。
+      placeholder: "把照片拖到这里上传，并写下照片对应的角落或回忆……"
+    validations:
+      required: true
+  - type: input
+    id: contributor
+    attributes:
+      label: 署名（选填）
+      placeholder: "用于档案致谢，可填昵称或届别"

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "sourcePage": "http://www.cm720.com/tour/201998c0555be124",
+  "entityScenes": {
+    "science": [
+      "f9e5567f855fab44",
+      "3fbfa0c5523029be",
+      "46d527f0fd082167",
+      "12e6d2e89877d04e"
+    ],
+    "library": [
+      "46d527f0fd082167"
+    ],
+    "boxue": [
+      "9461803bf8443b52",
+      "2183f449afbb737d"
+    ],
+    "lizhi": [
+      "63922959c3819dc9",
+      "48fdd1c6f6be0134"
+    ],
+    "dorm-male": [
+      "2e9ca732d7691873"
+    ],
+    "dorm-female": [
+      "a70ff37256b19d6d"
+    ],
+    "observed-sports-field": [
+      "05f1d996e63ae5bc",
+      "c323415e7f6fa900",
+      "70a841a232b81c02"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "cf53901951b7d8a4",
+      "title": "校门",
+      "sourceIndex": 1
+    },
+    {
+      "id": "efdc72a82ca78301",
+      "title": "校门",
+      "sourceIndex": 2
+    },
+    {
+      "id": "347587899d299a0d",
+      "title": "三楼连廊",
+      "sourceIndex": 3
+    },
+    {
+      "id": "a70ff37256b19d6d",
+      "title": "女生宿舍",
+      "sourceIndex": 4
+    },
+    {
+      "id": "4712c49ee900a84f",
+      "title": "小花园",
+      "sourceIndex": 5
+    },
+    {
+      "id": "12e6d2e89877d04e",
+      "title": "法桐大道",
+      "sourceIndex": 6
+    },
+    {
+      "id": "2e9ca732d7691873",
+      "title": "男生宿舍",
+      "sourceIndex": 7
+    },
+    {
+      "id": "525d922b025a6f58",
+      "title": "食堂二层",
+      "sourceIndex": 8
+    },
+    {
+      "id": "e00e6c91ece85ab5",
+      "title": "食堂一层",
+      "sourceIndex": 9
+    },
+    {
+      "id": "bc4fb12b3d87ba04",
+      "title": "岔路口",
+      "sourceIndex": 10
+    },
+    {
+      "id": "6d1d72549c9eda79",
+      "title": "三层",
+      "sourceIndex": 11
+    },
+    {
+      "id": "15f56832827668b7",
+      "title": "小花园",
+      "sourceIndex": 12
+    },
+    {
+      "id": "c323415e7f6fa900",
+      "title": "跑道",
+      "sourceIndex": 13
+    },
+    {
+      "id": "70a841a232b81c02",
+      "title": "篮球场",
+      "sourceIndex": 14
+    },
+    {
+      "id": "05f1d996e63ae5bc",
+      "title": "足球场",
+      "sourceIndex": 15
+    },
+    {
+      "id": "46dc8f20348b6ac3",
+      "title": "操场通道",
+      "sourceIndex": 16
+    },
+    {
+      "id": "72ce4d318a9a2d8c",
+      "title": "岔路口",
+      "sourceIndex": 17
+    },
+    {
+      "id": "3fbfa0c5523029be",
+      "title": "科学馆一楼",
+      "sourceIndex": 18
+    },
+    {
+      "id": "0a4a5b33ea7875c2",
+      "title": "宿舍",
+      "sourceIndex": 19
+    },
+    {
+      "id": "f9e5567f855fab44",
+      "title": "科学馆",
+      "sourceIndex": 20
+    },
+    {
+      "id": "46d527f0fd082167",
+      "title": "法桐大道",
+      "sourceIndex": 21
+    },
+    {
+      "id": "f236a54471ba06e5",
+      "title": "法桐大道",
+      "sourceIndex": 22
+    },
+    {
+      "id": "d257eea148e9e35b",
+      "title": "未来之星",
+      "sourceIndex": 23
+    },
+    {
+      "id": "ec64493e2ccae3b4",
+      "title": "未来之星",
+      "sourceIndex": 24
+    },
+    {
+      "id": "9461803bf8443b52",
+      "title": "博学楼",
+      "sourceIndex": 25
+    },
+    {
+      "id": "63922959c3819dc9",
+      "title": "励志楼",
+      "sourceIndex": 26
+    },
+    {
+      "id": "2183f449afbb737d",
+      "title": "博学楼",
+      "sourceIndex": 27
+    },
+    {
+      "id": "48fdd1c6f6be0134",
+      "title": "励志楼",
+      "sourceIndex": 28
+    }
+  ],
+  "stations": [
+    {
+      "id": "panorama-station-05f1d996e63ae5bc",
+      "sceneId": "05f1d996e63ae5bc",
+      "name": "全景拍摄点 · 足球场",
+      "position": [
+        -114.86573463428492,
+        1.2259032819916296,
+        42.88936522170722
+      ],
+      "cameraToWorld": [
+        [
+          0.7830063313018534,
+          0.03215519536167871,
+          0.6211820413956484
+        ],
+        [
+          0.03205138169789731,
+          -0.9994219631632821,
+          0.011333511287648085
+        ],
+        [
+          0.6211874065630021,
+          0.011035531618541502,
+          -0.783584343239085
+        ]
+      ],
+      "evidence": [
+        "pano:05f1d996e63ae5bc",
+        "aerial:104",
+        "aerial:108"
+      ],
+      "sharedTrackCount": 61,
+      "supportedFaces": [
+        "f",
+        "r",
+        "b"
+      ],
+      "heldoutCheck": {
+        "trainCount": 45,
+        "heldoutCount": 16,
+        "disjointTrackIds": true,
+        "trainTrackIds": [
+          11,
+          2596,
+          26925,
+          27110,
+          27660,
+          27710,
+          28699,
+          29168,
+          29188,
+          29651,
+          29790,
+          30209,
+          30221,
+          30245,
+          36360,
+          36374,
+          36385,
+          36386,
+          36389,
+          36444,
+          36902,
+          36919,
+          37012,
+          37027,
+          37070,
+          37072,
+          37109,
+          37112,
+          37176,
+          37180,
+          37183,
+          37220,
+          37221,
+          37646,
+          37690,
+          37693,
+          37701,
+          37708,
+          37743,
+          37803,
+          37838,
+          37864,
+          38094,
+          38109,
+          38364
+        ],
+        "heldoutTrackIds": [
+          59,
+          2732,
+          26957,
+          27057,
+          27096,
+          27128,
+          28700,
+          36629,
+          36898,
+          37001,
+          37006,
+          37158,
+          37169,
+          37179,
+          37219,
+          37742
+        ],
+        "medianAngularErrorDegrees": 0.09815891529175601,
+        "maximumAngularErrorDegrees": 0.3006359465098487,
+        "centerChangeMetersApprox": 0.019256119283240482
+      },
+      "notesZh": "通过全景多个朝向与航拍真实三维轨迹的共同相机定位；尺度沿用现有视频坐标。此标记只表示拍摄点，未据此补造未见道路或室内通路。",
+      "reliability": "多面共同定位并经源图复核；全景拼接与整体尺度仍含误差"
+    }
+  ],
+  "limitations": [
+    "Only independently reviewed common-center poses are published as coordinates.",
+    "Source panorama ordering and scene names are not metric geometry.",
+    "Other scene identities are qualitative video/panorama correspondences, not solved station coordinates."
+  ]
+}

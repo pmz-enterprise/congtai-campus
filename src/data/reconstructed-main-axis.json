@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceObservations": {
+    "schemaVersion": 1,
+    "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+    "sourceImageSize": [
+      1280,
+      720
+    ],
+    "controls": [
+      {
+        "id": "east-34",
+        "side": "east",
+        "seconds": 34,
+        "pixel": [
+          600,
+          465
+        ],
+        "uncertaintyPixels": 2.5,
+        "confidence": "independently-readable-short-curb-segment",
+        "campusXZ": [
+          -0.49167729039451746,
+          -16.504650265103948
+        ],
+        "sourceImage": "aerial_f0000850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            -0.4759555011487562,
+            -16.215204792167995
+          ],
+          "0.25": [
+            -0.5073990796402805,
+            -16.7940957380399
+          ]
+        }
+      },
+      {
+        "id": "west-34",
+        "side": "west",
+        "seconds": 34,
+        "pixel": [
+          655,
+          465
+        ],
+        "uncertaintyPixels": 3,
+        "confidence": "branch-interrupted-curb-supported-by-north-axis-views",
+        "campusXZ": [
+          -7.093980756547254,
+          -16.489653033831416
+        ],
+        "sourceImage": "aerial_f0000850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            -7.098940590616127,
+            -16.20016058227813
+          ],
+          "0.25": [
+            -7.089020922478381,
+            -16.77914548538469
+          ]
+        }
+      },
+      {
+        "id": "east-114-a",
+        "side": "east",
+        "seconds": 114,
+        "pixel": [
+          585,
+          521
+        ],
+        "uncertaintyPixels": 3,
+        "confidence": "medium-material-boundary-visible",
+        "campusXZ": [
+          0.25028351853632724,
+          40.75242977731071
+        ],
+        "sourceImage": "aerial_f0002850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            0.27176079275930665,
+            41.06005715534104
+          ],
+          "0.25": [
+            0.22880624431334784,
+            40.44480239928038
+          ]
+        }
+      },
+      {
+        "id": "east-114-b",
+        "side": "east",
+        "seconds": 114,
+        "pixel": [
+          578,
+          553
+        ],
+        "uncertaintyPixels": 3,
+        "confidence": "medium-near-banner-partly-occluded",
+        "campusXZ": [
+          0.7967600856136086,
+          34.84342420679694
+        ],
+        "sourceImage": "aerial_f0002850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            0.8199550793014154,
+            35.13247802742748
+          ],
+          "0.25": [
+            0.7735650919258008,
+            34.55437038616641
+          ]
+        }
+      },
+      {
+        "id": "west-114-a",
+        "side": "west",
+        "seconds": 114,
+        "pixel": [
+          648,
+          527
+        ],
+        "uncertaintyPixels": 3,
+        "confidence": "medium-fine-branches-cross-curb",
+        "campusXZ": [
+          -7.496022637076866,
+          39.60002899653905
+        ],
+        "sourceImage": "aerial_f0002850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            -7.4988940388368,
+            39.90403407606351
+          ],
+          "0.25": [
+            -7.4931512353169305,
+            39.29602391701458
+          ]
+        }
+      },
+      {
+        "id": "west-114-b",
+        "side": "west",
+        "seconds": 114,
+        "pixel": [
+          646,
+          549
+        ],
+        "uncertaintyPixels": 3,
+        "confidence": "medium-fine-branches-cross-curb",
+        "campusXZ": [
+          -7.23153306626565,
+          35.549100289461705
+        ],
+        "sourceImage": "aerial_f0002850.jpg",
+        "groundHeightSensitivity": {
+          "-0.25": [
+            -7.233573107796442,
+            35.84037223547233
+          ],
+          "0.25": [
+            -7.229493024734857,
+            35.25782834345108
+          ]
+        }
+      }
+    ],
+    "northConnection": {
+      "z": -22,
+      "westX": -7.04,
+      "eastX": -0.682,
+      "sourcePixels": {
+        "image": "aerial_f0000850.jpg",
+        "east": [
+          600,
+          496
+        ],
+        "west": [
+          655,
+          496
+        ]
+      },
+      "noteZh": "与北轴同一34秒原帧控制，读数四舍五入至厘米；非测绘精度。",
+      "interfaceSource": "src/data/reconstructed-north-axis.json"
+    },
+    "continuityEvidence": [
+      "pano:f236a54471ba06e5",
+      "pano:12e6d2e89877d04e",
+      "pano:46d527f0fd082167",
+      "immersive:145",
+      "immersive:152",
+      "immersive:160",
+      "immersive:374",
+      "immersive:388"
+    ],
+    "interpretation": {
+      "mainRoadEndZ": 73.3,
+      "sidewalkOuterOffsetEstimate": 2.7,
+      "sidewalkSurfaceYEstimate": 0.16,
+      "curbWidthEstimate": 0.15,
+      "curbHeightEstimate": 0.12
+    },
+    "limitationsZh": [
+      "影像共同确认主路连续，树枝遮挡段的路缘用邻近控制解释连接；不称全段逐点实测。",
+      "主路与两侧砖人行带分别建模；2.7米人行带宽度和路缘石截面仍是参照全景估计。",
+      "末端按科学馆入口前的通行关系接至约z73.3；未据此生成室内路线。",
+      "本轮不将浅色光照变化当材质分界；主通行面统一作中性灰路面。",
+      "控制点像素扰动只衡量当前相机下敏感度；不包含粗SfM局部形变，整体尺度仍约±15%。"
+    ]
+  },
+  "sourceCameras": {
+    "aerial_f0000850.jpg": {
+      "imageId": 11,
+      "cameraId": 1,
+      "model": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.9929416949147666,
+          -0.014541094729614307,
+          -0.1177087382646466,
+          1.1022784646205255
+        ],
+        [
+          0.003165739764164996,
+          0.9953516297420221,
+          -0.09625544795826446,
+          -3.3982895527817014
+        ],
+        [
+          0.11856124405359571,
+          0.09520341240714514,
+          0.9883721675940186,
+          7.294715383171581
+        ]
+      ],
+      "sha256": "00390470d028926aa2b1efcf2d12950a34e71fc5de7e0ebcd592e9e69d9b1ba9"
+    },
+    "aerial_f0002850.jpg": {
+      "imageId": 47,
+      "cameraId": 1,
+      "model": "SIMPLE_RADIAL",
+      "width": 1280,
+      "height": 720,
+      "parameters": [
+        1011.6122997367029,
+        640.0,
+        360.0,
+        0.011118703162086905
+      ],
+      "camFromWorld": [
+        [
+          0.9927722055850154,
+          -0.012925013372622432,
+          -0.11931593291418094,
+          1.0270951077912187
+        ],
+        [
+          0.011511852431817144,
+          0.9998552836535148,
+          -0.012525534069950849,
+          -1.3784381642296184
+        ],
+        [
+          0.11946055864364549,
+          0.011061454672282714,
+          0.992777326065156,
+          5.115788435098974
+        ]
+      ],
+      "sha256": "4975a304221a120fddd79caf6c34c39536ff64fbf4fa16b1e1ed20665eb6a081"
+    }
+  },
+  "features": [
+    {
+      "id": "main-axis-continuous-carriageway",
+      "name": "教学楼至科学馆主路",
+      "kind": "road",
+      "polygon": [
+        [
+          -6.269,
+          -22.0
+        ],
+        [
+          -6.269,
+          73.3
+        ],
+        [
+          1.231,
+          73.3
+        ],
+        [
+          1.231,
+          -22.0
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "notesZh": "主大道采用与北门、星台和科学馆共同方向的一条直轴，车道约7.5米；与步道及路牙共用边线，原像点另存。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialRegularization": "2026-10-28-shared-straight-axis"
+    },
+    {
+      "id": "main-axis-west-sidewalk",
+      "name": "主路西侧砖人行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -8.969,
+          -22.0
+        ],
+        [
+          -8.969,
+          49.0
+        ],
+        [
+          -6.269,
+          49.0
+        ],
+        [
+          -6.269,
+          -22.0
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "notesZh": "主大道两侧约2.7米直砖带，与车道边线一致；西侧体育横路处保持车行开口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialRegularization": "2026-10-28-shared-straight-axis"
+    },
+    {
+      "id": "main-axis-east-sidewalk",
+      "name": "主路东侧砖人行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          1.231,
+          -22.0
+        ],
+        [
+          1.231,
+          73.3
+        ],
+        [
+          3.931,
+          73.3
+        ],
+        [
+          3.931,
+          -22.0
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "notesZh": "主大道两侧约2.7米直砖带，与车道边线一致；西侧体育横路处保持车行开口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialRegularization": "2026-10-28-shared-straight-axis"
+    },
+    {
+      "id": "library-science-visible-forecourt-paving",
+      "name": "图书馆与科学馆之间可见露天前场",
+      "kind": "plaza",
+      "polygon": [
+        [
+          33.1,
+          79.293
+        ],
+        [
+          38.028,
+          89.799
+        ],
+        [
+          25.046,
+          93.122
+        ],
+        [
+          19.651,
+          85.995
+        ],
+        [
+          15.899,
+          81.027
+        ],
+        [
+          26.172,
+          78.505
+        ]
+      ],
+      "surfaceY": 0.07,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:205"
+      ],
+      "reliability": "原帧明确露天硬地的局部投影，外边界仍未补全",
+      "notesZh": "仅取可辨露天硬地区域，边界不是完整前场足迹。原片可见硬地及车辆，建筑实心轮廓不能覆盖此处；不能因树挡处连接假说将整个两馆间缺口填实。",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourcePixels": [
+        [
+          465,
+          240
+        ],
+        [
+          590,
+          225
+        ],
+        [
+          601,
+          306
+        ],
+        [
+          500,
+          334
+        ],
+        [
+          424,
+          355
+        ],
+        [
+          433,
+          280
+        ]
+      ],
+      "sourceImage": "aerial_f0003450.jpg"
+    },
+    {
+      "id": "main-axis-chaoyue-pedestrian-approach",
+      "name": "超越楼门前行人接近带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          1.2309999999999999,
+          35.092564708
+        ],
+        [
+          9.641113561000001,
+          35.092564708
+        ],
+        [
+          9.641113561000001,
+          38.092564708
+        ],
+        [
+          1.2309999999999999,
+          38.092564708
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "evidence": [
+        "pano:12e6d2e89877d04e",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "全景明确连续铺装关系；中心按现楼体端面估计，3米宽为示意通行子集",
+      "placementBasis": "Existing facade midpoint with panorama-confirmed pedestrian connection, not measured doorway coordinates",
+      "notesZh": "按当前整栋规整后的门洞墙线接近，保留约0.7米前缘估计；大道端与直车道/砖带共边，路牙留步行接入口。",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourcePartId": "chaoyue-main"
+    },
+    {
+      "id": "main-axis-shiben-pedestrian-approach",
+      "name": "师本楼门前行人接近带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -6.269,
+          34.9044531615
+        ],
+        [
+          -15.130013532000001,
+          34.9044531615
+        ],
+        [
+          -15.130013532000001,
+          37.9044531615
+        ],
+        [
+          -6.269,
+          37.9044531615
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "evidence": [
+        "pano:12e6d2e89877d04e",
+        "immersive:145",
+        "immersive:152"
+      ],
+      "reliability": "全景明确连续铺装关系；中心按现楼体端面估计，3米宽为示意通行子集",
+      "placementBasis": "Existing facade midpoint with panorama-confirmed pedestrian connection, not measured doorway coordinates",
+      "notesZh": "按当前整栋规整后的门洞墙线接近，保留约0.7米前缘估计；大道端与直车道/砖带共边，路牙留步行接入口。",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourcePartId": "shiben-main"
+    },
+    {
+      "id": "main-axis-lizhi-pedestrian-approach",
+      "name": "励志楼门前行人接近带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -6.269,
+          -12.154750263999999
+        ],
+        [
+          -22.059670870204712,
+          -12.154750263999999
+        ],
+        [
+          -22.05970603179529,
+          -9.154750263999999
+        ],
+        [
+          -6.269,
+          -9.154750263999999
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "evidence": [
+        "pano:f236a54471ba06e5",
+        "pano:48fdd1c6f6be0134",
+        "immersive:567.27"
+      ],
+      "reliability": "全景明确连续铺装关系；中心按现楼体端面估计，3米宽为示意通行子集",
+      "placementBasis": "Existing facade midpoint with panorama-confirmed pedestrian connection, not measured doorway coordinates",
+      "notesZh": "按当前整栋规整后的门洞墙线接近，保留约0.7米前缘估计；大道端与直车道/砖带共边，路牙留步行接入口。",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourcePartId": "lizhi-east-cross-wing"
+    },
+    {
+      "id": "main-axis-boxue-pedestrian-approach",
+      "name": "博学楼门前行人接近带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          1.2309999999999999,
+          -12.154750263999999
+        ],
+        [
+          17.021670870204712,
+          -12.154750263999999
+        ],
+        [
+          17.02170603179529,
+          -9.154750263999999
+        ],
+        [
+          1.2309999999999999,
+          -9.154750263999999
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "evidence": [
+        "pano:f236a54471ba06e5",
+        "pano:2183f449afbb737d",
+        "immersive:410"
+      ],
+      "reliability": "全景明确连续铺装关系；中心按现楼体端面估计，3米宽为示意通行子集",
+      "placementBasis": "Existing facade midpoint with panorama-confirmed pedestrian connection, not measured doorway coordinates",
+      "notesZh": "按当前整栋规整后的门洞墙线接近，保留约0.7米前缘估计；大道端与直车道/砖带共边，路牙留步行接入口。",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourcePartId": "boxue-west-cross-wing"
+    },
+    {
+      "id": "main-axis-west-sidewalk-south-of-sports-crossing",
+      "name": "主路西侧砖人行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -8.969,
+          53.0
+        ],
+        [
+          -8.969,
+          73.3
+        ],
+        [
+          -6.269,
+          73.3
+        ],
+        [
+          -6.269,
+          53.0
+        ]
+      ],
+      "surfaceY": 0.16,
+      "materialRole": "paving",
+      "notesZh": "主大道两侧约2.7米直砖带，与车道边线一致；西侧体育横路处保持车行开口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialRegularization": "2026-10-28-shared-straight-axis",
+      "arterialGenerated": true
+    },
+    {
+      "id": "main-axis-west-curb",
+      "name": "主路西侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          -6.269,
+          -22.0
+        ],
+        [
+          -6.269,
+          -12.15475
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json"
+    },
+    {
+      "id": "main-axis-west-curb-straight-section-2",
+      "name": "主路西侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          -6.269,
+          -9.15475
+        ],
+        [
+          -6.269,
+          34.904453
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialGenerated": true
+    },
+    {
+      "id": "main-axis-west-curb-straight-section-3",
+      "name": "主路西侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          -6.269,
+          37.904453
+        ],
+        [
+          -6.269,
+          49.0
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialGenerated": true
+    },
+    {
+      "id": "main-axis-west-curb-straight-section-4",
+      "name": "主路西侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          -6.269,
+          53.0
+        ],
+        [
+          -6.269,
+          73.3
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialGenerated": true
+    },
+    {
+      "id": "main-axis-east-curb",
+      "name": "主路东侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          1.231,
+          -22.0
+        ],
+        [
+          1.231,
+          -12.15475
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json"
+    },
+    {
+      "id": "main-axis-east-curb-straight-section-2",
+      "name": "主路东侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          1.231,
+          -9.15475
+        ],
+        [
+          1.231,
+          35.092565
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialGenerated": true
+    },
+    {
+      "id": "main-axis-east-curb-straight-section-3",
+      "name": "主路东侧路缘",
+      "kind": "curb",
+      "polyline": [
+        [
+          1.231,
+          38.092565
+        ],
+        [
+          1.231,
+          73.3
+        ]
+      ],
+      "width": 0.15,
+      "height": 0.12,
+      "baseY": 0.04,
+      "notesZh": "与车道/步道共线的路牙；横路或门前步行接带留口。",
+      "evidence": [
+        "aerial:34",
+        "aerial:114",
+        "pano:f236a54471ba06e5",
+        "pano:12e6d2e89877d04e",
+        "pano:46d527f0fd082167",
+        "immersive:145",
+        "immersive:152",
+        "immersive:160",
+        "immersive:374",
+        "immersive:388"
+      ],
+      "reliability": "真实相机的可见路缘控制与连续全景/视频共同解释；遮挡段和尺寸含估算",
+      "sourceData": "src/data/reconstructed-main-axis.json",
+      "sourceAnnotations": "reference/spatial-layout/avenue-review/main-axis-observations.json",
+      "arterialGenerated": true
+    }
+  ],
+  "fitBySide": {
+    "west": [
+      -6.269,
+      0
+    ],
+    "east": [
+      1.2309999999999999,
+      0
+    ]
+  },
+  "widthRangeEstimated": [
+    7.5,
+    7.5
+  ],
+  "sensitivity": {
+    "sampleCount": 300,
+    "levelsZ": [
+      -16,
+      35,
+      70
+    ],
+    "sides": [
+      "west",
+      "east"
+    ],
+    "xPercentile05": [
+      [
+        -7.635001584598926,
+        -7.76632324385158,
+        -8.26807282882095
+      ],
+      [
+        -0.915142967422336,
+        0.0794893621687337,
+        0.40770826700380985
+      ]
+    ],
+    "xPercentile95": [
+      [
+        -6.471414143557157,
+        -6.955508534290575,
+        -6.772450001154287
+      ],
+      [
+        0.01871841404012083,
+        0.8746218517963531,
+        1.8090281058255546
+      ]
+    ],
+    "qualification": "Sensitivity with fixed existing cameras; excludes global scale and camera/model deformation."
+  },
+  "limitationsZh": [
+    "影像共同确认主路连续，树枝遮挡段的路缘用邻近控制解释连接；不称全段逐点实测。",
+    "主路与两侧砖人行带分别建模；2.7米人行带宽度和路缘石截面仍是参照全景估计。",
+    "末端按科学馆入口前的通行关系接至约z73.3；未据此生成室内路线。",
+    "本轮不将浅色光照变化当材质分界；主通行面统一作中性灰路面。",
+    "控制点像素扰动只衡量当前相机下敏感度；不包含粗SfM局部形变，整体尺度仍约±15%。"
+  ],
+  "supersededGroundFeatureIds": [
+    "aerial-coarse-034000-avenue-visible-south-patch",
+    "aerial-coarse-034000-avenue-visible-middle-patch"
+  ],
+  "connectionEndpoints": {
+    "north": {
+      "west": [
+        -6.269,
+        -22.0
+      ],
+      "east": [
+        1.2309999999999999,
+        -22.0
+      ]
+    },
+    "south": {
+      "west": [
+        -6.269,
+        73.3
+      ],
+      "east": [
+        1.2309999999999999,
+        73.3
+      ]
+    }
+  },
+  "junctionOpenings": [
+    {
+      "roadId": "sports-shiben-south-main-axis-crossroad",
+      "side": "west",
+      "zRange": [
+        49.0,
+        53.0
+      ],
+      "policyZh": "横路跨越砖带处同高接入车道，路缘与抬高步道分段，不让连续路牙挡住路口。"
+    }
+  ],
+  "rawIndependentFitBySide": {
+    "west": [
+      -7.171325348466011,
+      -0.005243149685987207
+    ],
+    "east": [
+      -0.17135670784440354,
+      0.017914537374698468
+    ]
+  },
+  "regularization": {
+    "userPrior": "one shared straight avenue, 2026-10-28",
+    "constantMainWidth": 7.5,
+    "rawObservationSensitivity": {
+      "sampleCount": 300,
+      "levelsZ": [
+        -16,
+        35,
+        70
+      ],
+      "sides": [
+        "west",
+        "east"
+      ],
+      "xPercentile05": [
+        [
+          -7.635001584598926,
+          -7.76632324385158,
+          -8.26807282882095
+        ],
+        [
+          -0.915142967422336,
+          0.0794893621687337,
+          0.40770826700380985
+        ]
+      ],
+      "xPercentile95": [
+        [
+          -6.471414143557157,
+          -6.955508534290575,
+          -6.772450001154287
+        ],
+        [
+          0.01871841404012083,
+          0.8746218517963531,
+          1.8090281058255546
+        ]
+      ],
+      "qualification": "Sensitivity with fixed existing cameras; excludes global scale and camera/model deformation."
+    },
+    "sourceCornersMoved": false,
+    "northTransition": "Shared straight edges, local widening only at the star island",
+    "sharedAxisX": -2.519
+  },
+  "arterialStraightening": {
+    "date": "2026-10-28",
+    "userRequestZh": "网页优先，主干道路搞直；本轮不更新Blender。",
+    "centerlineXZ": [
+      [
+        -2.519,
+        -95.8
+      ],
+      [
+        -2.519,
+        73.3
+      ]
+    ],
+    "constantAvenueWidth": 7.5,
+    "footwayWidth": 2.7,
+    "islandCenterPreserved": [
+      -2.5623415716887092,
+      -38.262506190113754
+    ],
+    "islandRadiusPreserved": 2.846534946356901,
+    "islandLocalOuterWidth": 13.1,
+    "dimensionStatus": "Photo-informed layout estimates, not a survey"
+  },
+  "arterialCurbOpenings": {
+    "west": [
+      [
+        34.9044531615,
+        37.9044531615,
+        "main-axis-shiben-pedestrian-approach"
+      ],
+      [
+        -12.154750263999999,
+        -9.154750263999999,
+        "main-axis-lizhi-pedestrian-approach"
+      ]
+    ],
+    "east": [
+      [
+        35.092564708,
+        38.092564708,
+        "main-axis-chaoyue-pedestrian-approach"
+      ],
+      [
+        -12.154750263999999,
+        -9.154750263999999,
+        "main-axis-boxue-pedestrian-approach"
+      ]
+    ]
+  }
+}

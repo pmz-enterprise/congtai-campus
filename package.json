@@ -1,0 +1,24 @@
+{
+  "name": "handan-no1-congtai-reconstruction",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "邯郸一中丛台老校区 · 校园视频、照片与校友记忆复原",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "verify": "node scripts/verify-browser.mjs",
+    "verify:structure": "node scripts/verify-structure-viewer.mjs",
+    "verify:detail": "node scripts/verify-detailed-viewer.mjs",
+    "verify:roads": "node scripts/verify-road-network.mjs",
+    "verify:galleries": "node scripts/verify-gallery-connections.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "vite": "6.4.5"
+  }
+}

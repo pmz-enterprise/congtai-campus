@@ -1,0 +1,854 @@
+{
+  "status": "dense_observations",
+  "segmentId": "immersive-017",
+  "selectedModel": 1,
+  "method": "Original calibrated undistorted camera CPU inverse-depth plane sweep; best-two independent-view 7x7 NCC, uniqueness and >=2 other depth map consistency",
+  "settings": {
+    "width": 960,
+    "depthSamples": 160,
+    "views": 24,
+    "minimumNcc": 0.85,
+    "minimumNccMargin": 0.025,
+    "depthRelativeTolerance": 0.035
+  },
+  "minimumIndependentDepthChecks": 2,
+  "depthRelativeTolerance": 0.035,
+  "coordinateSystem": "Local COLMAP frame, arbitrary scale; unaligned to campus or other clips",
+  "absoluteScaleKnown": false,
+  "sourceModel": "artifacts/local-sfm-v1/immersive-017/models/1",
+  "views": [
+    {
+      "source": "immersive_f0010180.jpg",
+      "seconds": 339.33332198651755,
+      "neighbors": [
+        {
+          "image": "immersive_f0010220.jpg",
+          "medianSparseRayAngleDegrees": 3.388583850109263,
+          "rotationDegrees": 7.719264123132596,
+          "sharedSparsePoints": 219
+        },
+        {
+          "image": "immersive_f0010200.jpg",
+          "medianSparseRayAngleDegrees": 3.2411624811520143,
+          "rotationDegrees": 7.55827357131186,
+          "sharedSparsePoints": 187
+        },
+        {
+          "image": "immersive_f0010240.jpg",
+          "medianSparseRayAngleDegrees": 3.7864886404027014,
+          "rotationDegrees": 13.284636191314636,
+          "sharedSparsePoints": 161
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        0.8655312183896435,
+        10.228638204643042
+      ],
+      "candidatePixels": 43115
+    },
+    {
+      "source": "immersive_f0010210.jpg",
+      "seconds": 340.333321953079,
+      "neighbors": [
+        {
+          "image": "immersive_f0010230.jpg",
+          "medianSparseRayAngleDegrees": 1.0418757644392254,
+          "rotationDegrees": 9.48010398259377,
+          "sharedSparsePoints": 557
+        },
+        {
+          "image": "immersive_f0010360.jpg",
+          "medianSparseRayAngleDegrees": 3.2443156832625584,
+          "rotationDegrees": 26.074123142444336,
+          "sharedSparsePoints": 318
+        },
+        {
+          "image": "immersive_f0010200.jpg",
+          "medianSparseRayAngleDegrees": 1.1103990996370148,
+          "rotationDegrees": 6.081102740603358,
+          "sharedSparsePoints": 461
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        0.7383199115693324,
+        9.728551766442843
+      ],
+      "candidatePixels": 43549
+    },
+    {
+      "source": "immersive_f0010240.jpg",
+      "seconds": 341.33332191964047,
+      "neighbors": [
+        {
+          "image": "immersive_f0010330.jpg",
+          "medianSparseRayAngleDegrees": 2.4685249991720046,
+          "rotationDegrees": 10.866330831757166,
+          "sharedSparsePoints": 754
+        },
+        {
+          "image": "immersive_f0010360.jpg",
+          "medianSparseRayAngleDegrees": 2.9990087432508723,
+          "rotationDegrees": 12.924916762175751,
+          "sharedSparsePoints": 591
+        },
+        {
+          "image": "immersive_f0010280.jpg",
+          "medianSparseRayAngleDegrees": 1.067334980022925,
+          "rotationDegrees": 8.184309921913329,
+          "sharedSparsePoints": 916
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.1179390501452415,
+        9.673256837501178
+      ],
+      "candidatePixels": 31404
+    },
+    {
+      "source": "immersive_f0010270.jpg",
+      "seconds": 342.33332188620193,
+      "neighbors": [
+        {
+          "image": "immersive_f0010250.jpg",
+          "medianSparseRayAngleDegrees": 0.8701725789145838,
+          "rotationDegrees": 3.613155506375021,
+          "sharedSparsePoints": 1151
+        },
+        {
+          "image": "immersive_f0010340.jpg",
+          "medianSparseRayAngleDegrees": 2.092625259498927,
+          "rotationDegrees": 6.062377165180587,
+          "sharedSparsePoints": 697
+        },
+        {
+          "image": "immersive_f0010320.jpg",
+          "medianSparseRayAngleDegrees": 1.502390712986539,
+          "rotationDegrees": 5.882958981437354,
+          "sharedSparsePoints": 801
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.0679833392383737,
+        9.378974169652247
+      ],
+      "candidatePixels": 49666
+    },
+    {
+      "source": "immersive_f0010300.jpg",
+      "seconds": 343.33332185276333,
+      "neighbors": [
+        {
+          "image": "immersive_f0010320.jpg",
+          "medianSparseRayAngleDegrees": 0.9415106529148738,
+          "rotationDegrees": 2.1767626651994267,
+          "sharedSparsePoints": 1282
+        },
+        {
+          "image": "immersive_f0010380.jpg",
+          "medianSparseRayAngleDegrees": 3.4443929463771936,
+          "rotationDegrees": 8.409198549926776,
+          "sharedSparsePoints": 836
+        },
+        {
+          "image": "immersive_f0010280.jpg",
+          "medianSparseRayAngleDegrees": 0.858371680592304,
+          "rotationDegrees": 3.0681978765783633,
+          "sharedSparsePoints": 1239
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.5807422581768378,
+        8.797490134598412
+      ],
+      "candidatePixels": 57916
+    },
+    {
+      "source": "immersive_f0010330.jpg",
+      "seconds": 344.3333218193248,
+      "neighbors": [
+        {
+          "image": "immersive_f0010390.jpg",
+          "medianSparseRayAngleDegrees": 2.939341727422107,
+          "rotationDegrees": 9.207251228157885,
+          "sharedSparsePoints": 950
+        },
+        {
+          "image": "immersive_f0010350.jpg",
+          "medianSparseRayAngleDegrees": 1.0064174814822624,
+          "rotationDegrees": 1.8010249646395593,
+          "sharedSparsePoints": 1308
+        },
+        {
+          "image": "immersive_f0010250.jpg",
+          "medianSparseRayAngleDegrees": 2.313132668915099,
+          "rotationDegrees": 7.639522047425603,
+          "sharedSparsePoints": 912
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.4431112927728282,
+        8.178323600544822
+      ],
+      "candidatePixels": 75780
+    },
+    {
+      "source": "immersive_f0010360.jpg",
+      "seconds": 345.33332178588626,
+      "neighbors": [
+        {
+          "image": "immersive_f0010280.jpg",
+          "medianSparseRayAngleDegrees": 2.5384488967098164,
+          "rotationDegrees": 6.221068562635897,
+          "sharedSparsePoints": 863
+        },
+        {
+          "image": "immersive_f0010380.jpg",
+          "medianSparseRayAngleDegrees": 1.1240486304637733,
+          "rotationDegrees": 4.320613162515727,
+          "sharedSparsePoints": 1221
+        },
+        {
+          "image": "immersive_f0010340.jpg",
+          "medianSparseRayAngleDegrees": 0.9497727276245028,
+          "rotationDegrees": 1.5745920387268402,
+          "sharedSparsePoints": 1212
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.2764381068851467,
+        7.433566300203419
+      ],
+      "candidatePixels": 86413
+    },
+    {
+      "source": "immersive_f0010390.jpg",
+      "seconds": 346.3333217524477,
+      "neighbors": [
+        {
+          "image": "immersive_f0010410.jpg",
+          "medianSparseRayAngleDegrees": 1.6435697064424917,
+          "rotationDegrees": 9.401239517189763,
+          "sharedSparsePoints": 1760
+        },
+        {
+          "image": "immersive_f0010330.jpg",
+          "medianSparseRayAngleDegrees": 2.939341727422107,
+          "rotationDegrees": 9.207251228157885,
+          "sharedSparsePoints": 950
+        },
+        {
+          "image": "immersive_f0010350.jpg",
+          "medianSparseRayAngleDegrees": 2.284485984632873,
+          "rotationDegrees": 8.264108152868292,
+          "sharedSparsePoints": 1045
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.768390016926098,
+        7.335935221658147
+      ],
+      "candidatePixels": 81708
+    },
+    {
+      "source": "immersive_f0010420.jpg",
+      "seconds": 347.3333217190091,
+      "neighbors": [
+        {
+          "image": "immersive_f0010410.jpg",
+          "medianSparseRayAngleDegrees": 0.8594080306423828,
+          "rotationDegrees": 5.783888301785992,
+          "sharedSparsePoints": 1708
+        },
+        {
+          "image": "immersive_f0010430.jpg",
+          "medianSparseRayAngleDegrees": 0.9054414470182529,
+          "rotationDegrees": 6.213720106371339,
+          "sharedSparsePoints": 1595
+        },
+        {
+          "image": "immersive_f0010390.jpg",
+          "medianSparseRayAngleDegrees": 2.0132104728691447,
+          "rotationDegrees": 15.171721435945072,
+          "sharedSparsePoints": 1070
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.3950457093248525,
+        8.22463922318927
+      ],
+      "candidatePixels": 98463
+    },
+    {
+      "source": "immersive_f0010450.jpg",
+      "seconds": 348.3333216855706,
+      "neighbors": [
+        {
+          "image": "immersive_f0010470.jpg",
+          "medianSparseRayAngleDegrees": 1.1773420531410752,
+          "rotationDegrees": 10.63608745941908,
+          "sharedSparsePoints": 1607
+        },
+        {
+          "image": "immersive_f0010430.jpg",
+          "medianSparseRayAngleDegrees": 1.020966882311111,
+          "rotationDegrees": 11.667479664112571,
+          "sharedSparsePoints": 1649
+        },
+        {
+          "image": "immersive_f0010410.jpg",
+          "medianSparseRayAngleDegrees": 2.3466471815834247,
+          "rotationDegrees": 23.645164410400557,
+          "sharedSparsePoints": 1164
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.3241190723051377,
+        10.04570791029435
+      ],
+      "candidatePixels": 107804
+    },
+    {
+      "source": "immersive_f0010480.jpg",
+      "seconds": 349.33332165213204,
+      "neighbors": [
+        {
+          "image": "immersive_f0010450.jpg",
+          "medianSparseRayAngleDegrees": 1.4816656118774185,
+          "rotationDegrees": 15.307359677651293,
+          "sharedSparsePoints": 1391
+        },
+        {
+          "image": "immersive_f0010500.jpg",
+          "medianSparseRayAngleDegrees": 0.9651080448965883,
+          "rotationDegrees": 7.6347812717300085,
+          "sharedSparsePoints": 1455
+        },
+        {
+          "image": "immersive_f0010430.jpg",
+          "medianSparseRayAngleDegrees": 2.1591818164482275,
+          "rotationDegrees": 26.957627808109518,
+          "sharedSparsePoints": 942
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.3338066589454702,
+        10.07182950235732
+      ],
+      "candidatePixels": 95295
+    },
+    {
+      "source": "immersive_f0010510.jpg",
+      "seconds": 350.3333216186935,
+      "neighbors": [
+        {
+          "image": "immersive_f0010470.jpg",
+          "medianSparseRayAngleDegrees": 1.2913225265395474,
+          "rotationDegrees": 14.877549037858486,
+          "sharedSparsePoints": 1444
+        },
+        {
+          "image": "immersive_f0010490.jpg",
+          "medianSparseRayAngleDegrees": 1.2017538778276569,
+          "rotationDegrees": 5.7175330211069495,
+          "sharedSparsePoints": 1472
+        },
+        {
+          "image": "immersive_f0010530.jpg",
+          "medianSparseRayAngleDegrees": 1.036636726749147,
+          "rotationDegrees": 4.429869670465195,
+          "sharedSparsePoints": 1455
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.2459780081864424,
+        9.866039569153683
+      ],
+      "candidatePixels": 144284
+    },
+    {
+      "source": "immersive_f0010550.jpg",
+      "seconds": 351.6666549074421,
+      "neighbors": [
+        {
+          "image": "immersive_f0010570.jpg",
+          "medianSparseRayAngleDegrees": 1.7392901374732832,
+          "rotationDegrees": 4.608969507544765,
+          "sharedSparsePoints": 1328
+        },
+        {
+          "image": "immersive_f0010530.jpg",
+          "medianSparseRayAngleDegrees": 1.0059995126808108,
+          "rotationDegrees": 3.0930290071821447,
+          "sharedSparsePoints": 1272
+        },
+        {
+          "image": "immersive_f0010500.jpg",
+          "medianSparseRayAngleDegrees": 1.8510509705220866,
+          "rotationDegrees": 10.118587743651917,
+          "sharedSparsePoints": 991
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.1127922781008384,
+        11.504726071262912
+      ],
+      "candidatePixels": 146488
+    },
+    {
+      "source": "immersive_f0010580.jpg",
+      "seconds": 352.66665487400354,
+      "neighbors": [
+        {
+          "image": "immersive_f0010560.jpg",
+          "medianSparseRayAngleDegrees": 1.7642204251806077,
+          "rotationDegrees": 6.547888158965848,
+          "sharedSparsePoints": 1141
+        },
+        {
+          "image": "immersive_f0010590.jpg",
+          "medianSparseRayAngleDegrees": 1.1009362005507501,
+          "rotationDegrees": 5.328123608799827,
+          "sharedSparsePoints": 1165
+        },
+        {
+          "image": "immersive_f0010540.jpg",
+          "medianSparseRayAngleDegrees": 1.2026323731671007,
+          "rotationDegrees": 10.164053197946949,
+          "sharedSparsePoints": 561
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.170765740708237,
+        12.910042471520075
+      ],
+      "candidatePixels": 135148
+    },
+    {
+      "source": "immersive_f0010610.jpg",
+      "seconds": 353.666654840565,
+      "neighbors": [
+        {
+          "image": "immersive_f0010600.jpg",
+          "medianSparseRayAngleDegrees": 1.8055758076106212,
+          "rotationDegrees": 10.983213412507267,
+          "sharedSparsePoints": 532
+        },
+        {
+          "image": "immersive_f0010620.jpg",
+          "medianSparseRayAngleDegrees": 1.4153044520702807,
+          "rotationDegrees": 13.870569606272028,
+          "sharedSparsePoints": 422
+        },
+        {
+          "image": "immersive_f0010580.jpg",
+          "medianSparseRayAngleDegrees": 3.5370303566084025,
+          "rotationDegrees": 24.024823892650872,
+          "sharedSparsePoints": 260
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.2916165420553793,
+        11.170675936307449
+      ],
+      "candidatePixels": 79207
+    },
+    {
+      "source": "immersive_f0010640.jpg",
+      "seconds": 354.6666548071264,
+      "neighbors": [
+        {
+          "image": "immersive_f0010630.jpg",
+          "medianSparseRayAngleDegrees": 1.397806059857893,
+          "rotationDegrees": 11.610821402915718,
+          "sharedSparsePoints": 572
+        },
+        {
+          "image": "immersive_f0010650.jpg",
+          "medianSparseRayAngleDegrees": 1.6538448117101832,
+          "rotationDegrees": 2.032013557143482,
+          "sharedSparsePoints": 505
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        0.6361208338518464,
+        8.873522776221689
+      ],
+      "candidatePixels": 67307
+    },
+    {
+      "source": "immersive_f0010670.jpg",
+      "seconds": 355.66665477368787,
+      "neighbors": [
+        {
+          "image": "immersive_f0010690.jpg",
+          "medianSparseRayAngleDegrees": 2.9108513511348746,
+          "rotationDegrees": 24.168487360371643,
+          "sharedSparsePoints": 250
+        },
+        {
+          "image": "immersive_f0010710.jpg",
+          "medianSparseRayAngleDegrees": 3.7716931228751873,
+          "rotationDegrees": 23.74786577111167,
+          "sharedSparsePoints": 161
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.384342428699729,
+        11.596333728128648
+      ],
+      "candidatePixels": 27973
+    },
+    {
+      "source": "immersive_f0010700.jpg",
+      "seconds": 356.6666547402493,
+      "neighbors": [
+        {
+          "image": "immersive_f0010720.jpg",
+          "medianSparseRayAngleDegrees": 1.3754844814101703,
+          "rotationDegrees": 5.795692341996522,
+          "sharedSparsePoints": 1478
+        },
+        {
+          "image": "immersive_f0010740.jpg",
+          "medianSparseRayAngleDegrees": 2.144286083930216,
+          "rotationDegrees": 6.966045458831439,
+          "sharedSparsePoints": 886
+        },
+        {
+          "image": "immersive_f0010760.jpg",
+          "medianSparseRayAngleDegrees": 2.7245320479422688,
+          "rotationDegrees": 8.089366547436386,
+          "sharedSparsePoints": 644
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.6035915272260692,
+        10.727133895901868
+      ],
+      "candidatePixels": 79475
+    },
+    {
+      "source": "immersive_f0010730.jpg",
+      "seconds": 357.6666547068108,
+      "neighbors": [
+        {
+          "image": "immersive_f0010710.jpg",
+          "medianSparseRayAngleDegrees": 1.527656167668984,
+          "rotationDegrees": 3.338983283630178,
+          "sharedSparsePoints": 1275
+        },
+        {
+          "image": "immersive_f0010690.jpg",
+          "medianSparseRayAngleDegrees": 2.1010606718128937,
+          "rotationDegrees": 4.491400059692112,
+          "sharedSparsePoints": 913
+        },
+        {
+          "image": "immersive_f0010750.jpg",
+          "medianSparseRayAngleDegrees": 1.4027464155783966,
+          "rotationDegrees": 1.539943364647151,
+          "sharedSparsePoints": 1071
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.3535111408922673,
+        9.999902209472282
+      ],
+      "candidatePixels": 133924
+    },
+    {
+      "source": "immersive_f0010760.jpg",
+      "seconds": 358.6666546733722,
+      "neighbors": [
+        {
+          "image": "immersive_f0010750.jpg",
+          "medianSparseRayAngleDegrees": 0.8941940017016899,
+          "rotationDegrees": 0.7118600929239255,
+          "sharedSparsePoints": 1781
+        },
+        {
+          "image": "immersive_f0010780.jpg",
+          "medianSparseRayAngleDegrees": 1.7875353084299057,
+          "rotationDegrees": 1.6751923551489871,
+          "sharedSparsePoints": 1265
+        },
+        {
+          "image": "immersive_f0010720.jpg",
+          "medianSparseRayAngleDegrees": 2.222520859283934,
+          "rotationDegrees": 2.3947573772080553,
+          "sharedSparsePoints": 968
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.0154116924038095,
+        9.48105233311046
+      ],
+      "candidatePixels": 159167
+    },
+    {
+      "source": "immersive_f0010790.jpg",
+      "seconds": 359.66665463993365,
+      "neighbors": [
+        {
+          "image": "immersive_f0010760.jpg",
+          "medianSparseRayAngleDegrees": 2.504705337412001,
+          "rotationDegrees": 2.3225511527168385,
+          "sharedSparsePoints": 947
+        },
+        {
+          "image": "immersive_f0010780.jpg",
+          "medianSparseRayAngleDegrees": 1.0516922207121895,
+          "rotationDegrees": 0.7754063629523346,
+          "sharedSparsePoints": 1182
+        },
+        {
+          "image": "immersive_f0010800.jpg",
+          "medianSparseRayAngleDegrees": 0.9879754575368382,
+          "rotationDegrees": 1.0262458851573204,
+          "sharedSparsePoints": 1127
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.0968232526553254,
+        8.905959780967226
+      ],
+      "candidatePixels": 147637
+    },
+    {
+      "source": "immersive_f0010820.jpg",
+      "seconds": 360.6666546064951,
+      "neighbors": [
+        {
+          "image": "immersive_f0010810.jpg",
+          "medianSparseRayAngleDegrees": 0.9289942079275896,
+          "rotationDegrees": 0.9871782380284602,
+          "sharedSparsePoints": 1193
+        },
+        {
+          "image": "immersive_f0010840.jpg",
+          "medianSparseRayAngleDegrees": 1.606062783683567,
+          "rotationDegrees": 1.1603742295515311,
+          "sharedSparsePoints": 986
+        },
+        {
+          "image": "immersive_f0010790.jpg",
+          "medianSparseRayAngleDegrees": 1.7666281581201067,
+          "rotationDegrees": 2.5489724469143744,
+          "sharedSparsePoints": 715
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        1.0694774079038292,
+        8.468898297625564
+      ],
+      "candidatePixels": 156729
+    },
+    {
+      "source": "immersive_f0010850.jpg",
+      "seconds": 361.6666545730565,
+      "neighbors": [
+        {
+          "image": "immersive_f0010870.jpg",
+          "medianSparseRayAngleDegrees": 1.713545809090868,
+          "rotationDegrees": 1.8606873442695817,
+          "sharedSparsePoints": 1105
+        },
+        {
+          "image": "immersive_f0010840.jpg",
+          "medianSparseRayAngleDegrees": 0.9703159827865451,
+          "rotationDegrees": 0.731772787019527,
+          "sharedSparsePoints": 1211
+        },
+        {
+          "image": "immersive_f0010820.jpg",
+          "medianSparseRayAngleDegrees": 2.018883548343526,
+          "rotationDegrees": 1.837850304944636,
+          "sharedSparsePoints": 734
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        0.9703823635262746,
+        7.84973394125329
+      ],
+      "candidatePixels": 175639
+    },
+    {
+      "source": "immersive_f0010880.jpg",
+      "seconds": 362.666654539618,
+      "neighbors": [
+        {
+          "image": "immersive_f0010860.jpg",
+          "medianSparseRayAngleDegrees": 1.853792857647786,
+          "rotationDegrees": 2.067567900794306,
+          "sharedSparsePoints": 1067
+        },
+        {
+          "image": "immersive_f0010840.jpg",
+          "medianSparseRayAngleDegrees": 2.2834858260993736,
+          "rotationDegrees": 3.476220881915567,
+          "sharedSparsePoints": 734
+        },
+        {
+          "image": "immersive_f0010820.jpg",
+          "medianSparseRayAngleDegrees": 2.982410238253724,
+          "rotationDegrees": 4.160536263216684,
+          "sharedSparsePoints": 442
+        }
+      ],
+      "status": "photometric_depth_candidates",
+      "depthRangeLocalUnits": [
+        0.9249370320654289,
+        7.434012145434812
+      ],
+      "candidatePixels": 152772
+    }
+  ],
+  "crossViewResults": [
+    {
+      "source": "immersive_f0010180.jpg",
+      "photometricCandidatePixels": 43115,
+      "crossViewConsistentPoints": 1438
+    },
+    {
+      "source": "immersive_f0010210.jpg",
+      "photometricCandidatePixels": 43549,
+      "crossViewConsistentPoints": 1534
+    },
+    {
+      "source": "immersive_f0010240.jpg",
+      "photometricCandidatePixels": 31404,
+      "crossViewConsistentPoints": 4856
+    },
+    {
+      "source": "immersive_f0010270.jpg",
+      "photometricCandidatePixels": 49666,
+      "crossViewConsistentPoints": 7481
+    },
+    {
+      "source": "immersive_f0010300.jpg",
+      "photometricCandidatePixels": 57916,
+      "crossViewConsistentPoints": 7408
+    },
+    {
+      "source": "immersive_f0010330.jpg",
+      "photometricCandidatePixels": 75780,
+      "crossViewConsistentPoints": 13426
+    },
+    {
+      "source": "immersive_f0010360.jpg",
+      "photometricCandidatePixels": 86413,
+      "crossViewConsistentPoints": 13046
+    },
+    {
+      "source": "immersive_f0010390.jpg",
+      "photometricCandidatePixels": 81708,
+      "crossViewConsistentPoints": 13671
+    },
+    {
+      "source": "immersive_f0010420.jpg",
+      "photometricCandidatePixels": 98463,
+      "crossViewConsistentPoints": 7205
+    },
+    {
+      "source": "immersive_f0010450.jpg",
+      "photometricCandidatePixels": 107804,
+      "crossViewConsistentPoints": 5919
+    },
+    {
+      "source": "immersive_f0010480.jpg",
+      "photometricCandidatePixels": 95295,
+      "crossViewConsistentPoints": 7058
+    },
+    {
+      "source": "immersive_f0010510.jpg",
+      "photometricCandidatePixels": 144284,
+      "crossViewConsistentPoints": 9246
+    },
+    {
+      "source": "immersive_f0010550.jpg",
+      "photometricCandidatePixels": 146488,
+      "crossViewConsistentPoints": 13805
+    },
+    {
+      "source": "immersive_f0010580.jpg",
+      "photometricCandidatePixels": 135148,
+      "crossViewConsistentPoints": 14439
+    },
+    {
+      "source": "immersive_f0010610.jpg",
+      "photometricCandidatePixels": 79207,
+      "crossViewConsistentPoints": 4061
+    },
+    {
+      "source": "immersive_f0010640.jpg",
+      "photometricCandidatePixels": 67307,
+      "crossViewConsistentPoints": 171
+    },
+    {
+      "source": "immersive_f0010670.jpg",
+      "photometricCandidatePixels": 27973,
+      "crossViewConsistentPoints": 3985
+    },
+    {
+      "source": "immersive_f0010700.jpg",
+      "photometricCandidatePixels": 79475,
+      "crossViewConsistentPoints": 11076
+    },
+    {
+      "source": "immersive_f0010730.jpg",
+      "photometricCandidatePixels": 133924,
+      "crossViewConsistentPoints": 19512
+    },
+    {
+      "source": "immersive_f0010760.jpg",
+      "photometricCandidatePixels": 159167,
+      "crossViewConsistentPoints": 22873
+    },
+    {
+      "source": "immersive_f0010790.jpg",
+      "photometricCandidatePixels": 147637,
+      "crossViewConsistentPoints": 19367
+    },
+    {
+      "source": "immersive_f0010820.jpg",
+      "photometricCandidatePixels": 156729,
+      "crossViewConsistentPoints": 22644
+    },
+    {
+      "source": "immersive_f0010850.jpg",
+      "photometricCandidatePixels": 175639,
+      "crossViewConsistentPoints": 26158
+    },
+    {
+      "source": "immersive_f0010880.jpg",
+      "photometricCandidatePixels": 152772,
+      "crossViewConsistentPoints": 24302
+    }
+  ],
+  "consistentPoints": 274681,
+  "elapsedSeconds": 190.95436930800497,
+  "limitations": "Observed textured surface fragments only. No panorama depth, mesh prior, hole filling, hidden geometry or global campus alignment."
+}

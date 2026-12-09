@@ -1,0 +1,140 @@
+{
+  "entityId": "boxue",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceIds": [
+    "pano:9461803bf8443b52",
+    "aerial:50",
+    "aerial:52",
+    "aerial:54",
+    "immersive:425"
+  ],
+  "sourceTracks": "reference/spatial-layout/gallery-length-review/boxue-stair-source-points.json",
+  "supersededDisplayPartIds": [
+    "boxue-low-front-south-stair-landing"
+  ],
+  "schemaVersion": 3,
+  "enabled": true,
+  "status": "user-corrected-floor-specific-railing-openings",
+  "confirmedTopologyZh": "圆头楼梯在连廊旁，只连接一楼、二楼、三楼；三楼到四楼通过外挂焊接在楼旁的独立楼梯。",
+  "confirmedConnectionZh": "用户确认圆头梯接低连廊靠超越楼一端（B），圆头转折平台向西凸入内院；楼梯对接连廊，不接南教学翼。",
+  "rejectedInterpretationZh": "撤回接南高廊的四层连续圆头双跑梯，不能保留第三段混凝土弧梯或把蓝罩轨迹当其位置依据。",
+  "lower": {
+    "enabled": true,
+    "kind": "concrete-switchback",
+    "connectsFloors": [
+      1,
+      2,
+      3
+    ],
+    "attachmentPartId": "boxue-low-front-gallery",
+    "mouthXZ": [
+      49.67,
+      -4.025111775785714
+    ],
+    "outwardDirectionXZ": [
+      -1,
+      0
+    ],
+    "width": 2.98,
+    "flightWidth": 1.35,
+    "runMetres": 2.7,
+    "risersPerFlight": 10,
+    "fullFloorTopY": [
+      0.18,
+      3.664,
+      7.148
+    ],
+    "placementStatus": "user-requested-small-north-shift-aligned-to-existing-first-interior-column",
+    "noCanopy": true,
+    "ascendingOutwardSide": "south",
+    "ascendingReturnSide": "north",
+    "columnAlignment": {
+      "basis": "existing model support grid, not an independent source measurement",
+      "partId": "boxue-low-front-gallery",
+      "southAdjacentColumnXZ": [
+        49.659644982428574,
+        -2.2600174028571445
+      ],
+      "northAdjacentColumnXZ": [
+        49.65954695285714,
+        -5.790206148714283
+      ],
+      "columnWidth": 0.28,
+      "placementZh": "位于南端第一根内柱的北侧，居中放入相邻两柱的净跨。"
+    },
+    "railingPolicyZh": "二楼保留两跑梯口；三楼仅开北侧返跑口，补回南半边及中央护栏。缺口边界与梯侧栏精确对齐。"
+  },
+  "upper": {
+    "enabled": true,
+    "kind": "welded-external-steel-switchback",
+    "connectsFloors": [
+      3,
+      4
+    ],
+    "entryPartId": "boxue-low-front-gallery",
+    "exitPartId": "boxue-south-open-gallery",
+    "floorTopY": [
+      7.148,
+      10.416
+    ],
+    "entryZ": 1.25,
+    "turnZ": 4.55,
+    "turnLandingEndZ": 5.75,
+    "topLandingNorthZ": -1.7295,
+    "westFlightX": [
+      49.75,
+      50.8
+    ],
+    "eastFlightX": [
+      51.0,
+      52.05
+    ],
+    "wallX": 49.6598,
+    "risersPerFlight": 10,
+    "canopySideClearance": 1.62,
+    "outerSupportXZ": [
+      52.45,
+      5.6
+    ],
+    "placementStatus": "source-constrained-interpretation-not-survey",
+    "canopyPolicyZh": "按上跑北高南低的罩体包络建共享拱罩；下跑在较高的同一罩体下，不为每跑各造一座同高新罩。",
+    "ascendingOutwardSide": "west",
+    "ascendingReturnSide": "east",
+    "canopyLandingNorthZ": 0.05,
+    "balconyContactX": 49.65,
+    "accessType": "open-fourth-floor-balcony-no-door"
+  },
+  "limitationsZh": [
+    "一至三楼混凝土圆头梯与三至四楼外挂焊接钢梯是两套独立构件，不能共享同一套连续混凝土梯。",
+    "用户确认下部梯接低连廊南端且圆头向西；具体Z偏移按原片及既有南廊净空估计，非现场测绘。",
+    "钢梯双跑、步宽、踏步数和支架为尺度合理的解释；四楼按用户确认接开敞阳台，不设门。蓝罩29个轨迹点只约束大致高度，不作为踏步实测。",
+    "实际扫描、源相机与原结构清单不移动；旧错误方案撤回，励志弧梯不镜像复制。"
+  ],
+  "confirmedHandednessZh": "按用户纠正，两套梯的首跑和返跑左右对调；圆头仍向西，整体位置不镜像。",
+  "confirmedUpperAccessZh": "三至四楼外挂钢梯直接接四楼阳台，没有门。",
+  "confirmedLowerShiftZh": "用户要求第一套圆头梯向北小挪，对到第一根柱子旁；按当前柱网移入该柱北侧净跨。"
+}

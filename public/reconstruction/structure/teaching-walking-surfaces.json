@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "color": "#3c705b",
+  "sourceData": "src/data/teaching-walking-surfaces.json",
+  "authorityZh": "用户确认教学楼走廊与平台的可步行表面均为绿色。",
+  "scopeZh": "博学、励志各层走廊、转角、低连廊及露台，连往师本、超越的直桥和外接平台；原混凝土楼梯与局部内廊绿色表面保留，外挂钢梯按用户纠正为蓝色。",
+  "policyZh": "仅为既有水平步行顶面分配绿色材质，不移动顶点，不改变板厚、高程、开口或接点。高层屋面、柱、栏杆、板侧面和底面保留原材质。",
+  "externalSteelStairColor": "#347eaf",
+  "externalSteelStairAuthorityZh": "用户进一步确认外挂钢梯为蓝色；包括踏步、防滑条、钢制转台与顶部钢接台，楼体原阳台仍绿。"
+}

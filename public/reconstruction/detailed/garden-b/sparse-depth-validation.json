@@ -1,0 +1,177 @@
+{
+  "policy": "Sparse multiview track reprojection used only to validate depth, not to fit/fill it; camera calibration is shared.",
+  "samples": 11060,
+  "medianRelativeDepthError": 0.011621901387937797,
+  "p95RelativeDepthError": 0.056088354014304564,
+  "fractionWithin035": 0.8604882459312839,
+  "perSource": [
+    {
+      "source": "immersive_f0010180.jpg",
+      "sparseSamples": 139,
+      "photometricDepthIntersections": 48,
+      "medianRelativeDepthError": 0.015619092919251475,
+      "p95RelativeDepthError": 0.05796886380246718
+    },
+    {
+      "source": "immersive_f0010210.jpg",
+      "sparseSamples": 351,
+      "photometricDepthIntersections": 180,
+      "medianRelativeDepthError": 0.012787088483169014,
+      "p95RelativeDepthError": 0.05765317422526475
+    },
+    {
+      "source": "immersive_f0010240.jpg",
+      "sparseSamples": 858,
+      "photometricDepthIntersections": 410,
+      "medianRelativeDepthError": 0.01369865293211478,
+      "p95RelativeDepthError": 0.05347512736954262
+    },
+    {
+      "source": "immersive_f0010270.jpg",
+      "sparseSamples": 866,
+      "photometricDepthIntersections": 443,
+      "medianRelativeDepthError": 0.014634179407447434,
+      "p95RelativeDepthError": 0.05872468107908178
+    },
+    {
+      "source": "immersive_f0010300.jpg",
+      "sparseSamples": 1006,
+      "photometricDepthIntersections": 563,
+      "medianRelativeDepthError": 0.01148179947103065,
+      "p95RelativeDepthError": 0.04300076032725939
+    },
+    {
+      "source": "immersive_f0010330.jpg",
+      "sparseSamples": 1135,
+      "photometricDepthIntersections": 739,
+      "medianRelativeDepthError": 0.009688997607979862,
+      "p95RelativeDepthError": 0.037871776182268585
+    },
+    {
+      "source": "immersive_f0010360.jpg",
+      "sparseSamples": 1027,
+      "photometricDepthIntersections": 652,
+      "medianRelativeDepthError": 0.01132919826512392,
+      "p95RelativeDepthError": 0.04084817091334752
+    },
+    {
+      "source": "immersive_f0010390.jpg",
+      "sparseSamples": 1087,
+      "photometricDepthIntersections": 563,
+      "medianRelativeDepthError": 0.010887647679511355,
+      "p95RelativeDepthError": 0.04573803497839102
+    },
+    {
+      "source": "immersive_f0010420.jpg",
+      "sparseSamples": 752,
+      "photometricDepthIntersections": 281,
+      "medianRelativeDepthError": 0.0196808927738625,
+      "p95RelativeDepthError": 0.07199549746678988
+    },
+    {
+      "source": "immersive_f0010450.jpg",
+      "sparseSamples": 847,
+      "photometricDepthIntersections": 383,
+      "medianRelativeDepthError": 0.020575625888284033,
+      "p95RelativeDepthError": 0.08329582646388982
+    },
+    {
+      "source": "immersive_f0010480.jpg",
+      "sparseSamples": 701,
+      "photometricDepthIntersections": 362,
+      "medianRelativeDepthError": 0.017277839414132874,
+      "p95RelativeDepthError": 0.0556447619532982
+    },
+    {
+      "source": "immersive_f0010510.jpg",
+      "sparseSamples": 866,
+      "photometricDepthIntersections": 542,
+      "medianRelativeDepthError": 0.012199081199795929,
+      "p95RelativeDepthError": 0.11383926129973196
+    },
+    {
+      "source": "immersive_f0010550.jpg",
+      "sparseSamples": 855,
+      "photometricDepthIntersections": 509,
+      "medianRelativeDepthError": 0.009889353390111688,
+      "p95RelativeDepthError": 0.0819620076760999
+    },
+    {
+      "source": "immersive_f0010580.jpg",
+      "sparseSamples": 664,
+      "photometricDepthIntersections": 448,
+      "medianRelativeDepthError": 0.008601726196178903,
+      "p95RelativeDepthError": 0.06509436203423473
+    },
+    {
+      "source": "immersive_f0010610.jpg",
+      "sparseSamples": 266,
+      "photometricDepthIntersections": 107,
+      "medianRelativeDepthError": 0.011092228719243818,
+      "p95RelativeDepthError": 0.06065697139414075
+    },
+    {
+      "source": "immersive_f0010640.jpg",
+      "sparseSamples": 164,
+      "photometricDepthIntersections": 94,
+      "medianRelativeDepthError": 0.013401376214331618,
+      "p95RelativeDepthError": 0.038691500172648545
+    },
+    {
+      "source": "immersive_f0010670.jpg",
+      "sparseSamples": 120,
+      "photometricDepthIntersections": 41,
+      "medianRelativeDepthError": 0.020352980931314595,
+      "p95RelativeDepthError": 0.08802103803066856
+    },
+    {
+      "source": "immersive_f0010700.jpg",
+      "sparseSamples": 932,
+      "photometricDepthIntersections": 492,
+      "medianRelativeDepthError": 0.01977933728362123,
+      "p95RelativeDepthError": 0.0705793212988291
+    },
+    {
+      "source": "immersive_f0010730.jpg",
+      "sparseSamples": 979,
+      "photometricDepthIntersections": 584,
+      "medianRelativeDepthError": 0.00948109026262818,
+      "p95RelativeDepthError": 0.04703732388573083
+    },
+    {
+      "source": "immersive_f0010760.jpg",
+      "sparseSamples": 1234,
+      "photometricDepthIntersections": 910,
+      "medianRelativeDepthError": 0.010856355603206485,
+      "p95RelativeDepthError": 0.0412529330220655
+    },
+    {
+      "source": "immersive_f0010790.jpg",
+      "sparseSamples": 926,
+      "photometricDepthIntersections": 641,
+      "medianRelativeDepthError": 0.010207759781942985,
+      "p95RelativeDepthError": 0.04517644698689717
+    },
+    {
+      "source": "immersive_f0010820.jpg",
+      "sparseSamples": 954,
+      "photometricDepthIntersections": 728,
+      "medianRelativeDepthError": 0.010630523841499203,
+      "p95RelativeDepthError": 0.040779962867191905
+    },
+    {
+      "source": "immersive_f0010850.jpg",
+      "sparseSamples": 1023,
+      "photometricDepthIntersections": 833,
+      "medianRelativeDepthError": 0.009213609141992941,
+      "p95RelativeDepthError": 0.0446380103689683
+    },
+    {
+      "source": "immersive_f0010880.jpg",
+      "sparseSamples": 748,
+      "photometricDepthIntersections": 507,
+      "medianRelativeDepthError": 0.010560178243323828,
+      "p95RelativeDepthError": 0.04531589934464658
+    }
+  ]
+}

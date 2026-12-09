@@ -1,0 +1,28 @@
+{
+  "source": {
+    "itemID": "142407ec40104d678072fc4347aeacd2",
+    "itemTitle": "World Imagery (Wayback 2017-10-25)",
+    "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/23264/{level}/{row}/{col}",
+    "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2017_r18/MapServer",
+    "metadataLayerItemID": "f672a5e8779f4f8fbf9a487f1534c262",
+    "layerIdentifier": "WB_2017_R18"
+  },
+  "zoom": 17,
+  "tileOrigin": [
+    107216,
+    51190
+  ],
+  "sizePixels": [
+    768,
+    768
+  ],
+  "northWest": [
+    114.4775390625,
+    36.61993662562921
+  ],
+  "southEast": [
+    114.48577880859375,
+    36.61332303966067
+  ],
+  "note": "Wayback publication date is not image capture date; image metadata still to inspect."
+}

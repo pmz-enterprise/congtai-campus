@@ -1,0 +1,8 @@
+{
+  "local-detail:boxue": {
+    "image": "/reconstruction/detailed/boxue/measurement-rois.jpg",
+    "title": "博学楼局部实点与实际表面",
+    "url": "/detail.html?dataset=boxue",
+    "note": "真实局部多视图表面已对齐；南翼屋面与外墙修正的来源。"
+  }
+}

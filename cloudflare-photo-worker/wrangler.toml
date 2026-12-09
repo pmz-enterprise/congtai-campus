@@ -1,0 +1,10 @@
+name = "congtai-campus-photos"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://pmz-enterprise.github.io,http://localhost:5173,http://127.0.0.1:5173"
+
+[[r2_buckets]]
+binding = "PHOTO_BUCKET"
+bucket_name = "congtai-campus-photos"

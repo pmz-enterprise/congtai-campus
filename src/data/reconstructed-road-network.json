@@ -1,0 +1,3210 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "features": [
+    {
+      "id": "north-girls-dorm-crosslane",
+      "name": "女生宿舍—博学楼之间横巷",
+      "kind": "road",
+      "polygon": [
+        [
+          1.231,
+          -37.5
+        ],
+        [
+          56.67,
+          -37.5
+        ],
+        [
+          56.67,
+          -31.7
+        ],
+        [
+          1.231,
+          -31.7
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:30",
+        "aerial:50",
+        "aerial:54",
+        "pano:a70ff37256b19d6d",
+        "immersive:36",
+        "immersive:50",
+        "user:girls-boxue-corner-connection"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "女生宿舍南侧至博学北侧横巷，按用户直路要求与西侧横街统一Z=-34.6、5.8米宽，西端接恒X=-2.519的主轴东边X=1.231。保留门前台阶和楼间净空，不依旧楼斜角做路边。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "boundaryBasis": "Common Z=-34.6 straight street; 5.8 m width estimate. Original source observations retained, not a building-edge offset.",
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "orthogonal-crossstreet",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            1.231,
+            -34.6
+          ],
+          [
+            56.67,
+            -34.6
+          ]
+        ],
+        "perpendicularWidth": 5.8,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            2.0,
+            -36.55
+          ],
+          [
+            10.0,
+            -36.75
+          ],
+          [
+            20.0,
+            -37.0
+          ],
+          [
+            35.0,
+            -37.375
+          ],
+          [
+            49.0,
+            -37.725
+          ],
+          [
+            55.4,
+            -37.885
+          ],
+          [
+            55.4,
+            -31.985
+          ],
+          [
+            49.0,
+            -31.825
+          ],
+          [
+            35.0,
+            -31.475
+          ],
+          [
+            20.0,
+            -31.1
+          ],
+          [
+            10.0,
+            -30.85
+          ],
+          [
+            2.0,
+            -30.65
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "widthEstimate": 5.8
+    },
+    {
+      "id": "north-boys-dorm-crosslane",
+      "name": "男生宿舍—励志楼之间横巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.6,
+          -37.5
+        ],
+        [
+          -6.269,
+          -37.5
+        ],
+        [
+          -6.269,
+          -31.7
+        ],
+        [
+          -64.6,
+          -31.7
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:30",
+        "aerial:34",
+        "pano:2e9ca732d7691873",
+        "pano:bc4fb12b3d87ba04",
+        "immersive:450",
+        "immersive:565"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "男生宿舍南侧至励志北侧横巷，与东侧横街统一Z=-34.6、5.8米宽，东端接主轴西边X=-6.269；西端仍经既有转角接场边巷和餐厅/操场门方向，不生成新环路。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "orthogonal-crossstreet",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            -64.6,
+            -34.6
+          ],
+          [
+            -6.269,
+            -34.6
+          ]
+        ],
+        "perpendicularWidth": 5.8,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            -64.6,
+            -37.6476
+          ],
+          [
+            -56.0,
+            -37.596
+          ],
+          [
+            -40.0,
+            -37.5
+          ],
+          [
+            -23.0,
+            -37.398
+          ],
+          [
+            -8.5,
+            -37.311
+          ],
+          [
+            -8.5,
+            -31.611
+          ],
+          [
+            -23.0,
+            -31.698
+          ],
+          [
+            -40.0,
+            -31.8
+          ],
+          [
+            -56.0,
+            -31.896
+          ],
+          [
+            -64.6,
+            -31.9476
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "widthEstimate": 5.8,
+      "boundaryBasis": "Common Z=-34.6 straight street; 5.8 m width estimate. Original source observations retained, not a building-edge offset."
+    },
+    {
+      "id": "boxue-east-service-lane",
+      "name": "博学楼—一层边界楼外侧巷",
+      "kind": "road",
+      "polygon": [
+        [
+          53.269999999999996,
+          -33.2
+        ],
+        [
+          56.67,
+          -33.2
+        ],
+        [
+          56.67,
+          17.0
+        ],
+        [
+          53.269999999999996,
+          17.0
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "immersive:70",
+        "immersive:82",
+        "user:girls-boxue-corner-connection",
+        "user:boxue-boundary-lane-straight"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "博学按用户确认的对称平面修正后，直巷改为恒中心X=54.97、净宽3.4米的估计路面，两侧留约半米肩带。南北端Z=-33.2至17保持，北端接女生横街；南端17至24接口由两馆分区重生。仅调整解释性路面，不移动边界小楼、真实原像点或原投影，不据此扩成后侧环路。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "measuredSubsections": [
+        "west shadowed step/asphalt edge, manually read in 50 s"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.0,
+      "sourceSections": [
+        {
+          "id": "boxue-east-west-curb",
+          "seconds": 50,
+          "role": "visible_shadowed_step_to_asphalt_edge",
+          "uncertaintyPixels": 5,
+          "pixels": [
+            [
+              817,
+              332
+            ],
+            [
+              802,
+              410
+            ],
+            [
+              778,
+              548
+            ]
+          ],
+          "campusXZ": [
+            [
+              51.03045190235096,
+              -21.06961888236966
+            ],
+            [
+              51.17151809968627,
+              -10.598962942527699
+            ],
+            [
+              51.524905715296576,
+              3.787715621858247
+            ]
+          ],
+          "acceptedAsGroundControl": true,
+          "heightSensitivity": {
+            "-0.25": [
+              [
+                51.01369386555357,
+                -21.416403380739233
+              ],
+              [
+                51.15544955560253,
+                -10.894569758971656
+              ],
+              [
+                51.510564432531716,
+                3.5624269271981106
+              ]
+            ],
+            "0.25": [
+              [
+                51.04720993914835,
+                -20.722834384000087
+              ],
+              [
+                51.187586643770004,
+                -10.303356126083742
+              ],
+              [
+                51.53924699806144,
+                4.0130043165183835
+              ]
+            ]
+          }
+        },
+        {
+          "id": "boxue-east-east-margin-review",
+          "seconds": 50,
+          "role": "ambiguous_roof_or_planting_margin_not_accepted_as_ground_control",
+          "uncertaintyPixels": 5,
+          "pixels": [
+            [
+              837,
+              484
+            ],
+            [
+              809,
+              549
+            ]
+          ],
+          "campusXZ": [
+            [
+              54.65658760178412,
+              -3.210292816888469
+            ],
+            [
+              53.52237175294395,
+              3.3486662216975205
+            ]
+          ],
+          "acceptedAsGroundControl": false,
+          "heightSensitivity": {
+            "-0.25": [
+              [
+                54.65755311740894,
+                -3.4697858490847295
+              ],
+              [
+                53.51779353393739,
+                3.121231574512521
+              ]
+            ],
+            "0.25": [
+              [
+                54.6556220861593,
+                -2.950799784692201
+              ],
+              [
+                53.5269499719505,
+                3.576100868882527
+              ]
+            ]
+          }
+        }
+      ],
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "straight-parallel-global-axis",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            54.97,
+            -33.2
+          ],
+          [
+            54.97,
+            17.0
+          ]
+        ],
+        "perpendicularWidth": 3.4,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            50.94,
+            -33.2
+          ],
+          [
+            51.9527,
+            17.0
+          ],
+          [
+            56.1536,
+            17.0
+          ],
+          [
+            55.1409,
+            -33.2
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey",
+        "constantCenterX": 54.97,
+        "southEndpointXZ": [
+          54.97,
+          17.0
+        ]
+      },
+      "widthEstimate": 3.4
+    },
+    {
+      "id": "girls-boxue-east-corner-turn",
+      "name": "女生宿舍横巷转博学外巷",
+      "kind": "road",
+      "polygon": [
+        [
+          53.269999999999996,
+          -34.6
+        ],
+        [
+          56.67,
+          -34.6
+        ],
+        [
+          56.67,
+          -29.8
+        ],
+        [
+          53.269999999999996,
+          -29.8
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:60",
+        "immersive:70",
+        "user:girls-boxue-corner-connection"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "女生宿舍横街转博学—一层边界楼外巷的已确认转角，矩形转角坪随新巷边界53.27至56.67，保持北横街与南向巷道的L形通行。不扩进边界楼，不延伸到科学馆后侧。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "rectangular-junction",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            54.97,
+            -34.6
+          ],
+          [
+            54.97,
+            -29.8
+          ]
+        ],
+        "perpendicularWidth": 3.4,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            50.8,
+            -38.0
+          ],
+          [
+            56.8,
+            -38.2
+          ],
+          [
+            56.8,
+            -31.6
+          ],
+          [
+            55.6,
+            -29.8
+          ],
+          [
+            51.4,
+            -29.8
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "junctionRole": "observed-L-turn-rectangular-pad-not-new-through-route"
+    },
+    {
+      "id": "boys-dorm-sports-lane-turn",
+      "name": "男宿横巷接场边巷转角",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          -34.6
+        ],
+        [
+          -60.95,
+          -34.6
+        ],
+        [
+          -60.95,
+          -29.022
+        ],
+        [
+          -64.95,
+          -29.022
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "pano:bc4fb12b3d87ba04",
+        "immersive:535",
+        "immersive:565"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "男宿横街西端转场边巷的矩形短接，4米宽，南端与既有场边巷Z=-29.022共边；北端与横街重叠构成明确L角，保留餐厅/北操场门已确认路线。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "rectangular-junction",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            -62.95,
+            -34.6
+          ],
+          [
+            -62.95,
+            -29.022
+          ]
+        ],
+        "perpendicularWidth": 4.0,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            -65.2,
+            -34.0
+          ],
+          [
+            -60.0,
+            -33.9
+          ],
+          [
+            -60.0,
+            -29.0
+          ],
+          [
+            -64.4,
+            -29.0
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "junctionRole": "observed-L-turn-rectangular-pad-not-new-through-route"
+    },
+    {
+      "id": "boxue-main-entry-walk",
+      "name": "博学楼门洞步行通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          15.77,
+          -12.0547
+        ],
+        [
+          15.7701,
+          -9.2547
+        ],
+        [
+          27.2457,
+          -9.2548
+        ],
+        [
+          27.2458,
+          -12.0548
+        ]
+      ],
+      "access": "gate-controlled",
+      "passagePartId": "boxue-west-cross-wing",
+      "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "reliability": "全景/地面片确认门洞及硬地；门洞位置和尺度随近似楼体，门禁是否开放不由照片推断",
+      "evidence": [
+        "pano:2183f449afbb737d",
+        "immersive:410",
+        "aerial:52"
+      ],
+      "materialRole": "concrete",
+      "surfaceY": 0.164
+    },
+    {
+      "id": "boxue-inner-court-paving",
+      "name": "博学楼内院硬地",
+      "kind": "plaza",
+      "polygon": [
+        [
+          49.659384801,
+          -19.866104579
+        ],
+        [
+          27.178090667,
+          -19.865850937
+        ],
+        [
+          27.178068743,
+          -1.72961249
+        ],
+        [
+          49.659362877,
+          -1.729866132
+        ]
+      ],
+      "surfaceY": 0.072,
+      "materialRole": "concrete",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "evidence": [
+        "pano:9461803bf8443b52",
+        "pano:2183f449afbb737d",
+        "immersive:410",
+        "aerial:52"
+      ],
+      "reliability": "内院全景与既有院落边界共同解释；檐下地面尺度仍随近似楼体",
+      "notesZh": "内院为真实硬质铺地。只铺现有开放内院范围，廊下仍由原楼板结构表示，不新增车行穿院路线。"
+    },
+    {
+      "id": "lizhi-main-entry-walk",
+      "name": "励志楼门洞步行通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -20.808,
+          -12.0547
+        ],
+        [
+          -20.8081,
+          -9.2547
+        ],
+        [
+          -32.2837,
+          -9.2548
+        ],
+        [
+          -32.2838,
+          -12.0548
+        ]
+      ],
+      "access": "gate-controlled",
+      "passagePartId": "lizhi-east-cross-wing",
+      "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "reliability": "全景/地面片确认门洞及硬地；门洞位置和尺度随近似楼体，门禁是否开放不由照片推断",
+      "evidence": [
+        "pano:48fdd1c6f6be0134",
+        "immersive:580",
+        "aerial:64"
+      ],
+      "materialRole": "concrete",
+      "surfaceY": 0.164
+    },
+    {
+      "id": "lizhi-inner-court-paving",
+      "name": "励志楼内院硬地",
+      "kind": "plaza",
+      "polygon": [
+        [
+          -54.697384801,
+          -19.866104579
+        ],
+        [
+          -32.216090667,
+          -19.865850937
+        ],
+        [
+          -32.216068743,
+          -1.72961249
+        ],
+        [
+          -54.697362877,
+          -1.729866132
+        ]
+      ],
+      "surfaceY": 0.072,
+      "materialRole": "concrete",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "evidence": [
+        "pano:63922959c3819dc9",
+        "pano:48fdd1c6f6be0134",
+        "immersive:580",
+        "aerial:64"
+      ],
+      "reliability": "内院全景与既有院落边界共同解释；檐下地面尺度仍随近似楼体",
+      "notesZh": "内院为真实硬质铺地。只铺现有开放内院范围，廊下仍由原楼板结构表示，不新增车行穿院路线。"
+    },
+    {
+      "id": "garden-a-lizhi-wall-walk",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园励志墙脚窄步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -29.304,
+          7.165
+        ],
+        [
+          -46.174,
+          6.903
+        ],
+        [
+          -46.196,
+          8.303
+        ],
+        [
+          -29.325,
+          8.565
+        ]
+      ],
+      "polyline": [
+        [
+          -29.3144,
+          7.8652
+        ],
+        [
+          -46.1851,
+          7.6026
+        ]
+      ],
+      "width": 1.4,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "visible-centerline-estimated-width",
+      "inferred": false,
+      "controlIds": [
+        "a-wall-foot-visible-line"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 0.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "68秒原图墙脚参考线，细小读点起伏用一条直线规整；1.4m宽是保守通行带估计，不是量得路缘。",
+      "garden": "A",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-a-platform-side-link",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园台缘与墙脚间曲径",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -42.5,
+          7.8
+        ],
+        [
+          -42.5,
+          10.532
+        ],
+        [
+          -42.306,
+          12.671
+        ],
+        [
+          -42.706,
+          14.976
+        ],
+        [
+          -42.496,
+          16.973
+        ],
+        [
+          -41.104,
+          16.827
+        ],
+        [
+          -41.294,
+          15.024
+        ],
+        [
+          -40.894,
+          12.729
+        ],
+        [
+          -41.1,
+          10.468
+        ],
+        [
+          -41.1,
+          7.8
+        ]
+      ],
+      "polyline": [
+        [
+          -41.8,
+          7.8
+        ],
+        [
+          -41.8,
+          10.5
+        ],
+        [
+          -41.6,
+          12.7
+        ],
+        [
+          -42.0,
+          15.0
+        ],
+        [
+          -41.8,
+          16.9
+        ]
+      ],
+      "width": 1.4,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "a-wall-foot-visible-line",
+        "garden-a-platform-visible-rim"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "全景确认六边砖在台缘/种植岛间弯行；北端接墙脚带，南端接既有可见台缘。树下转点为近似，不跨已记录绿篱边。",
+      "garden": "A",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-a-lab-side-entry",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园场边巷侧白柱入口",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -61.1,
+          20.8
+        ],
+        [
+          -57.198,
+          20.8
+        ],
+        [
+          -54.098,
+          20.0
+        ],
+        [
+          -52.0,
+          20.0
+        ],
+        [
+          -52.0,
+          18.4
+        ],
+        [
+          -54.302,
+          18.4
+        ],
+        [
+          -57.402,
+          19.2
+        ],
+        [
+          -61.1,
+          19.2
+        ]
+      ],
+      "polyline": [
+        [
+          -61.1,
+          20.0
+        ],
+        [
+          -57.3,
+          20.0
+        ],
+        [
+          -54.2,
+          19.2
+        ],
+        [
+          -52.0,
+          19.2
+        ]
+      ],
+      "width": 1.6,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "a-visible-garden-walk",
+        "sports-lab-east-continuous-access"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "114秒从停车巷旁白柱廊连续入园，68秒同侧可见圆梯/场边长楼与铺地。连接只补窄带；柱间开口和树下短段约略放置，不铺整片车道前场。",
+      "garden": "A",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-a-shiben-side-walk",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园师本墙旁与木廊通行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -51.0,
+          19.75
+        ],
+        [
+          -52.906,
+          19.75
+        ],
+        [
+          -54.931,
+          22.854
+        ],
+        [
+          -52.351,
+          25.95
+        ],
+        [
+          -45.0,
+          25.95
+        ],
+        [
+          -15.0,
+          25.95
+        ],
+        [
+          -15.0,
+          24.45
+        ],
+        [
+          -45.0,
+          24.45
+        ],
+        [
+          -51.649,
+          24.45
+        ],
+        [
+          -53.069,
+          22.746
+        ],
+        [
+          -52.094,
+          21.25
+        ],
+        [
+          -51.0,
+          21.25
+        ]
+      ],
+      "polyline": [
+        [
+          -51.0,
+          20.5
+        ],
+        [
+          -52.5,
+          20.5
+        ],
+        [
+          -54.0,
+          22.8
+        ],
+        [
+          -52.0,
+          25.2
+        ],
+        [
+          -45.0,
+          25.2
+        ],
+        [
+          -15.0,
+          25.2
+        ]
+      ],
+      "width": 1.5,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "a-visible-garden-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "68秒树冠下的墙旁通道与木廊出口，结合120至145连续走镜/全景补齐；西端绕既有绿篱已露边线外侧，保留庭园中央种植岛。临墙范围为近似通行子集。",
+      "garden": "A",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-a-main-axis-entry",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园木廊至主轴步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -15.0,
+          26.2
+        ],
+        [
+          -9.8,
+          26.2
+        ],
+        [
+          -9.8,
+          24.2
+        ],
+        [
+          -15.0,
+          24.2
+        ]
+      ],
+      "polyline": [
+        [
+          -15.0,
+          25.2
+        ],
+        [
+          -9.8,
+          25.2
+        ]
+      ],
+      "width": 2.0,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "garden-a-shiben-side-walk",
+        "main-axis-west-sidewalk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "138至145从木廊走出至主路砖带。只接西侧人行砖带，不跨沥青车道；树下起点和2m宽度为合理补齐。",
+      "garden": "A",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-b-chaoyue-wall-walk",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园超越墙旁六边砖步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          13.0,
+          25.9
+        ],
+        [
+          45.0,
+          25.9
+        ],
+        [
+          45.0,
+          24.1
+        ],
+        [
+          13.0,
+          24.1
+        ]
+      ],
+      "polyline": [
+        [
+          13.0,
+          25.0
+        ],
+        [
+          45.0,
+          25.0
+        ]
+      ],
+      "width": 1.8,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "b-visible-statue-paving",
+        "b-statue-foot-check"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "4712全景沿爬山虎墙可见连续六边砖与两侧花栏，327至374在同园行走。路大体直，离墙保留种植带，未把绿篱铺掉；位置由50/54园区与像台锚约束、边界含约2m估计。",
+      "garden": "B",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-b-main-axis-entry",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园主轴侧入口",
+      "kind": "walkway",
+      "polygon": [
+        [
+          2.5,
+          26.0
+        ],
+        [
+          13.0,
+          26.0
+        ],
+        [
+          13.0,
+          24.0
+        ],
+        [
+          2.5,
+          24.0
+        ]
+      ],
+      "polyline": [
+        [
+          2.5,
+          25.0
+        ],
+        [
+          13.0,
+          25.0
+        ]
+      ],
+      "width": 2.0,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "garden-b-chaoyue-wall-walk",
+        "main-axis-east-sidewalk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "374至388出园回主轴，木廊、花栏与主路砖带对应。只补入口通行子集，2m宽度和树挡折点为估计；不接两馆后侧或东巷。",
+      "garden": "B",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-b-statue-paving-link",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园墙旁至像前铺地通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          34.061,
+          24.738
+        ],
+        [
+          33.405,
+          22.582
+        ],
+        [
+          33.498,
+          20.068
+        ],
+        [
+          33.894,
+          16.602
+        ],
+        [
+          32.106,
+          16.398
+        ],
+        [
+          31.702,
+          19.932
+        ],
+        [
+          31.595,
+          22.818
+        ],
+        [
+          32.339,
+          25.262
+        ]
+      ],
+      "polyline": [
+        [
+          33.2,
+          25.0
+        ],
+        [
+          32.5,
+          22.7
+        ],
+        [
+          32.6,
+          20.0
+        ],
+        [
+          33.0,
+          16.5
+        ]
+      ],
+      "width": 1.8,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "b-visible-statue-paving",
+        "garden-b-chaoyue-wall-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "从可见像前铺地南缘接全景圆棚旁硬地/六边砖通路。绕行折点为近似，圆棚顶不当路面控制，不复制整圆平台或整园铺地。",
+      "garden": "B",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "garden-b-colonnade-side-inner-walk",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园柱廊侧内步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          45.385,
+          25.701
+        ],
+        [
+          48.9,
+          23.774
+        ],
+        [
+          48.9,
+          19.0
+        ],
+        [
+          47.3,
+          19.0
+        ],
+        [
+          47.3,
+          22.826
+        ],
+        [
+          44.615,
+          24.299
+        ]
+      ],
+      "polyline": [
+        [
+          45.0,
+          25.0
+        ],
+        [
+          48.1,
+          23.3
+        ],
+        [
+          48.1,
+          19.0
+        ]
+      ],
+      "width": 1.6,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "garden-b-chaoyue-wall-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.2,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "327秒白柱廊旁确有入园硬地，54秒该侧为低廊屋顶遮挡。只保留庭园内部窄带并在19m处收口，不把低廊顶投为地面，也不接东侧外巷。绿门未定米制位置，不能据此穿门。",
+      "garden": "B",
+      "sourceData": "src/data/reconstructed-garden-access.json"
+    },
+    {
+      "id": "sports-lab-east-continuous-access",
+      "name": "场边长楼东侧通行巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          -29.022
+        ],
+        [
+          -64.95,
+          36.176
+        ],
+        [
+          -60.95,
+          36.176
+        ],
+        [
+          -60.95,
+          -29.022
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "aerial:88",
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c"
+      ],
+      "sourceControlIds": [
+        "lane-north-west",
+        "lane-north-east-visible",
+        "lane-west-90-0",
+        "lane-west-90-1",
+        "lane-west-90-2",
+        "lane-west-90-3",
+        "lane-west-90-4",
+        "lane-west-90-5"
+      ],
+      "notesZh": "同一排长楼与低廊之间连续沥青巷。82/90原像点和独立88复核保留；按用户方正/直路要求，以真实墙点x模态和北口可见约4.4m宽度规整成4m平行直带。阴影/测量散差不做波浪路缘，树遮/桥下由全景连续性解释；须同时收回旧错误楼体东界。",
+      "reliability": "多源证明连续通行，位置依注册相机与可见地面控制；阴影/檐遮边界和近地平面含估计",
+      "widthEstimate": 4.0,
+      "widthPolicyZh": "北口实露宽约4.4m，结合全景车辆/步行带取4m方正规整街带；隐藏路缘不是精测。",
+      "requiresBuildingReview": true,
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-fieldside-visible-paving-strip",
+      "name": "场边长楼临跑道步行带",
+      "kind": "walkway",
+      "seconds": 108,
+      "sourcePixels": [
+        [
+          20,
+          359
+        ],
+        [
+          250,
+          362
+        ],
+        [
+          490,
+          365
+        ],
+        [
+          700,
+          361
+        ],
+        [
+          950,
+          359
+        ],
+        [
+          1120,
+          356
+        ],
+        [
+          1120,
+          370
+        ],
+        [
+          950,
+          372
+        ],
+        [
+          700,
+          375
+        ],
+        [
+          490,
+          377
+        ],
+        [
+          250,
+          374
+        ],
+        [
+          20,
+          372
+        ]
+      ],
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "pano:05f1d996e63ae5bc",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "notesZh": "只取外墙/看台前与红跑道之间实际可见的浅色砖步行内带；未把看台上层平台投Y0，也未把整个跑道当车路。",
+      "reliability": "108秒可见近地铺装，110秒与足球场全景同一外墙脚位置复核；局部台阶/地面高差仍含估计",
+      "sourceImage": "aerial_f0002700.jpg",
+      "polygon": [
+        [
+          -73.923,
+          -1.535
+        ],
+        [
+          -74.414,
+          16.712
+        ],
+        [
+          -74.912,
+          35.919
+        ],
+        [
+          -74.442,
+          52.884
+        ],
+        [
+          -74.257,
+          73.424
+        ],
+        [
+          -73.899,
+          87.641
+        ],
+        [
+          -75.833,
+          86.843
+        ],
+        [
+          -76.037,
+          72.936
+        ],
+        [
+          -76.339,
+          52.747
+        ],
+        [
+          -76.517,
+          36.072
+        ],
+        [
+          -76.023,
+          17.169
+        ],
+        [
+          -75.665,
+          -0.731
+        ]
+      ],
+      "surfaceY": 0.07,
+      "groundY": 0,
+      "groundHeightSensitivity": {
+        "-0.25": [
+          [
+            -73.577,
+            -1.779
+          ],
+          [
+            -74.071,
+            16.562
+          ],
+          [
+            -74.571,
+            35.868
+          ],
+          [
+            -74.099,
+            52.921
+          ],
+          [
+            -73.913,
+            73.568
+          ],
+          [
+            -73.553,
+            87.858
+          ],
+          [
+            -75.498,
+            87.055
+          ],
+          [
+            -75.703,
+            73.077
+          ],
+          [
+            -76.006,
+            52.783
+          ],
+          [
+            -76.185,
+            36.022
+          ],
+          [
+            -75.688,
+            17.021
+          ],
+          [
+            -75.328,
+            -0.971
+          ]
+        ],
+        "0.25": [
+          [
+            -74.269,
+            -1.291
+          ],
+          [
+            -74.757,
+            16.862
+          ],
+          [
+            -75.252,
+            35.969
+          ],
+          [
+            -74.785,
+            52.847
+          ],
+          [
+            -74.601,
+            73.281
+          ],
+          [
+            -74.245,
+            87.424
+          ],
+          [
+            -76.169,
+            86.63
+          ],
+          [
+            -76.372,
+            72.795
+          ],
+          [
+            -76.672,
+            52.71
+          ],
+          [
+            -76.85,
+            36.121
+          ],
+          [
+            -76.357,
+            17.316
+          ],
+          [
+            -76.002,
+            -0.491
+          ]
+        ]
+      },
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-north-gate-visible-approach",
+      "name": "操场北端围网入口可见前场",
+      "kind": "road",
+      "seconds": 82,
+      "sourcePixels": [
+        [
+          835,
+          284
+        ],
+        [
+          869,
+          270
+        ],
+        [
+          887,
+          284
+        ],
+        [
+          877,
+          312
+        ],
+        [
+          859,
+          354
+        ],
+        [
+          825,
+          355
+        ],
+        [
+          818,
+          339
+        ]
+      ],
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "aerial:80",
+        "immersive:535",
+        "immersive:540",
+        "immersive:550"
+      ],
+      "notesZh": "北端围网入口旁实露硬地，535–560秒地面路线证明这个北端入口；它不是46dc全景的穿楼通道。旧82同片控制保留并替换，不重复叠面。",
+      "reliability": "可见地面片段；连向餐厅岔口的树遮段由独立路网负责，不强补此处完整边界",
+      "sourceImage": "aerial_f0002050.jpg",
+      "polygon": [
+        [
+          -75.166,
+          -50.363
+        ],
+        [
+          -73.017,
+          -53.227
+        ],
+        [
+          -71.187,
+          -52.048
+        ],
+        [
+          -71.101,
+          -48.345
+        ],
+        [
+          -71.194,
+          -43.078
+        ],
+        [
+          -73.587,
+          -41.941
+        ],
+        [
+          -74.593,
+          -43.451
+        ]
+      ],
+      "surfaceY": 0.07,
+      "groundY": 0,
+      "groundHeightSensitivity": {
+        "-0.25": [
+          [
+            -75.215,
+            -50.654
+          ],
+          [
+            -73.056,
+            -53.531
+          ],
+          [
+            -71.218,
+            -52.347
+          ],
+          [
+            -71.131,
+            -48.627
+          ],
+          [
+            -71.225,
+            -43.337
+          ],
+          [
+            -73.629,
+            -42.194
+          ],
+          [
+            -74.64,
+            -43.711
+          ]
+        ],
+        "0.25": [
+          [
+            -75.117,
+            -50.072
+          ],
+          [
+            -72.978,
+            -52.922
+          ],
+          [
+            -71.156,
+            -51.749
+          ],
+          [
+            -71.07,
+            -48.063
+          ],
+          [
+            -71.163,
+            -42.819
+          ],
+          [
+            -73.546,
+            -41.687
+          ],
+          [
+            -74.547,
+            -43.19
+          ]
+        ]
+      },
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-lab-east-passage-approach",
+      "name": "场边东巷至看台南侧通道的连接",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          36.17610641000734
+        ],
+        [
+          -60.95,
+          36.17610641000734
+        ],
+        [
+          -60.95,
+          57.26218577177423
+        ],
+        [
+          -64.95,
+          57.26218577177423
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c",
+        "pano:46dc8f20348b6ac3",
+        "user:2026-10-27:lab-passage-south-of-grandstand"
+      ],
+      "notesZh": "从实见窄巷端点直线延到用户确认的看台南邻穿楼通道，树/屋檐遮挡下连续路面由两侧全景和同一lab墙证明；与北段共享4m平行边，属于明确解释段，不称全段路缘实测。",
+      "reliability": "连续通行关系明确，遮挡段边界含估计",
+      "geometryPolicy": "source-constrained-occluded-continuation",
+      "requiresBuildingReview": true,
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-lab-south-grandstand-through-floor",
+      "name": "看台南侧穿楼通道地坪",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -74.444,
+          52.801
+        ],
+        [
+          -64.95,
+          52.801
+        ],
+        [
+          -64.95,
+          56.262
+        ],
+        [
+          -74.412,
+          56.262
+        ]
+      ],
+      "surfaceY": 0.075,
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "pano:46dc8f20348b6ac3",
+        "user:2026-10-27:lab-passage-south-of-grandstand"
+      ],
+      "notesZh": "用户确认在看台南侧；108秒只以南邻窄带估计平面门宽，砖地净空由全景直接看到。地坪两端补到场侧步行带内边和东侧直路边，约0.5m/0.3m肩带为解释性连接，洞口仍仅限楼体内的窄条。必须与lab显式底层opening共同集成，不能只把铺地画入实墙。",
+      "openingWithinBuildingPolygon": [
+        [
+          -73.85,
+          52.801
+        ],
+        [
+          -65.25,
+          52.801
+        ],
+        [
+          -65.25,
+          56.262
+        ],
+        [
+          -73.85,
+          56.262
+        ]
+      ],
+      "approachShouldersAreEstimated": true,
+      "reliability": "用户定位同馆分节与影像宽度估计；通洞存在为高可信，精确截面含估计",
+      "requiresOpening": "lab-ground-through-passage",
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-north-gate-male-dorm-west-connector",
+      "name": "男宿西南角至北操场门的短街",
+      "kind": "road",
+      "polygon": [
+        [
+          -74.8,
+          -47.0
+        ],
+        [
+          -71.0,
+          -47.0
+        ],
+        [
+          -71.0,
+          -38.8
+        ],
+        [
+          -63.7,
+          -38.8
+        ],
+        [
+          -63.7,
+          -35.2
+        ],
+        [
+          -74.8,
+          -35.2
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "immersive:535",
+        "immersive:540",
+        "immersive:565",
+        "pano:bc4fb12b3d87ba04",
+        "route:continuous-main-450-535"
+      ],
+      "notesZh": "保留82秒原入口硬地不挪；连续地面走镜证明同一路线绕男宿西端再转其南侧。L形仅为两可见端之间树/楼檐遮挡处的保守街带，路缘非逐点实测，不穿宿舍。",
+      "reliability": "连续路线多源确认，局部路缘为解释性估计",
+      "geometryPolicy": "explicit-L-connection-between-visible-route-anchors",
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-shiben-south-main-axis-crossroad",
+      "name": "师本南侧至蓝顶厅北侧横路",
+      "kind": "road",
+      "polygon": [
+        [
+          -60.95,
+          49.0
+        ],
+        [
+          -6.269,
+          49.0
+        ],
+        [
+          -6.269,
+          53.0
+        ],
+        [
+          -60.95,
+          53.0
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "widthEstimate": 4.0,
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "sourceObservations": [
+        {
+          "seconds": 110,
+          "sourceImage": "aerial_f0002750.jpg",
+          "sourcePixels": [
+            [
+              612,
+              80
+            ],
+            [
+              670,
+              80
+            ],
+            [
+              680,
+              130
+            ],
+            [
+              691,
+              180
+            ],
+            [
+              698,
+              235
+            ],
+            [
+              618,
+              235
+            ],
+            [
+              622,
+              180
+            ],
+            [
+              619,
+              130
+            ]
+          ],
+          "campusXZ": [
+            [
+              1.1779985216859927,
+              46.66165654658058
+            ],
+            [
+              1.2232067844622634,
+              54.35035422804154
+            ],
+            [
+              -15.193805371375376,
+              54.69291415348583
+            ],
+            [
+              -28.66671081938513,
+              55.08250006762287
+            ],
+            [
+              -40.94247456574625,
+              54.93113139877052
+            ],
+            [
+              -40.9014904423327,
+              47.01304111098525
+            ],
+            [
+              -28.65149692383484,
+              47.575998703208924
+            ],
+            [
+              -15.204790780291077,
+              47.402406694408505
+            ]
+          ],
+          "role": "primary-visible-ground-band",
+          "noteZh": "师本南侧与蓝顶厅北侧之间真实露天地面，110可见行人；不将厅屋面或红雨檐投Y0。",
+          "groundHeightSensitivity": {
+            "-0.25": [
+              [
+                1.846,
+                46.665
+              ],
+              [
+                1.892,
+                54.393
+              ],
+              [
+                -14.609,
+                54.737
+              ],
+              [
+                -28.151,
+                55.129
+              ],
+              [
+                -40.49,
+                54.976
+              ],
+              [
+                -40.449,
+                47.018
+              ],
+              [
+                -28.136,
+                47.584
+              ],
+              [
+                -14.62,
+                47.409
+              ]
+            ],
+            "0.25": [
+              [
+                0.51,
+                46.659
+              ],
+              [
+                0.555,
+                54.308
+              ],
+              [
+                -15.778,
+                54.649
+              ],
+              [
+                -29.182,
+                55.036
+              ],
+              [
+                -41.395,
+                54.886
+              ],
+              [
+                -41.354,
+                47.008
+              ],
+              [
+                -29.167,
+                47.568
+              ],
+              [
+                -15.789,
+                47.396
+              ]
+            ]
+          }
+        },
+        {
+          "seconds": 108,
+          "sourceImage": "aerial_f0002700.jpg",
+          "sourcePixels": [
+            [
+              615,
+              80
+            ],
+            [
+              672,
+              80
+            ],
+            [
+              686,
+              130
+            ],
+            [
+              619,
+              130
+            ]
+          ],
+          "campusXZ": [
+            [
+              -11.87647801109648,
+              46.25048441245996
+            ],
+            [
+              -11.771184139846298,
+              53.7340134145053
+            ],
+            [
+              -27.98566449202852,
+              54.584894124471546
+            ],
+            [
+              -28.05819511792737,
+              46.651126448403595
+            ]
+          ],
+          "role": "independent-view-envelope-check",
+          "noteZh": "师本南侧与蓝顶厅北侧之间真实露天地面，110可见行人；不将厅屋面或红雨檐投Y0。",
+          "groundHeightSensitivity": {
+            "-0.25": [
+              [
+                -11.21,
+                46.253
+              ],
+              [
+                -11.104,
+                53.776
+              ],
+              [
+                -27.402,
+                54.631
+              ],
+              [
+                -27.475,
+                46.656
+              ]
+            ],
+            "0.25": [
+              [
+                -12.543,
+                46.248
+              ],
+              [
+                -12.438,
+                53.692
+              ],
+              [
+                -28.569,
+                54.539
+              ],
+              [
+                -28.641,
+                46.646
+              ]
+            ]
+          }
+        }
+      ],
+      "notesZh": "108/110侧视可见师本南侧与蓝顶厅北侧之间的灰色/粉色硬地及行人；源地面带投地Z约46..55，X约+1..-41。取Z49..53的4m直通行内带接主轴；西端约20m被lab屋面/檐遮，按同一街带与用户直路/合理补全授权延到lab东巷。保留师本和大厅两侧余地，不把15m楼间空隙全铺满。 2026-10-28靠主大道端延到新直车道共边，保留Z49–53路牙开口。",
+      "reliability": "东西连通方向及露天地面多视图明确；宽度和西端遮挡延拓含解释",
+      "geometryPolicy": "straight-4m-inner-access-band-with-explicit-west-occlusion-completion",
+      "mainAxisInterfaceZh": "横路止于主轴西车道边附近X=-7；集成时主轴西侧路缘在Z49..53留支路口。",
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-lab-east-south-continuation",
+      "name": "看台南侧通道以南的场边东巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          57.26218577177423
+        ],
+        [
+          -60.95,
+          57.26218577177423
+        ],
+        [
+          -60.95,
+          88.554
+        ],
+        [
+          -64.95,
+          88.554
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "widthEstimate": 4.0,
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "aerial:118",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "notesZh": "蓝顶厅西侧红雨檐/入口与场边长楼之间保留约7m以上楼间隙，108/110可见两侧相对立面，穿楼全景可见出口外沥青与对侧门厅。沿已建立的同墙平行直巷从Z57.262延到lab南端88.554；屋檐遮住部分路面，不凭遮挡截断连续通行。南端以后路线未在本段继续猜。",
+      "reliability": "同墙通行及门前关系有影像支持，南半段路缘主要为合理直线补全",
+      "geometryPolicy": "same-wall-same-width-occluded-south-continuation",
+      "notSurveyedKerbs": true,
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "id": "sports-north-metal-hall-west-entrance-approach",
+      "name": "蓝顶大厅西侧门前短接",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -60.95,
+          70.0
+        ],
+        [
+          -57.414,
+          70.0
+        ],
+        [
+          -57.495,
+          76.0
+        ],
+        [
+          -60.95,
+          76.0
+        ]
+      ],
+      "surfaceY": 0.07,
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "pano:46dc8f20348b6ac3:b",
+        "pano:46dc8f20348b6ac3:l"
+      ],
+      "notesZh": "蓝顶厅西向红雨檐和入口在108/110清楚可见，穿楼全景出口对面也见白瓷砖门厅及沥青。此处只把东巷接到大厅西墙，不穿大厅。取雨檐中段Z70..76的6m门前平台为保守解释，不称门口中心已精密定位。大厅墙侧依现有真实足迹边线收口。",
+      "reliability": "入口方向与门前铺地明确；短接纵向范围含估计",
+      "geometryPolicy": "estimated-short-entrance-landing-outside-hall-only",
+      "relatedBuildingPartId": "north-metal-hall",
+      "sourceDoorCanopyPixels110": [
+        [
+          740,
+          229
+        ],
+        [
+          1008,
+          229
+        ],
+        [
+          1015,
+          259
+        ],
+        [
+          739,
+          259
+        ]
+      ],
+      "canopyIsElevatedNotGround": true,
+      "sourceData": "src/data/reconstructed-sports-access.json"
+    },
+    {
+      "name": "图书馆北侧砖铺服务巷",
+      "kind": "road",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:282",
+        "immersive:300",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "service-lane-floor-154"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          18.139326,
+          46.312503
+        ],
+        [
+          17.860674,
+          51.604673
+        ],
+        [
+          57.160674,
+          53.673968
+        ],
+        [
+          57.439326,
+          48.381799
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-north-service-lane",
+      "regularizedSegmentId": "two-halls-north-service-lane",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "服务巷在常态可通行；保留红灰砖面，尽头的两扇卷帘门在原片关闭，不能画成穿楼道路。汽车和短时遮挡不作为截断。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel"
+    },
+    {
+      "name": "超越东侧至图书馆侧巷通行带",
+      "kind": "walkway",
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          56.962814,
+          23.950228
+        ],
+        [
+          54.006153,
+          24.049772
+        ],
+        [
+          54.820713,
+          48.243919
+        ],
+        [
+          57.439326,
+          48.381799
+        ],
+        [
+          57.250274,
+          51.972288
+        ],
+        [
+          57.905509,
+          51.950228
+        ]
+      ],
+      "holes": [],
+      "id": "east-boundary-chaoyue-library-link",
+      "regularizedSegmentId": "east-boundary-chaoyue-library-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "两帧实际窄硬地约在x54–58,z24–52；只接到图书馆北侧服务铺地。此线不是对着旧楼包络生成，不向科学馆后方延长。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel"
+    },
+    {
+      "name": "东侧巷道屋檐遮挡短接口",
+      "kind": "walkway",
+      "surfaceY": 0.075,
+      "materialRole": "paving",
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceSections": [
+        "east-side-visible-pavement-114",
+        "east-side-visible-pavement-118"
+      ],
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:152",
+        "aerial:154",
+        "user:boxue-east-lane-library-endpoint"
+      ],
+      "placementBasis": "Short occluded interface between independently retained northern controls and first visible southern paving, not a facade-derived road",
+      "polygon": [
+        [
+          56.453158,
+          17.0
+        ],
+        [
+          54.97,
+          17.0
+        ],
+        [
+          53.494811,
+          17.108423
+        ],
+        [
+          54.007142,
+          24.07914
+        ],
+        [
+          54.006153,
+          24.049772
+        ],
+        [
+          55.484484,
+          24.0
+        ],
+        [
+          56.959673,
+          23.891577
+        ]
+      ],
+      "holes": [],
+      "id": "east-boundary-chaoyue-short-occluded-interface",
+      "regularizedSegmentId": "east-boundary-chaoyue-short-occluded-interface",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "北端取已有外巷z17接口，南端取114/118实际可见铺地z24。两端有约1–3米横向差，可能含视图自标定/地面假设误差；不把这7米的转折称为已测路缘。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-occluded-interface"
+    },
+    {
+      "name": "服务巷口转角铺地",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:152",
+        "aerial:154",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "side-junction-floor-152"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          21.185577,
+          51.779742
+        ],
+        [
+          17.860674,
+          51.604673
+        ],
+        [
+          17.94405,
+          50.021187
+        ],
+        [
+          14.64171,
+          53.818878
+        ],
+        [
+          17.35829,
+          56.181122
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-service-junction",
+      "regularizedSegmentId": "two-halls-service-junction",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "转角低绿篱和图书馆花坛之间的可见铺地。树遮和屋檐遮挡的小缺口不凭空扩宽。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-junction"
+    },
+    {
+      "name": "馆前花坛外侧转角通行地面",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:154",
+        "aerial:152",
+        "immersive:265",
+        "immersive:278",
+        "immersive:282"
+      ],
+      "sourceSections": [
+        "planter-outer-turn-154"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          17.312101,
+          56.140958
+        ],
+        [
+          16.0,
+          55.0
+        ],
+        [
+          14.476923,
+          54.365385
+        ],
+        [
+          11.976923,
+          60.365385
+        ],
+        [
+          15.023077,
+          61.634615
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-planter-outer-turn",
+      "regularizedSegmentId": "two-halls-planter-outer-turn",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿可见花坛外侧铺地转入服务巷；保留绿植岛，不从花坛中穿过。154秒给出可见地面，146秒对应处被高屋檐遮挡，不能把该屋檐当路障。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "straight-parallel-junction"
+    },
+    {
+      "name": "弧面入口至两馆前场通行地面",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:146",
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-passage-146"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          11.268933,
+          62.361955
+        ],
+        [
+          11.172644,
+          63.149311
+        ],
+        [
+          11.053578,
+          63.940257
+        ],
+        [
+          10.913909,
+          64.736691
+        ],
+        [
+          10.75589,
+          65.540379
+        ],
+        [
+          10.581868,
+          66.352982
+        ],
+        [
+          10.394293,
+          67.17608
+        ],
+        [
+          10.195719,
+          68.0112
+        ],
+        [
+          9.988799,
+          68.859824
+        ],
+        [
+          9.776282,
+          69.723411
+        ],
+        [
+          9.561007,
+          70.603397
+        ],
+        [
+          9.34589,
+          71.5012
+        ],
+        [
+          9.133919,
+          72.418221
+        ],
+        [
+          8.928142,
+          73.355837
+        ],
+        [
+          8.731659,
+          74.3154
+        ],
+        [
+          8.547607,
+          75.298226
+        ],
+        [
+          8.379149,
+          76.305596
+        ],
+        [
+          8.22946,
+          77.338743
+        ],
+        [
+          8.101714,
+          78.398859
+        ],
+        [
+          7.999068,
+          79.48709
+        ],
+        [
+          7.92465,
+          80.604541
+        ],
+        [
+          7.881542,
+          81.752285
+        ],
+        [
+          12.080458,
+          81.847715
+        ],
+        [
+          12.118908,
+          80.824076
+        ],
+        [
+          12.185439,
+          79.825178
+        ],
+        [
+          12.277544,
+          78.848797
+        ],
+        [
+          12.392762,
+          77.892738
+        ],
+        [
+          12.528663,
+          76.95485
+        ],
+        [
+          12.68283,
+          76.033024
+        ],
+        [
+          12.852852,
+          75.125196
+        ],
+        [
+          13.036302,
+          74.229348
+        ],
+        [
+          13.23073,
+          73.343498
+        ],
+        [
+          13.433645,
+          72.465698
+        ],
+        [
+          13.642508,
+          71.594028
+        ],
+        [
+          13.854718,
+          70.726589
+        ],
+        [
+          14.067603,
+          69.861501
+        ],
+        [
+          14.278413,
+          68.996902
+        ],
+        [
+          14.484308,
+          68.130951
+        ],
+        [
+          14.682354,
+          67.261833
+        ],
+        [
+          14.869516,
+          66.387775
+        ],
+        [
+          15.042654,
+          65.507059
+        ],
+        [
+          15.198527,
+          64.618047
+        ],
+        [
+          15.3338,
+          63.719208
+        ],
+        [
+          15.445059,
+          62.809139
+        ],
+        [
+          15.528835,
+          61.886597
+        ],
+        [
+          15.581638,
+          60.950512
+        ],
+        [
+          15.594936,
+          60.262154
+        ],
+        [
+          15.023077,
+          61.634615
+        ],
+        [
+          11.976923,
+          60.365385
+        ],
+        [
+          12.129167,
+          60.0
+        ],
+        [
+          11.4,
+          60.0
+        ],
+        [
+          11.384721,
+          60.789621
+        ],
+        [
+          11.340325,
+          61.576135
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-curved-entry-passage",
+      "regularizedSegmentId": "two-halls-curved-entry-passage",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "连接入口外侧与已有两馆露天前场，依据实际灰色硬地；只表达可见通行子集，不推断两楼室内联通。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。用户确认科学馆前厅矩形主体后，重估其外侧已有弧形步行带南段；保留约0.15米名义边缘余量，不把旧手工曲线当实测路缘。",
+      "interpretationCorrection": {
+        "originalControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            8.7,
+            73
+          ],
+          [
+            7.8,
+            81.8
+          ]
+        ],
+        "currentControlPoints": [
+          [
+            13.5,
+            60
+          ],
+          [
+            13.5,
+            67
+          ],
+          [
+            10.181,
+            73
+          ],
+          [
+            9.981,
+            81.8
+          ]
+        ],
+        "rawPixelsUnchanged": true,
+        "reasonZh": "用户确认科学馆前厅矩形主体后，重估其外侧已有弧形步行带南段；保留约0.15米名义边缘余量，不把旧手工曲线当实测路缘。"
+      },
+      "regularizationForm": "smooth-curved-library-apron"
+    },
+    {
+      "name": "图书馆弧面入口外侧铺地",
+      "kind": "walkway",
+      "evidence": [
+        "aerial:152",
+        "aerial:146",
+        "immersive:208",
+        "immersive:265",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "curved-entry-apron-152"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          7.0,
+          60.0
+        ],
+        [
+          7.0,
+          65.0
+        ],
+        [
+          10.862138,
+          65.0
+        ],
+        [
+          10.913909,
+          64.736691
+        ],
+        [
+          11.053578,
+          63.940257
+        ],
+        [
+          11.172644,
+          63.149311
+        ],
+        [
+          11.268933,
+          62.361955
+        ],
+        [
+          11.340325,
+          61.576135
+        ],
+        [
+          11.384721,
+          60.789621
+        ],
+        [
+          11.4,
+          60.0
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-curved-entry-apron",
+      "regularizedSegmentId": "two-halls-curved-entry-apron",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "由主路侧人行铺地到弧面入口的外部通行区域；花坛和台阶不铺平。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "rectangular-visible-apron"
+    },
+    {
+      "name": "两馆前场入口灰地接头",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          21.407346,
+          88.677319
+        ],
+        [
+          21.554316,
+          88.509353
+        ],
+        [
+          19.651,
+          85.995
+        ],
+        [
+          16.046878,
+          81.222805
+        ],
+        [
+          17.140012,
+          84.765368
+        ],
+        [
+          18.0,
+          84.5
+        ],
+        [
+          17.407346,
+          85.177319
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-forecourt-front-link",
+      "regularizedSegmentId": "two-halls-forecourt-front-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿绿植岛外侧真实灰色硬地接入原有露天前场；只是可见通行子集，不铺满树池或未见的楼后空隙。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "two-straight-parallel-sections-with-turn"
+    },
+    {
+      "name": "两馆前场入口灰地接头",
+      "kind": "plaza",
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:208",
+        "pano:46d527f0fd082167"
+      ],
+      "sourceSections": [
+        "forecourt-front-link-138"
+      ],
+      "sourceData": "src/data/reconstructed-two-halls-access.json",
+      "sourceAnnotations": "reference/spatial-layout/two-halls-access-review/source-observations.json",
+      "materialRole": "paving",
+      "surfaceY": 0.075,
+      "polygon": [
+        [
+          15.9803,
+          81.007041
+        ],
+        [
+          17.731394,
+          80.577151
+        ],
+        [
+          14.22529,
+          69.214777
+        ],
+        [
+          14.067603,
+          69.861501
+        ],
+        [
+          13.854718,
+          70.726589
+        ],
+        [
+          13.642508,
+          71.594028
+        ],
+        [
+          13.433645,
+          72.465698
+        ],
+        [
+          13.395544,
+          72.630519
+        ]
+      ],
+      "holes": [],
+      "id": "two-halls-forecourt-front-link-piece-2",
+      "regularizedSegmentId": "two-halls-forecourt-front-link",
+      "reliability": "影像与校友连续路线约束下的规整建模；原观测另存，不复制手工抖动作为路缘",
+      "notesZh": "沿绿植岛外侧真实灰色硬地接入原有露天前场；只是可见通行子集，不铺满树池或未见的楼后空隙。 本实体为规整后无重叠铺地分区，路口与相邻分区共边。",
+      "interpretationCorrection": null,
+      "regularizationForm": "two-straight-parallel-sections-with-turn"
+    }
+  ],
+  "objects": [
+    {
+      "id": "boxue-boundary-low",
+      "name": "博学外侧一层边界楼",
+      "type": "building",
+      "parts": [
+        {
+          "id": "boxue-boundary-low-main",
+          "entityId": "boxue-boundary-low",
+          "name": "博学外巷一层边界楼",
+          "kind": "low-wing",
+          "polygon": [
+            [
+              57.2,
+              -31.6
+            ],
+            [
+              64.6,
+              -31.6
+            ],
+            [
+              64.6,
+              5.2
+            ],
+            [
+              57.2,
+              5.2
+            ]
+          ],
+          "height": 3.312,
+          "baseY": 0,
+          "floors": 1,
+          "image": "aerial_f0001250.jpg",
+          "seconds": 50,
+          "outlinePixels": [
+            [
+              919,
+              250
+            ],
+            [
+              985,
+              253
+            ],
+            [
+              1000,
+              489
+            ],
+            [
+              936,
+              558
+            ],
+            [
+              815,
+              541
+            ]
+          ],
+          "evidence": [
+            "aerial:50",
+            "aerial:54",
+            "immersive:70",
+            "user:boxue-boundary-low-building"
+          ],
+          "reliability": "三维屋面高度与原帧屋缘投影；平直墙脚、檐口退距及遮挡边界含估算",
+          "notesZh": "用户确认的一层边界楼，屋面高度由38条三维轨迹支持；树遮下墙体按规整矩形解释，保持路侧净空。原不规则屋缘另存，不把投影斜边当歪墙。",
+          "regularizationSource": "src/data/structure-regularization.json"
+        }
+      ],
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:70",
+        "user:boxue-boundary-low-building"
+      ],
+      "reliability": "三维屋面高度与原帧屋缘投影；平直墙脚、檐口退距及遮挡边界含估算",
+      "notesZh": [
+        "一层矮楼作为校园边界。灰色平面是约3.3米高的屋面，不能当道路。仅建当前可见北段，南侧其他屋顶不自动并入。",
+        "墙脚暂按屋缘竖直外推；没有凭一侧影像推定背面通路。"
+      ]
+    }
+  ],
+  "supersededGroundFeatureIds": [
+    "aerial-coarse-082000-fieldside-lane-shadow-patch",
+    "aerial-coarse-082000-fieldside-lane-sunlit-patch",
+    "aerial-coarse-152000-library-front-apron-visible",
+    "aerial-coarse-152000-library-service-lane-visible",
+    "aerial-coarse-152000-library-side-junction-visible",
+    "star-east-short-outlet",
+    "star-west-short-outlet"
+  ],
+  "sourceSectors": [
+    {
+      "path": "src/data/reconstructed-north-access.json",
+      "sha256": "7174d77377b5dd5da794335e783882d8dbf5e3ee9809a076f7b07cb06f3f70df"
+    },
+    {
+      "path": "src/data/reconstructed-entrance-access.json",
+      "sha256": "2a9ce5a1ae488002495c6151a304e805e51318f7e5c7f33e83cfdd17c22c7a4e"
+    },
+    {
+      "path": "src/data/reconstructed-garden-access.json",
+      "sha256": "4abf887c22db6492fb4b6f630a824ff1e808b98b77a6048259cd333d640b8995"
+    },
+    {
+      "path": "src/data/reconstructed-sports-access.json",
+      "sha256": "a7fff2cd08fea40fb6dd8e81488938abf6d49ff2c38dd6f71f72f086a446eb70"
+    },
+    {
+      "path": "src/data/reconstructed-two-halls-access.json",
+      "sha256": "2674773d2078fd1e0117a040d48a2ec8392c16d05f234bab2e47891e1670244e"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "lab-east-lane-low-bridge",
+      "status": "observed-overhead-connection-endpoints-unmeasured",
+      "sourceImage": "aerial_f0002250.jpg",
+      "sourcePixels": [
+        [
+          542,
+          586
+        ],
+        [
+          653,
+          617
+        ],
+        [
+          651,
+          645
+        ],
+        [
+          540,
+          612
+        ]
+      ],
+      "evidence": [
+        "aerial:88",
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c:r"
+      ],
+      "surface": "elevated-bridge-not-ground",
+      "projectToGround": false,
+      "factZh": "白石栏杆低桥廊/相邻弧梯在巷道上方，桥下可见空隙/车辆；保留为独立上跨事实，地面道路并不因此切断。",
+      "endpointStatus": "which-building-ends-pending-user-or-independent-source-check",
+      "heightRangeEstimateMetres": [
+        3.0,
+        7.5
+      ],
+      "heightIsMeasured": false
+    },
+    {
+      "id": "lab-passage-exact-section",
+      "reasonZh": "通洞与看台南邻位置已用户确认；3.46m宽、3m净高为影像比例/射线窄带估计，尚无可靠全景外参精测。"
+    },
+    {
+      "id": "garage-and-washtrough-turn",
+      "reasonZh": "300秒两扇卷帘门关闭；303秒绕到红砖楼水槽一侧为真实右转，但该窄巷尚无独立全局相机控制，本轮不生成外接环路。",
+      "evidence": [
+        "immersive:300",
+        "immersive:303",
+        "immersive:312.9"
+      ]
+    },
+    {
+      "id": "science-closed-entry",
+      "reasonZh": "主片190–200秒只在关闭金属门外看见玻璃屋顶，不是穿过科学馆的连续通道。",
+      "evidence": [
+        "immersive:190",
+        "immersive:195"
+      ]
+    }
+  ],
+  "resolvedSectorQuestions": [
+    {
+      "id": "boxue-east-lane-south-end",
+      "questionZh": "东外巷南端是否能绕到超越楼/两馆后侧？",
+      "modeledUntilZ": 17,
+      "connectedToSouthCampus": false,
+      "status": "resolved-by-user-and-two-halls-sector",
+      "resolvedByFeature": "east-boundary-chaoyue-library-link",
+      "answerZh": "东巷沿超越东侧接图书馆北侧服务巷，止于图书馆，不绕科学馆后侧。"
+    }
+  ],
+  "userTopologyAnchors": [
+    "user:girls-boxue-corner-connection",
+    "user:sports-passage-south-of-stand",
+    "user:boxue-east-lane-ends-at-library"
+  ],
+  "limitationsZh": [
+    "可见路面、树挡短接和门禁通道分别说明；完整铺地不代表门始终开放。",
+    "每条通路保留原片来源，约略路宽不作为校准尺寸；总尺度仍约±15%。",
+    "未证实的后侧环路和远端连接不自动生成。"
+  ]
+}

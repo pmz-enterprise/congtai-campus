@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "id": "boxue-local009-observed",
+  "name": "博学楼局部实景观测表面",
+  "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+  "globalModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "localToCampus": {
+    "scale": 3.3564685230613938,
+    "rotation": [
+      [
+        0.8584740081421113,
+        0.3182466648732399,
+        -0.40217090601071215
+      ],
+      [
+        0.006767637682989212,
+        -0.7911387599155504,
+        -0.611599265564859
+      ],
+      [
+        -0.5128124183603683,
+        0.5223203259077163,
+        -0.6813258403429647
+      ]
+    ],
+    "translation": [
+      67.9431694035348,
+      53.51399610597566,
+      44.770620835617024
+    ]
+  },
+  "alignmentStatus": "accepted-for-local-observed-surface-review",
+  "coordinateSystem": "Same campus frame as reconstructed-frame.json; do not apply another transform",
+  "units": "Approximate metres, uniform global scale still +/-15%",
+  "sourceRawMesh": "artifacts/local-sfm-v1/aerial-009/stereo/observed-surfaces.ply",
+  "sourceCampusMesh": "artifacts/detailed-reconstruction/boxue/observed-surfaces-campus.ply",
+  "sourceCampusMeshSha256": "0965e04a4184538afc41f1fc1ad5fa0cb4c682a62c4a67f55986684fb038616f",
+  "crop": {
+    "minimum": [
+      10,
+      -1,
+      -33
+    ],
+    "maximum": [
+      57,
+      22,
+      29
+    ],
+    "trianglePolicy": "All three original triangle vertices inside ROI; no clipping caps",
+    "originalVertices": 1658216,
+    "originalTriangles": 2802975,
+    "retainedVertices": 1106512,
+    "retainedTriangles": 1892392
+  },
+  "preview": {
+    "method": "Open3D quadric edge collapse, boundary_weight10, maximum quadric error .01",
+    "targetMajorTriangles": 120000,
+    "tinyComponentTriangleThreshold": 500,
+    "preservedTinyTriangles": 202338,
+    "majorComponentsSimplifiedSeparately": 89,
+    "candidateTriangles": 322262,
+    "candidateVertices": 242349,
+    "accepted": true,
+    "surfaceDistanceChecks": [
+      {
+        "direction": "original-crop-to-preview",
+        "samplePolicy": "Uniform original triangle area, seed42; point to actual target triangles",
+        "distanceMetres": {
+          "count": 60000,
+          "median": 0.014662731438875198,
+          "p95": 0.06012023240327835,
+          "p99": 0.09525768458843231,
+          "maximum": 0.26765763759613037
+        }
+      },
+      {
+        "direction": "preview-to-original-crop",
+        "samplePolicy": "Uniform original triangle area, seed42; point to actual target triangles",
+        "distanceMetres": {
+          "count": 60000,
+          "median": 0.011913925409317017,
+          "p95": 0.04221336543560028,
+          "p99": 0.058276742696762085,
+          "maximum": 0.10338278859853745
+        }
+      }
+    ],
+    "vertices": 242349,
+    "triangles": 322262,
+    "colours": "Source vertex colours averaged by QEM; not a new texture or image projection",
+    "meshUrl": "/reconstruction/detailed/boxue/observed-surfaces.glb",
+    "meshPlyUrl": "/reconstruction/detailed/boxue/observed-surfaces.ply",
+    "glbSha256": "fdf40c0848c9649d244dc46f9f3684c0d60f4b45ee8b1f0edf9e18a6ab62e47f",
+    "plySha256": "16f76a27ede0f50bce0856b80f54a4ac07c78febfc3bb2d2c6d9aa8a619a0a49"
+  },
+  "points": {
+    "sourcePoints": 1313468,
+    "cropPoints": 1085952,
+    "voxelSizeMetres": 0.1,
+    "publishedVoxelCentroids": 688638,
+    "method": "0.10 m voxel centroid reduction, no random point sampling",
+    "url": "/reconstruction/detailed/boxue/qualified-points.ply",
+    "sha256": "dc6622b46b21ea132d15bcd5cffda5d3105e5bb4aab8ae01eeb1e3a44bb42429"
+  },
+  "validation": {
+    "heldOutTrack3dMetres": {
+      "count": 169,
+      "median": 0.09397328007799283,
+      "p80": 0.16727433161431293,
+      "p95": 0.3860141165339458,
+      "maximum": 0.8553803448201512
+    },
+    "independentViews": {
+      "aerial_f0000950.jpg": {
+        "allPairs": {
+          "count": 20,
+          "median": 2.2305266604747827,
+          "p80": 3.0076521921212764,
+          "p95": 3.759080498328866,
+          "maximum": 3.9453893039997374
+        },
+        "neverFittedTracks": {
+          "count": 6,
+          "median": 1.2437401105616053,
+          "p80": 2.587664129005277,
+          "p95": 2.8391836619786455,
+          "maximum": 2.9230235063031014
+        },
+        "neverFittedTrackInliers": {
+          "count": 6,
+          "median": 1.2437401105616053,
+          "p80": 2.587664129005277,
+          "p95": 2.8391836619786455,
+          "maximum": 2.9230235063031014
+        }
+      },
+      "aerial_f0001000.jpg": {
+        "allPairs": {
+          "count": 11,
+          "median": 2.575904435345419,
+          "p80": 2.873168765007764,
+          "p95": 3.5703109076436057,
+          "maximum": 3.7216294266907286
+        },
+        "neverFittedTracks": {
+          "count": 1,
+          "median": 0.5553452838291854,
+          "p80": 0.5553452838291854,
+          "p95": 0.5553452838291854,
+          "maximum": 0.5553452838291854
+        },
+        "neverFittedTrackInliers": {
+          "count": 1,
+          "median": 0.5553452838291854,
+          "p80": 0.5553452838291854,
+          "p95": 0.5553452838291854,
+          "maximum": 0.5553452838291854
+        }
+      },
+      "aerial_f0001050.jpg": {
+        "allPairs": {
+          "count": 19,
+          "median": 1.846592971072422,
+          "p80": 2.6979688408241596,
+          "p95": 3.406697921893931,
+          "maximum": 3.6229839272211497
+        },
+        "neverFittedTracks": {
+          "count": 3,
+          "median": 1.3300526818276024,
+          "p80": 1.640864558832518,
+          "p95": 1.7962704973349755,
+          "maximum": 1.8480724768357948
+        },
+        "neverFittedTrackInliers": {
+          "count": 3,
+          "median": 1.3300526818276024,
+          "p80": 1.640864558832518,
+          "p95": 1.7962704973349755,
+          "maximum": 1.8480724768357948
+        }
+      },
+      "aerial_f0001100.jpg": {
+        "allPairs": {
+          "count": 6,
+          "median": 1.679768536871764,
+          "p80": 2.2087852340488174,
+          "p95": 3.067472354107986,
+          "maximum": 3.353701394127709
+        },
+        "neverFittedTracks": {
+          "count": 2,
+          "median": 1.5583260886179922,
+          "p80": 1.9486015758764874,
+          "p95": 2.143739319505735,
+          "maximum": 2.2087852340488174
+        },
+        "neverFittedTrackInliers": {
+          "count": 2,
+          "median": 1.5583260886179922,
+          "p80": 1.9486015758764874,
+          "p95": 2.143739319505735,
+          "maximum": 2.2087852340488174
+        }
+      },
+      "aerial_f0001150.jpg": {
+        "allPairs": {
+          "count": 1,
+          "median": 1.3752136858738968,
+          "p80": 1.3752136858738968,
+          "p95": 1.3752136858738968,
+          "maximum": 1.3752136858738968
+        },
+        "neverFittedTracks": {
+          "count": 0
+        },
+        "neverFittedTrackInliers": {
+          "count": 0
+        }
+      },
+      "aerial_f0001250.jpg": {
+        "allPairs": {
+          "count": 491,
+          "median": 0.9211494908013165,
+          "p80": 1.4189670759911948,
+          "p95": 2.1936172038020443,
+          "maximum": 5.265469369717971
+        },
+        "neverFittedTracks": {
+          "count": 166,
+          "median": 0.9362582991091303,
+          "p80": 1.3297714568162462,
+          "p95": 2.4232590012430424,
+          "maximum": 3.6955041605308123
+        },
+        "neverFittedTrackInliers": {
+          "count": 160,
+          "median": 0.9288317830427362,
+          "p80": 1.3254420240563762,
+          "p95": 2.3823227160337463,
+          "maximum": 3.6955041605308123
+        }
+      },
+      "aerial_f0001350.jpg": {
+        "allPairs": {
+          "count": 498,
+          "median": 0.8342843117114798,
+          "p80": 1.2359322849779497,
+          "p95": 1.9260908373325591,
+          "maximum": 2.9908985406574717
+        },
+        "neverFittedTracks": {
+          "count": 165,
+          "median": 0.8511797337539313,
+          "p80": 1.3016791981628801,
+          "p95": 1.9390357010321915,
+          "maximum": 2.98708729091656
+        },
+        "neverFittedTrackInliers": {
+          "count": 160,
+          "median": 0.8426639173237621,
+          "p80": 1.30167919816288,
+          "p95": 1.95056655869133,
+          "maximum": 2.98708729091656
+        }
+      },
+      "aerial_f0002850.jpg": {
+        "allPairs": {
+          "count": 11,
+          "median": 2.4700734123311916,
+          "p80": 3.0245729877074012,
+          "p95": 5.071396027458306,
+          "maximum": 6.790782370208706
+        },
+        "neverFittedTracks": {
+          "count": 5,
+          "median": 2.4700734123311916,
+          "p80": 4.039764221808066,
+          "p95": 6.103027833108545,
+          "maximum": 6.790782370208706
+        },
+        "neverFittedTrackInliers": {
+          "count": 4,
+          "median": 2.208720813656138,
+          "p80": 2.822847921281878,
+          "p95": 3.219719243851398,
+          "maximum": 3.3520096847079057
+        }
+      },
+      "aerial_f0002900.jpg": {
+        "allPairs": {
+          "count": 4,
+          "median": 2.2662180326289105,
+          "p80": 2.4390329312992565,
+          "p95": 2.591225861104686,
+          "maximum": 2.6419568377064957
+        },
+        "neverFittedTracks": {
+          "count": 0
+        },
+        "neverFittedTrackInliers": {
+          "count": 0
+        }
+      },
+      "aerial_f0002950.jpg": {
+        "allPairs": {
+          "count": 5,
+          "median": 2.085126554140298,
+          "p80": 2.266674899955397,
+          "p95": 2.8027636408648946,
+          "maximum": 2.981459887834727
+        },
+        "neverFittedTracks": {
+          "count": 0
+        },
+        "neverFittedTrackInliers": {
+          "count": 0
+        }
+      },
+      "aerial_f0003000.jpg": {
+        "allPairs": {
+          "count": 6,
+          "median": 1.9776451433746125,
+          "p80": 2.2349871828709715,
+          "p95": 3.6329277991983124,
+          "maximum": 4.0989080046407596
+        },
+        "neverFittedTracks": {
+          "count": 1,
+          "median": 1.7232702162761282,
+          "p80": 1.7232702162761282,
+          "p95": 1.7232702162761282,
+          "maximum": 1.7232702162761282
+        },
+        "neverFittedTrackInliers": {
+          "count": 1,
+          "median": 1.7232702162761282,
+          "p80": 1.7232702162761282,
+          "p95": 1.7232702162761282,
+          "maximum": 1.7232702162761282
+        }
+      },
+      "aerial_f0003050.jpg": {
+        "allPairs": {
+          "count": 4,
+          "median": 2.3675130890027973,
+          "p80": 2.955750117421387,
+          "p95": 3.583208233581147,
+          "maximum": 3.792360938967734
+        },
+        "neverFittedTracks": {
+          "count": 0
+        },
+        "neverFittedTrackInliers": {
+          "count": 0
+        }
+      }
+    },
+    "alignmentReport": "artifacts/detailed-reconstruction/boxue/alignment.json",
+    "fullMeshExportReport": "artifacts/detailed-reconstruction/boxue/export-validation.json"
+  },
+  "limitationsZh": [
+    "原观测表面开放、树后和背面缺失，裁剪与QEM不会补洞。",
+    "局部点/面含被观察到的树木、地面和相邻表面，不表示完整建筑实体。",
+    "全分辨率2,802,975面原campus PLY/GLB保留artifacts；web文件仅是明确ROI的观测简化。",
+    "10厘米体素输出代表每体素质心，不是全部原始点，原1,313,468一致点保留。"
+  ],
+  "title": "博学楼 · 局部实景观测表面",
+  "frame": "campus",
+  "mesh": "/reconstruction/detailed/boxue/observed-surfaces.glb",
+  "sourceRefs": [
+    "aerial:49-55.64",
+    "aerial:50",
+    "aerial:52",
+    "aerial:54",
+    "local-sfm:aerial-009",
+    "dense-stereo:aerial-009"
+  ],
+  "observations": "artifacts/detailed-reconstruction/boxue/measurement.json",
+  "alignment": "artifacts/detailed-reconstruction/boxue/alignment.json",
+  "bounds": [
+    [
+      10.000298562480992,
+      -0.9992113327894714,
+      -32.99894673076888
+    ],
+    [
+      57.00919723166054,
+      20.050563608887465,
+      29.015539174665605
+    ]
+  ]
+}

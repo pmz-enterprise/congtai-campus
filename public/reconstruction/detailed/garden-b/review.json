@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "id": "garden-b-immersive017-observed-surface",
+  "status": "partial_observed_surface",
+  "sourceModel": "artifacts/local-sfm-v1/immersive-017/models/1",
+  "selectedModel": 1,
+  "coordinateSystem": "Original immersive-017 model1 COLMAP local frame; arbitrary scale/orientation, not campus registered",
+  "absoluteScaleKnown": false,
+  "georeferenced": false,
+  "uprightTransformApplied": false,
+  "title": "庭园B地面视频 · 多视图观测表面片段",
+  "method": "Original calibrated undistorted camera CPU inverse-depth plane sweep; best-two independent-view 7x7 NCC, uniqueness and >=2 other depth map consistency",
+  "registeredImages": 71,
+  "sparsePoints": 23180,
+  "denseConsistentPoints": 274681,
+  "meshVertices": 89480,
+  "meshTriangles": 106350,
+  "meshBounds": [
+    [
+      -5.150660686194897,
+      -3.208802404503028,
+      -2.7351784333586697
+    ],
+    [
+      6.075563816685836,
+      1.0301321372389796,
+      13.333342704252493
+    ]
+  ],
+  "pointBounds": [
+    [
+      -5.559069633483887,
+      -3.3375701904296875,
+      -3.1163737773895264
+    ],
+    [
+      7.2063493728637695,
+      1.042340636253357,
+      13.367206573486328
+    ]
+  ],
+  "robustFramingBounds": [
+    [
+      -4.630207633972168,
+      -2.1646341800689695,
+      -1.3811423778533936
+    ],
+    [
+      4.789201259613043,
+      0.8468973636627203,
+      11.989454460144044
+    ]
+  ],
+  "robustFramingPolicy": "2–98 percentile for viewing only; all original points/triangles remain available.",
+  "viewUp": [
+    0.0038355162763327602,
+    -0.999982720724802,
+    0.004455004682012917
+  ],
+  "referenceCamera": {
+    "sourceImage": "immersive_f0010600.jpg",
+    "seconds": 353.33332151837783,
+    "position": [
+      -0.9090489584341852,
+      -0.03164957400684994,
+      1.285741101121465
+    ],
+    "up": [
+      0.0038355162763327602,
+      -0.999982720724802,
+      0.004455004682012917
+    ],
+    "target": [
+      2.1856070732106025,
+      -0.003903527298639624,
+      4.849365570857234
+    ],
+    "verticalFovDegrees": 37.323311045731046,
+    "qualificationZh": "取自原片真实相机；up沿图像上方，仅供局部查看，不是校园北向或地面。"
+  },
+  "sourceCameras": "/reconstruction/detailed/garden-b/cameras.json",
+  "assets": {
+    "observed-surfaces.glb": {
+      "url": "/reconstruction/detailed/garden-b/observed-surfaces.glb",
+      "bytes": 4498824,
+      "sha256": "5a3d6490d08099e9efe1c0566cf56ff0d8a318f6127e4df9423431f5f7dcb173"
+    },
+    "observed-surfaces.ply": {
+      "url": "/reconstruction/detailed/garden-b/observed-surfaces.ply",
+      "bytes": 5946355,
+      "sha256": "bd1681eab3f8a6ad49fb1b72c69a3df56aae688a910cf385162b80068b1a42c1"
+    },
+    "dense-consistent.ply": {
+      "url": "/reconstruction/detailed/garden-b/dense-consistent.ply",
+      "bytes": 4120395,
+      "sha256": "5d1958c703b2a8e4c5962a51b18232575b1846efb94ff64e8caf62edb0919c94"
+    },
+    "metrics.json": {
+      "url": "/reconstruction/detailed/garden-b/metrics.json",
+      "bytes": 26183,
+      "sha256": "5e92c22331dba207a51c00642e7c33a2cf075a389b2cb697559b10abc88709ea"
+    },
+    "mesh-metrics.json": {
+      "url": "/reconstruction/detailed/garden-b/mesh-metrics.json",
+      "bytes": 3727,
+      "sha256": "02c10735fc9aadbe22f591f21c62b48474e16b6b4cdfc7f4c2f6e39761533aa2"
+    }
+  },
+  "images": [
+    {
+      "seconds": 339.9999886308919,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010200.jpg",
+      "camera": {
+        "image": "immersive_f0010200.jpg",
+        "seconds": 339.9999886308919,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.1284945616858022,
+            -0.03165787534948847,
+            0.991204785372594,
+            3.856117771431933
+          ],
+          [
+            0.3156758424971926,
+            0.9488076748191691,
+            -0.010618788439821142,
+            -1.290212282410687
+          ],
+          [
+            -0.9401265393982139,
+            0.3142638622759516,
+            0.13191025277263513,
+            3.7338722143096974
+          ]
+        ],
+        "center": [
+          3.4221110497953604,
+          0.17281870812433153,
+          -4.328438906883324
+        ]
+      }
+    },
+    {
+      "seconds": 343.9999884971377,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010320.jpg",
+      "camera": {
+        "image": "immersive_f0010320.jpg",
+        "seconds": 343.9999884971377,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.5582805103056123,
+            -0.07599819588330582,
+            0.8261641156788327,
+            2.2168359213725095
+          ],
+          [
+            0.1292282700303878,
+            0.9916072373178042,
+            0.003891159712092307,
+            -0.32763532000341156
+          ],
+          [
+            -0.819526037437407,
+            0.10459140080061323,
+            0.5634161098519523,
+            2.904778705464394
+          ]
+        ],
+        "center": [
+          1.1852652382790316,
+          0.18954621128962154,
+          -3.466794525441873
+        ]
+      }
+    },
+    {
+      "seconds": 348.99998832994487,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010470.jpg",
+      "camera": {
+        "image": "immersive_f0010470.jpg",
+        "seconds": 348.99998832994487,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.9982938769213698,
+            -0.03142819507597348,
+            0.049209794305274786,
+            1.1947439281393968
+          ],
+          [
+            0.03297401765113996,
+            0.9989777321689892,
+            -0.030922561188322383,
+            -0.2381720009624829
+          ],
+          [
+            -0.04818764843031053,
+            0.03249244811905973,
+            0.9983096670642767,
+            1.38373710491882
+          ]
+        ],
+        "center": [
+          -1.1181730230549969,
+          0.2305161645350586,
+          -1.4475561197403168
+        ]
+      }
+    },
+    {
+      "seconds": 353.33332151837783,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010600.jpg",
+      "camera": {
+        "image": "immersive_f0010600.jpg",
+        "seconds": 353.33332151837783,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.7550406076946033,
+            -2.5078590442137233e-05,
+            -0.6556780308224673,
+            1.5294002776044222
+          ],
+          [
+            -0.0038355162763327602,
+            0.999982720724802,
+            -0.004455004682012917,
+            0.03389033767444568
+          ],
+          [
+            0.6556668129065694,
+            0.005878573201642723,
+            0.7550274649508155,
+            -0.3745505564726314
+          ]
+        ],
+        "center": [
+          -0.9090489584341852,
+          -0.03164957400684994,
+          1.285741101121465
+        ]
+      }
+    },
+    {
+      "seconds": 357.9999880289979,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010740.jpg",
+      "camera": {
+        "image": "immersive_f0010740.jpg",
+        "seconds": 357.9999880289979,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.9005652101936675,
+            0.06990604023450687,
+            -0.4290634541971233,
+            2.0023586485668416
+          ],
+          [
+            -0.03817216374534453,
+            0.9958897142855685,
+            0.08213746340865005,
+            -0.02687848056571929
+          ],
+          [
+            0.43304178563255763,
+            -0.05759186156862989,
+            0.8995320946899148,
+            -3.3167868180613924
+          ]
+        ],
+        "center": [
+          -0.367973260735252,
+          -0.30422888919805013,
+          3.8449028426001814
+        ]
+      }
+    },
+    {
+      "seconds": 361.9999878952437,
+      "src": "/reconstruction/detailed/garden-b/immersive_f0010860.jpg",
+      "camera": {
+        "image": "immersive_f0010860.jpg",
+        "seconds": 361.9999878952437,
+        "cameraModel": "SIMPLE_RADIAL",
+        "cameraParameters": [
+          1065.922627600146,
+          640.0,
+          360.0,
+          0.01814135373047972
+        ],
+        "imageSize": [
+          1280,
+          720
+        ],
+        "worldToCamera": [
+          [
+            0.9115568326386942,
+            -0.02809766200360466,
+            -0.4102129474549075,
+            1.8793911789036934
+          ],
+          [
+            0.05758912711438804,
+            0.9965529976187819,
+            0.05971277397025538,
+            0.14442458049544263
+          ],
+          [
+            0.40712115310791,
+            -0.07805539268334472,
+            0.9100328138947158,
+            -5.7792948075143205
+          ]
+        ],
+        "center": [
+          0.6313840103306406,
+          -0.5422253761385216,
+          6.021674518597341
+        ]
+      }
+    }
+  ],
+  "preview": "/reconstruction/detailed/garden-b/source-comparison.jpg",
+  "qualityZh": "可见小片表面，远未覆盖完整庭园；不是实心校园模型或完整三圆棚/孔子像复原。",
+  "limitationsZh": [
+    "多视图通过的深度像素很少，灰底区域为未重建/遮挡/纹理或基线不足，未封洞。",
+    "细花栏、树叶、栏杆、棚柱及雕像细节可能薄片破碎，源图复投联系表应与模型一并查看。",
+    "此表面仅由视频真实基线产生；全景没有被当成有平移的多台相机。全景姿态若独立通过，才可同坐标对照。",
+    "相机轨迹和原始局部尺度完整保留。未用白模楼体或估计棚柱脚作为深度真值。"
+  ],
+  "priorFailure": {
+    "rectifiedSgbm017": {
+      "consistentPoints": 2824,
+      "meshVertices": 11,
+      "meshTriangles": 5
+    },
+    "rectifiedSgbm018": {
+      "consistentPoints": 60,
+      "status": "too_sparse_for_surface_fusion"
+    }
+  },
+  "sourceProjectionReview": "artifacts/detailed-reconstruction/garden-b-stereo/source-surface-contact.jpg",
+  "depthValidation": {
+    "policy": "Sparse multiview track reprojection used only to validate depth, not to fit/fill it; camera calibration is shared.",
+    "samples": 11060,
+    "medianRelativeDepthError": 0.011621901387937797,
+    "p95RelativeDepthError": 0.056088354014304564,
+    "fractionWithin035": 0.8604882459312839,
+    "url": "/reconstruction/detailed/garden-b/sparse-depth-validation.json"
+  },
+  "stereoSettings": {
+    "width": 960,
+    "depthSamples": 160,
+    "views": 24,
+    "minimumNcc": 0.85,
+    "minimumNccMargin": 0.025,
+    "depthRelativeTolerance": 0.035
+  },
+  "unreconstructedTargetsZh": [
+    "三圆盘棚的平滑棚盖、白圆柱大部分没有可靠表面",
+    "孔子像整体没有在当前模型中完整重建",
+    "细花栏大量断裂，不能据残片认定完整弧线轮廓"
+  ]
+}

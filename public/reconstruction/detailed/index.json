@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "datasets": [
+    {
+      "id": "boxue",
+      "title": "博学楼 · 对齐后的实际表面",
+      "coordinateFrame": "campus",
+      "mesh": "/reconstruction/detailed/boxue/observed-surfaces.glb",
+      "points": "/reconstruction/detailed/boxue/qualified-points.ply",
+      "bounds": {
+        "min": [
+          10,
+          -1,
+          -33
+        ],
+        "max": [
+          57,
+          22,
+          29
+        ]
+      },
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "viewDirection": [
+        0.8,
+        0.9,
+        1
+      ],
+      "summary": "从局部实景网格裁切并简化，保留小片观测与开放缺口。",
+      "evidenceNotes": [
+        "39帧局部SfM与全校共享的真实52秒原帧轨迹对齐；按不同3D轨迹和50/54秒独立帧检查。",
+        "169条留出轨迹三维误差中位约0.094米、95分位约0.386米。仅表示现有坐标内部一致性。",
+        "局部实际点支持南翼内屋面与外墙修正；旧均匀体块不作为扫描真值。"
+      ],
+      "links": [
+        {
+          "title": "原局部表面 PLY",
+          "url": "/reconstruction/detailed/boxue/observed-surfaces.ply"
+        },
+        {
+          "title": "对齐与简化范围",
+          "url": "/reconstruction/detailed/boxue/manifest.json"
+        },
+        {
+          "title": "博学楼原全景",
+          "url": "/panorama.html?scene=9461803bf8443b52"
+        }
+      ],
+      "limitations": [
+        "颜色来自航拍拍摄季节；真实缺面、叶冠和立面遮挡保留。",
+        "表面预览经过保小连通片的简化；不封闭未观测墙面。",
+        "整体米制尺度仍约±15%，不是测绘精度。"
+      ]
+    },
+    {
+      "id": "garden-b",
+      "title": "博学—超越庭园 · 地面局部实景",
+      "coordinateFrame": "local",
+      "mesh": "/reconstruction/detailed/garden-b/observed-surfaces.glb",
+      "points": "/reconstruction/detailed/garden-b/dense-consistent.ply",
+      "summary": "原标定相机多视图深度，仅显示通过一致性检查的实际片段。",
+      "evidenceNotes": [
+        "使用正确的immersive-017/models/1组件，71个已注册相机。",
+        "在原标定相机中进行逆深度平面扫掠；多视图NCC和独立深度一致性共同筛选。",
+        "单个圆棚候选由两实际视频相机的轮廓拟合，第三帧留出检查；原全景核对物件和支柱关系。它不是扫描表面，默认不叠加。"
+      ],
+      "links": [
+        {
+          "title": "庭园原全景",
+          "url": "/panorama.html?scene=4712c49ee900a84f"
+        },
+        {
+          "title": "深度检查与表面范围",
+          "url": "/reconstruction/detailed/garden-b/review.json"
+        },
+        {
+          "title": "圆棚候选的原帧轮廓与误差",
+          "url": "/reconstruction/detailed/garden-b/canopy-candidate.json"
+        }
+      ],
+      "limitations": [
+        "尚未取得全校尺度与位置，不与校园模型强行重合。",
+        "平滑白柱、棚盖及遮挡区域可能缺面；不将碎片称为完整棚架。",
+        "圆棚候选不代表整棚已复原；未复制其他两棚，未补支柱或假厚度。"
+      ],
+      "referenceCamera": {
+        "sourceImage": "immersive_f0010600.jpg",
+        "seconds": 353.33332151837783,
+        "position": [
+          -0.9090489584341852,
+          -0.03164957400684994,
+          1.285741101121465
+        ],
+        "up": [
+          0.0038355162763327602,
+          -0.999982720724802,
+          0.004455004682012917
+        ],
+        "target": [
+          2.1856070732106025,
+          -0.003903527298639624,
+          4.849365570857234
+        ],
+        "verticalFovDegrees": 37.323311045731046,
+        "qualificationZh": "取自原片真实相机；up沿图像上方，仅供局部查看，不是校园北向或地面。"
+      },
+      "up": [
+        0.0038355162763327602,
+        -0.999982720724802,
+        0.004455004682012917
+      ],
+      "bounds": {
+        "min": [
+          -4.630207633972168,
+          -2.1646341800689695,
+          -1.3811423778533936
+        ],
+        "max": [
+          4.789201259613043,
+          0.8468973636627203,
+          11.989454460144044
+        ]
+      },
+      "candidateMesh": "/reconstruction/detailed/garden-b/canopy-candidate.glb",
+      "candidateSource": "/reconstruction/detailed/garden-b/canopy-candidate.json"
+    }
+  ]
+}

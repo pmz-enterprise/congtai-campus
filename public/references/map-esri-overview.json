@@ -1,0 +1,12 @@
+{
+  "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=114.470,36.602,114.495,36.624&bboxSR=4326&size=1600,1600&imageSR=4326&format=png&f=image",
+  "bboxWgs84": [
+    114.47,
+    36.602,
+    114.495,
+    36.624
+  ],
+  "source": "Esri World Imagery",
+  "captureDate": "unknown",
+  "attribution": "Esri, Maxar, Earthstar Geographics, and the GIS User Community"
+}

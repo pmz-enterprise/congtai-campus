@@ -1,0 +1,90 @@
+[
+  {
+    "id": "gate",
+    "title": "老校区校门 · 正面",
+    "image": "/references/gate.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p0.itc.cn/images01/20200610/5631bdf9a17d44ed917638a69289f9dc.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "文章将此图标为学校门口。可见三重白瓷砖方框门、中央红色短连梁及两侧低门房；拍摄年份未标注，不能认定为2017年实拍。",
+    "usage": "校门外形与材质参考；尺寸和2017年状态待核实。"
+  },
+  {
+    "id": "campus",
+    "title": "三重校门 · 仰视",
+    "image": "/references/campus.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p3.itc.cn/images01/20200610/164a2f8f99de485597de409524992c13.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "可与校门正面照相互核对三重递进结构和中央红色连梁。此图拍摄年份未标注。",
+    "usage": "校门纵深结构及林荫入口参考。"
+  },
+  {
+    "id": "science",
+    "title": "科学馆 · 弧形门厅与圆顶",
+    "image": "/references/science.png",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p4.itc.cn/images01/20200610/2d32b4188cbd4ad1b824aae58a54931a.png",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "建筑匾额与文章图注均可识别为科学馆；可见深色弧形门厅、白色瓷砖墙面、屋顶金属圆顶。未展示完整楼体与相邻建筑。",
+    "usage": "科学馆正面特征参考；背面、体量、位置为估算。"
+  },
+  {
+    "id": "library",
+    "title": "图书馆 · 弧形立面",
+    "image": "/references/library.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p5.itc.cn/images01/20200610/482a167ad9b64d9fa0ffa784a75533c8.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "建筑题字与文章图注均可识别为图书馆；可见白色瓷砖曲面、右侧蓝色玻璃幕墙及屋面球形灯。拍摄时间未知。",
+    "usage": "图书馆曲面外观参考；位置按2026-10-26用户提供的2017年在校记忆校正到从北门入校看左侧，即校园东侧。弧形正面玻璃与白墙的左右位置及门厅细部按用户同日澄清调整，楼位、体量和朝向维持东移后的初始状态。该照片本身不提供位置证明；精确足迹、楼后结构和尺寸仍为估算，校正证据见alumni-memory-2017。"
+  },
+  {
+    "id": "ivy",
+    "title": "老楼 · 爬山虎立面",
+    "image": "/references/ivy.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p6.itc.cn/images01/20200610/be5e24ee411348c4b8693a869fe932c9.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "可见约三层旧楼及密集爬山虎、矩形窗、空调外机和底层窗栏。文章未给出该楼正式名称。",
+    "usage": "旧楼立面与植被参考；楼名、用途和位置尚未确认。"
+  },
+  {
+    "id": "lane",
+    "title": "林荫路 · 老楼入口",
+    "image": "/references/lane.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p8.itc.cn/images01/20200610/3213d95955fe48098be708a087513f4c.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "可见树列、旧砖楼、入口门罩和球形路灯；不足以确定道路的朝向与全校道路网。",
+    "usage": "林荫步道、旧楼门厅和路灯的景观参考。"
+  },
+  {
+    "id": "sports",
+    "title": "运动场 · 草坪活动",
+    "image": "/references/sports.png",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p6.itc.cn/images01/20200610/7720723d4a6c4124b8e73bea0f333938.png",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "可见人工草坪、场地围网、邻侧两层坡屋顶建筑与城市高层背景。未显示完整场地边界，不能据此认定为400米标准田径场。",
+    "usage": "小型草坪活动场参考；面积、跑道及2017年状态未确认。"
+  },
+  {
+    "id": "flag",
+    "title": "操场 · 升旗视角",
+    "image": "/references/flag.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/400929488_100275353",
+    "imageUrl": "https://p8.itc.cn/images01/20200610/2173f0fa898941508b82f71d9b3137fd.jpeg",
+    "publishedAt": "2020-06-10",
+    "capturedAt": null,
+    "note": "可见草坪、旗杆及一座两层浅色楼，右侧带敞开台口；建筑正式名称和相对方位未确认。",
+    "usage": "操场邻楼、旗杆与台口的外观参考。"
+  }
+]

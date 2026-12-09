@@ -1,0 +1,2899 @@
+{
+  "schemaVersion": 1,
+  "entityId": "boxue",
+  "status": "measured-source-supported-proposals-await-root-review",
+  "sourceAlignment": "artifacts/detailed-reconstruction/boxue/alignment.json",
+  "sourceMeasurements": "artifacts/detailed-reconstruction/boxue/measurement.json",
+  "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "localToCampus": {
+    "scale": 3.3564685230613938,
+    "rotation": [
+      [
+        0.8584740081421113,
+        0.3182466648732399,
+        -0.40217090601071215
+      ],
+      [
+        0.006767637682989212,
+        -0.7911387599155504,
+        -0.611599265564859
+      ],
+      [
+        -0.5128124183603683,
+        0.5223203259077163,
+        -0.6813258403429647
+      ]
+    ],
+    "translation": [
+      67.9431694035348,
+      53.51399610597566,
+      44.770620835617024
+    ]
+  },
+  "sourceBaseline": "src/data/reconstructed-frame.json",
+  "baselineObject": {
+    "id": "boxue",
+    "name": "博学楼",
+    "type": "building",
+    "parts": [
+      {
+        "id": "boxue-north-wing",
+        "name": "north-wing",
+        "polygon": [
+          [
+            16.4,
+            -25.84
+          ],
+          [
+            46.925,
+            -27.071
+          ],
+          [
+            47.153,
+            -21.409
+          ],
+          [
+            16.628,
+            -20.179
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "high-wing",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响"
+      },
+      {
+        "id": "boxue-south-wing",
+        "name": "south-wing",
+        "polygon": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            48.268,
+            6.246
+          ],
+          [
+            19.761,
+            7.396
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "high-wing",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响"
+      },
+      {
+        "id": "boxue-west-cross-wing",
+        "name": "west-cross-wing",
+        "polygon": [
+          [
+            16.4,
+            -25.84
+          ],
+          [
+            23.034,
+            -26.107
+          ],
+          [
+            24.109,
+            0.561
+          ],
+          [
+            17.475,
+            0.829
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "high-wing",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响"
+      },
+      {
+        "id": "boxue-north-open-gallery",
+        "name": "north-open-gallery",
+        "polygon": [
+          [
+            24.911,
+            -20.513
+          ],
+          [
+            47.153,
+            -21.409
+          ],
+          [
+            47.22,
+            -19.761
+          ],
+          [
+            24.978,
+            -18.864
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "open-gallery",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响",
+        "structure": "open",
+        "supportSpacing": 3.8
+      },
+      {
+        "id": "boxue-south-open-gallery",
+        "name": "south-open-gallery",
+        "polygon": [
+          [
+            25.692,
+            -1.154
+          ],
+          [
+            47.934,
+            -2.05
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            25.758,
+            0.495
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "open-gallery",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响",
+        "structure": "open",
+        "supportSpacing": 3.8
+      },
+      {
+        "id": "boxue-west-open-gallery",
+        "name": "west-open-gallery",
+        "polygon": [
+          [
+            23.329,
+            -18.797
+          ],
+          [
+            24.978,
+            -18.864
+          ],
+          [
+            25.692,
+            -1.154
+          ],
+          [
+            24.043,
+            -1.087
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "open-gallery",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响",
+        "structure": "open",
+        "supportSpacing": 3.8
+      },
+      {
+        "id": "boxue-low-front-gallery",
+        "name": "low-front-gallery",
+        "polygon": [
+          [
+            47.113,
+            -22.421
+          ],
+          [
+            50.238,
+            -22.547
+          ],
+          [
+            51.321,
+            4.325
+          ],
+          [
+            48.196,
+            4.451
+          ]
+        ],
+        "height": 7.148,
+        "baseY": 0,
+        "kind": "low-gallery",
+        "floors": 2,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响；低翼全跨度按其自有屋缘反投影，不截成内院净宽",
+        "structure": "open",
+        "supportSpacing": 3.8
+      }
+    ],
+    "courtyards": [
+      {
+        "polygon": [
+          [
+            24.978,
+            -18.864
+          ],
+          [
+            47.22,
+            -19.761
+          ],
+          [
+            47.934,
+            -2.05
+          ],
+          [
+            25.692,
+            -1.154
+          ]
+        ]
+      }
+    ],
+    "rotationObserved": {
+      "radians": -0.0402974291971398,
+      "degrees": -2.308872618223368,
+      "policy": "Separate per-building local orthogonal fit. Coordinates already rotated; do not apply this as a second Object3D rotation.",
+      "sourceEdges": [
+        {
+          "featureId": "boxue-left-52",
+          "vertices": [
+            0,
+            1
+          ],
+          "observedAngleDegrees": 0.8861629911709981
+        },
+        {
+          "featureId": "boxue-near-52",
+          "vertices": [
+            0,
+            3
+          ],
+          "observedAngleDegrees": -1.4753816991206277
+        },
+        {
+          "featureId": "boxue-near-52",
+          "vertices": [
+            1,
+            2
+          ],
+          "observedAngleDegrees": -3.142363537326108
+        },
+        {
+          "featureId": "boxue-far-52",
+          "vertices": [
+            2,
+            3
+          ],
+          "observedAngleDegrees": -4.781409987804849
+        }
+      ]
+    },
+    "evidence": [
+      "video-aerial-layout",
+      "video-immersive-season"
+    ],
+    "reliability": {
+      "level": "structural_estimate",
+      "horizontal": "Roof outlines reverse-projected with independent real-ground frame; walls at ground/eaves offsets unmeasured. Part junctions orthogonally regularized, no satellite slant copied.",
+      "height": "Approximate from source sparse-track ROIs; whole-campus metric scale still loose +/-15%.",
+      "lowWing": "低廊ROI10条实际源track，修剪后屋面中位7.148m，9点6.88–7.51m，1点11.53m长尾；约高翼一半。开敞结构可见，低层内部房间不推断。",
+      "galleryWidth": "1.65m estimated structural strip; not independently triangulated. Separate open slab/column parts avoid solid inner courtyard walls.",
+      "unobservedConnections": "No additional link to independent dormitory or field-side long block."
+    },
+    "measurementEvidence": {
+      "sourceFeatures": [
+        "boxue-near-52",
+        "boxue-left-52",
+        "boxue-far-52",
+        "boxue-low-open-52"
+      ],
+      "originalProjectedRoofPolygons": {
+        "boxue-near-52": [
+          [
+            19.753,
+            7.198
+          ],
+          [
+            25.33,
+            -0.818
+          ],
+          [
+            47.352,
+            -2.027
+          ],
+          [
+            46.97,
+            6.497
+          ]
+        ],
+        "boxue-left-52": [
+          [
+            16.111,
+            1.353
+          ],
+          [
+            16.512,
+            -24.572
+          ],
+          [
+            25.405,
+            -18.794
+          ],
+          [
+            24.869,
+            -1.225
+          ]
+        ],
+        "boxue-far-52": [
+          [
+            16.447,
+            -24.664
+          ],
+          [
+            47.459,
+            -28.27
+          ],
+          [
+            47.768,
+            -20.754
+          ],
+          [
+            25.352,
+            -18.879
+          ]
+        ],
+        "boxue-low-open-52": [
+          [
+            47.285,
+            -22.428
+          ],
+          [
+            50.668,
+            -22.209
+          ],
+          [
+            50.905,
+            4.342
+          ],
+          [
+            48.159,
+            3.497
+          ]
+        ]
+      },
+      "heightFits": {
+        "boxue-near-52": {
+          "trackIds": [
+            35885,
+            35248,
+            35250,
+            35255,
+            35256,
+            35374,
+            35383,
+            35388,
+            35389,
+            35390,
+            35394,
+            35901,
+            35508,
+            35511,
+            35512,
+            35513,
+            35515,
+            35516,
+            35517,
+            35518,
+            35525,
+            35526,
+            35937,
+            35639,
+            35640
+          ],
+          "trackCount": 25,
+          "retainedTrackIds": [
+            35885,
+            35248,
+            35250,
+            35255,
+            35256,
+            35374,
+            35383,
+            35388,
+            35389,
+            35390,
+            35394,
+            35901,
+            35508,
+            35511,
+            35512,
+            35513,
+            35515,
+            35516,
+            35517,
+            35518,
+            35525,
+            35526,
+            35937,
+            35639,
+            35640
+          ],
+          "heightMedianBeforeTrim": 14.223199555157656,
+          "heightMAD": 0.05110178827240475,
+          "heightP10P90": [
+            14.114379996555954,
+            14.292018976244234
+          ]
+        },
+        "boxue-left-52": {
+          "trackIds": [
+            35188,
+            35882,
+            35899,
+            35227,
+            35315,
+            35318,
+            35337,
+            35339,
+            35917,
+            35477,
+            35479,
+            35918,
+            35618,
+            35622
+          ],
+          "trackCount": 14,
+          "retainedTrackIds": [
+            35188,
+            35882,
+            35899,
+            35227,
+            35315,
+            35318,
+            35337,
+            35339,
+            35917,
+            35477,
+            35479,
+            35918,
+            35622
+          ],
+          "heightMedianBeforeTrim": 13.769817434529791,
+          "heightMAD": 0.22141966543211566,
+          "heightP10P90": [
+            13.544608540192502,
+            14.170369010077863
+          ]
+        },
+        "boxue-far-52": {
+          "trackIds": [
+            35199,
+            35204,
+            35205,
+            35208,
+            35210,
+            35213,
+            35216,
+            35321,
+            35325,
+            35326,
+            35327,
+            35328,
+            35329,
+            35330,
+            35932,
+            35595,
+            35601,
+            35602,
+            35605,
+            35609,
+            35729
+          ],
+          "trackCount": 21,
+          "retainedTrackIds": [
+            35204,
+            35205,
+            35208,
+            35210,
+            35213,
+            35216,
+            35321,
+            35325,
+            35326,
+            35327,
+            35328,
+            35329,
+            35330,
+            35932,
+            35595,
+            35601,
+            35602,
+            35605,
+            35609,
+            35729
+          ],
+          "heightMedianBeforeTrim": 13.715740793282315,
+          "heightMAD": 0.1530531952507701,
+          "heightP10P90": [
+            13.477944030799101,
+            13.951871908246375
+          ]
+        },
+        "boxue-low-open-52": {
+          "trackIds": [
+            35237,
+            35373,
+            35507,
+            35534,
+            35635,
+            35693,
+            35695,
+            35741,
+            35855,
+            35866
+          ],
+          "trackCount": 10,
+          "retainedTrackIds": [
+            35237,
+            35373,
+            35507,
+            35635,
+            35693,
+            35695,
+            35741,
+            35855,
+            35866
+          ],
+          "heightMedianBeforeTrim": 7.234063091563833,
+          "heightMAD": 0.20311187354761273,
+          "heightP10P90": [
+            6.922889219313285,
+            7.911470350211125
+          ]
+        }
+      },
+      "lowOriginalProjectedPolygon": [
+        [
+          47.285,
+          -22.428
+        ],
+        [
+          50.668,
+          -22.209
+        ],
+        [
+          50.905,
+          4.342
+        ],
+        [
+          48.159,
+          3.497
+        ]
+      ],
+      "lowHeightEstimate": 7.148,
+      "highRoofEstimate": 13.768,
+      "courtyardDimensionsLocal": [
+        22.260105918786675,
+        17.72462253641492
+      ],
+      "lowHighRatio": 0.5191748983149331,
+      "fitAnnotationPath": "reference/spatial-layout/buildings/u-roof-observations.json",
+      "sourceHeightTrackRecords": {
+        "boxue-near-52": [
+          {
+            "pointId": 35885,
+            "heightCampus": 14.203062396534861,
+            "errorPixels": 0.022815026819205855,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35248,
+            "heightCampus": 14.219904601912674,
+            "errorPixels": 0.2138173888985415,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35250,
+            "heightCampus": 14.216647448822798,
+            "errorPixels": 0.26150822028366555,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35255,
+            "heightCampus": 14.274301343430075,
+            "errorPixels": 0.31286938417234345,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35256,
+            "heightCampus": 14.263467587061726,
+            "errorPixels": 0.19555750287930176,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35374,
+            "heightCampus": 14.197039439654084,
+            "errorPixels": 0.22151759116425174,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35383,
+            "heightCampus": 14.278048462088648,
+            "errorPixels": 0.3404121002298323,
+            "trackLength": 4,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35388,
+            "heightCampus": 14.300378979871653,
+            "errorPixels": 0.324342603540942,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35389,
+            "heightCampus": 14.262900930898802,
+            "errorPixels": 0.17975344957159564,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35390,
+            "heightCampus": 14.324961071080757,
+            "errorPixels": 0.33923646451152234,
+            "trackLength": 4,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35394,
+            "heightCampus": 14.27682390934504,
+            "errorPixels": 0.07623529750744762,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35901,
+            "heightCampus": 14.1485099853873,
+            "errorPixels": 0.013260466554543406,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35508,
+            "heightCampus": 14.19199723372639,
+            "errorPixels": 0.5643728359209447,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35511,
+            "heightCampus": 14.208396193397341,
+            "errorPixels": 0.3544200793946495,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35512,
+            "heightCampus": 14.251992450383746,
+            "errorPixels": 0.7277939717954673,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35513,
+            "heightCampus": 14.265824292115695,
+            "errorPixels": 0.20925287220423763,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35515,
+            "heightCampus": 14.238106472822572,
+            "errorPixels": 0.3772718466307119,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35516,
+            "heightCampus": 14.332497415453602,
+            "errorPixels": 0.189275914733952,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35517,
+            "heightCampus": 14.16892208754009,
+            "errorPixels": 0.4653420034261028,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35518,
+            "heightCampus": 14.133426027091339,
+            "errorPixels": 0.49707190632247444,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35525,
+            "heightCampus": 14.101682642865697,
+            "errorPixels": 0.2783843556347662,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35526,
+            "heightCampus": 14.101682642865697,
+            "errorPixels": 0.2783843556347662,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35937,
+            "heightCampus": 13.976814032240547,
+            "errorPixels": 0.09483466601068044,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35639,
+            "heightCampus": 14.279478970803119,
+            "errorPixels": 0.555927351913538,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35640,
+            "heightCampus": 14.223199555157656,
+            "errorPixels": 0.48474373363254014,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          }
+        ],
+        "boxue-left-52": [
+          {
+            "pointId": 35188,
+            "heightCampus": 13.55787084136061,
+            "errorPixels": 0.35588817940762435,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35882,
+            "heightCampus": 13.695642881633127,
+            "errorPixels": 0.4312573679456245,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35899,
+            "heightCampus": 14.180327306138963,
+            "errorPixels": 0.8507190475839783,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35227,
+            "heightCampus": 14.07944548221839,
+            "errorPixels": 0.42017007715175136,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35315,
+            "heightCampus": 13.720637003260904,
+            "errorPixels": 0.18406802510872997,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35318,
+            "heightCampus": 13.578128477652413,
+            "errorPixels": 0.336604608093997,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35337,
+            "heightCampus": 13.889217459076917,
+            "errorPixels": 0.24562997534005634,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35339,
+            "heightCampus": 13.771339704526618,
+            "errorPixels": 0.3754547296081287,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35917,
+            "heightCampus": 13.28990111283533,
+            "errorPixels": 0.18905705092075392,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35477,
+            "heightCampus": 13.53892469683474,
+            "errorPixels": 0.8528646185819625,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35479,
+            "heightCampus": 13.768295164532972,
+            "errorPixels": 0.21913998846842897,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35918,
+            "heightCampus": 14.018199366280975,
+            "errorPixels": 0.40682080621401173,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35618,
+            "heightCampus": 14.688649232056463,
+            "errorPixels": 0.38768397773993946,
+            "trackLength": 3,
+            "retainedByHeightTrim": false
+          },
+          {
+            "pointId": 35622,
+            "heightCampus": 14.147132985935272,
+            "errorPixels": 1.0697396421001113,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          }
+        ],
+        "boxue-far-52": [
+          {
+            "pointId": 35199,
+            "heightCampus": 13.251228146930522,
+            "errorPixels": 0.21463260275681986,
+            "trackLength": 2,
+            "retainedByHeightTrim": false
+          },
+          {
+            "pointId": 35204,
+            "heightCampus": 13.804942520001212,
+            "errorPixels": 0.5209664372623954,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35205,
+            "heightCampus": 13.374861367481557,
+            "errorPixels": 0.22072364470269687,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35208,
+            "heightCampus": 13.81282876284233,
+            "errorPixels": 0.6515224365020543,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35210,
+            "heightCampus": 13.634456310334592,
+            "errorPixels": 0.21859759539161217,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35213,
+            "heightCampus": 13.862984086047078,
+            "errorPixels": 0.12896014724402924,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35216,
+            "heightCampus": 13.68305024473603,
+            "errorPixels": 0.3366208065058455,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35321,
+            "heightCampus": 13.715740793282315,
+            "errorPixels": 0.3912129277096716,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35325,
+            "heightCampus": 13.559159778501545,
+            "errorPixels": 0.3890679788356169,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35326,
+            "heightCampus": 13.477944030799101,
+            "errorPixels": 0.22715119471749542,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35327,
+            "heightCampus": 14.062575308783103,
+            "errorPixels": 0.565171952433656,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35328,
+            "heightCampus": 13.665175103216264,
+            "errorPixels": 0.20904636628207104,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35329,
+            "heightCampus": 13.813700362847058,
+            "errorPixels": 0.24720203102494628,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35330,
+            "heightCampus": 13.55841761880803,
+            "errorPixels": 0.48777883133101557,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35932,
+            "heightCampus": 14.151043167871244,
+            "errorPixels": 0.10426165209704676,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35595,
+            "heightCampus": 13.718303528354113,
+            "errorPixels": 0.2185050556198372,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35601,
+            "heightCampus": 13.893975038238999,
+            "errorPixels": 0.5287067722919919,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35602,
+            "heightCampus": 13.692097291191558,
+            "errorPixels": 0.17060890443655966,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35605,
+            "heightCampus": 13.868793988533085,
+            "errorPixels": 0.4680088746961368,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35609,
+            "heightCampus": 13.951871908246375,
+            "errorPixels": 0.37467181733285587,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35729,
+            "heightCampus": 13.540692682139039,
+            "errorPixels": 0.8682708093776977,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          }
+        ],
+        "boxue-low-open-52": [
+          {
+            "pointId": 35237,
+            "heightCampus": 7.001831521922249,
+            "errorPixels": 0.14431729061218057,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35373,
+            "heightCampus": 6.884738922871357,
+            "errorPixels": 0.056125030820612605,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35507,
+            "heightCampus": 7.384070710433477,
+            "errorPixels": 0.8717393619884528,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35534,
+            "heightCampus": 11.531125755694625,
+            "errorPixels": 0.7512021401529492,
+            "trackLength": 2,
+            "retainedByHeightTrim": false
+          },
+          {
+            "pointId": 35635,
+            "heightCampus": 7.1475672251416995,
+            "errorPixels": 0.10021776297765897,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35693,
+            "heightCampus": 7.509286416268516,
+            "errorPixels": 0.47709867355075836,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35695,
+            "heightCampus": 6.927128141140166,
+            "errorPixels": 0.49329657980177005,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35741,
+            "heightCampus": 7.060070914110192,
+            "errorPixels": 0.32078560004955364,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35855,
+            "heightCampus": 7.320558957985966,
+            "errorPixels": 1.054122911851726,
+            "trackLength": 3,
+            "retainedByHeightTrim": true
+          },
+          {
+            "pointId": 35866,
+            "heightCampus": 7.338740036788323,
+            "errorPixels": 0.44996195523854765,
+            "trackLength": 2,
+            "retainedByHeightTrim": true
+          }
+        ]
+      },
+      "lowRectification": {
+        "originalPolygonRetained": true,
+        "earlierCourtOnlySpanRejected": true,
+        "spanPolicy": "Use full low-roof polygon extent in its own building frame; low front extends past clear courtyard and beside the high-wing ends."
+      }
+    },
+    "buildingType": "courtyard-teaching-building"
+  },
+  "partComparisons": [
+    {
+      "partId": "boxue-north-wing",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          16.4,
+          -25.84
+        ],
+        [
+          46.925,
+          -27.071
+        ],
+        [
+          47.153,
+          -21.409
+        ],
+        [
+          16.628,
+          -20.179
+        ]
+      ],
+      "measurementIds": [
+        "boxue-far-52",
+        "north-inner-door-wall"
+      ],
+      "noteZh": "独立屋面实点均值与高度分布另存；不把所有高翼统一抬至南翼值。"
+    },
+    {
+      "partId": "boxue-south-wing",
+      "status": "measured-source-supports-targeted-proposal",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          19.493,
+          0.748
+        ],
+        [
+          48.0,
+          -0.402
+        ],
+        [
+          48.268,
+          6.246
+        ],
+        [
+          19.761,
+          7.396
+        ]
+      ],
+      "measurementIds": [
+        "boxue-near-52",
+        "south-outer-wall-visible"
+      ],
+      "noteZh": "独立屋面实点均值与高度分布另存；不把所有高翼统一抬至南翼值。"
+    },
+    {
+      "partId": "boxue-west-cross-wing",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          16.4,
+          -25.84
+        ],
+        [
+          23.034,
+          -26.107
+        ],
+        [
+          24.109,
+          0.561
+        ],
+        [
+          17.475,
+          0.829
+        ]
+      ],
+      "measurementIds": [
+        "boxue-left-52"
+      ],
+      "noteZh": "独立屋面实点均值与高度分布另存；不把所有高翼统一抬至南翼值。"
+    },
+    {
+      "partId": "boxue-north-open-gallery",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          24.911,
+          -20.513
+        ],
+        [
+          47.153,
+          -21.409
+        ],
+        [
+          47.22,
+          -19.761
+        ],
+        [
+          24.978,
+          -18.864
+        ]
+      ],
+      "measurementIds": [
+        "north-inner-gallery-upper-front",
+        "north-inner-gallery-middle-front",
+        "north-inner-gallery-lower-front"
+      ],
+      "noteZh": "内廊宽度/层高及遮挡侧仍含混合表面，不把蓝色栏杆整体中位Y当作楼板；本轮保持原分段。"
+    },
+    {
+      "partId": "boxue-south-open-gallery",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          25.692,
+          -1.154
+        ],
+        [
+          47.934,
+          -2.05
+        ],
+        [
+          48.0,
+          -0.402
+        ],
+        [
+          25.758,
+          0.495
+        ]
+      ],
+      "measurementIds": [],
+      "noteZh": "内廊宽度/层高及遮挡侧仍含混合表面，不把蓝色栏杆整体中位Y当作楼板；本轮保持原分段。"
+    },
+    {
+      "partId": "boxue-west-open-gallery",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 13.768,
+      "currentPolygon": [
+        [
+          23.329,
+          -18.797
+        ],
+        [
+          24.978,
+          -18.864
+        ],
+        [
+          25.692,
+          -1.154
+        ],
+        [
+          24.043,
+          -1.087
+        ]
+      ],
+      "measurementIds": [
+        "west-inner-gallery-visible"
+      ],
+      "noteZh": "内廊宽度/层高及遮挡侧仍含混合表面，不把蓝色栏杆整体中位Y当作楼板；本轮保持原分段。"
+    },
+    {
+      "partId": "boxue-low-front-gallery",
+      "status": "supported-no-automatic-change",
+      "currentHeight": 7.148,
+      "currentPolygon": [
+        [
+          47.113,
+          -22.421
+        ],
+        [
+          50.238,
+          -22.547
+        ],
+        [
+          51.321,
+          4.325
+        ],
+        [
+          48.196,
+          4.451
+        ]
+      ],
+      "measurementIds": [
+        "boxue-low-open-52",
+        "low-front-terrace-top-visible"
+      ],
+      "noteZh": "内廊宽度/层高及遮挡侧仍含混合表面，不把蓝色栏杆整体中位Y当作楼板；本轮保持原分段。"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "boxue-south-visible-wall-and-roof",
+      "partId": "boxue-south-wing",
+      "status": "observed-plane-supported-review-proposal-not-applied",
+      "originalPart": {
+        "id": "boxue-south-wing",
+        "name": "south-wing",
+        "polygon": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            48.268,
+            6.246
+          ],
+          [
+            19.761,
+            7.396
+          ]
+        ],
+        "height": 13.768,
+        "baseY": 0,
+        "kind": "high-wing",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响"
+      },
+      "revisedPart": {
+        "id": "boxue-south-wing",
+        "name": "south-wing",
+        "polygon": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            48.268,
+            7.372
+          ],
+          [
+            19.761,
+            7.367
+          ]
+        ],
+        "height": 14.165,
+        "baseY": 0,
+        "kind": "high-wing",
+        "floors": 4,
+        "evidence": [
+          "video-aerial-layout",
+          "video-immersive-season"
+        ],
+        "reliability": "屋缘反投影后按本楼正交轴约束的结构近似；高度受全局尺度约±15%影响"
+      },
+      "changedPolygonIndices": [
+        2,
+        3
+      ],
+      "preservedPolygonIndices": [
+        0,
+        1
+      ],
+      "cornerDisplacementsMetres": [
+        0.0,
+        0.0,
+        1.1258517050524661,
+        0.02881286392871818
+      ],
+      "heightChangeMetres": 0.39699999999999847,
+      "heightMeasurement": {
+        "id": "boxue-near-52",
+        "kind": "roof",
+        "polygons": [
+          [
+            [
+              369,
+              309
+            ],
+            [
+              447,
+              289
+            ],
+            [
+              580,
+              325
+            ],
+            [
+              533,
+              358
+            ]
+          ],
+          [
+            [
+              615,
+              345
+            ],
+            [
+              708,
+              369
+            ],
+            [
+              678,
+              399
+            ],
+            [
+              570,
+              373
+            ]
+          ]
+        ],
+        "currentPartId": "boxue-south-wing",
+        "sourceImage": "aerial_f0001300.jpg",
+        "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+        "sparseTracks": [
+          14691,
+          14261,
+          4640,
+          2461,
+          2462,
+          7915,
+          632,
+          633,
+          9075,
+          644,
+          9076,
+          128,
+          6234,
+          138,
+          139,
+          141,
+          8682,
+          585,
+          587,
+          588,
+          6573,
+          592,
+          11716,
+          8686,
+          8414,
+          11634,
+          623,
+          7553,
+          116,
+          635,
+          637,
+          640,
+          641,
+          7066,
+          647,
+          21025,
+          15527,
+          7922,
+          7923,
+          3133,
+          666,
+          3136,
+          3140,
+          3044,
+          1053,
+          1370,
+          1077,
+          1078,
+          1079,
+          1080,
+          3550,
+          1087,
+          1085,
+          1088,
+          18331,
+          1092,
+          12805,
+          7214,
+          3539,
+          8850,
+          1373,
+          1374,
+          8906
+        ],
+        "sparseCampusPoints": [
+          [
+            27.0199662650651,
+            14.301030118966786,
+            5.449329584093867
+          ],
+          [
+            26.785361962570313,
+            14.078059217521854,
+            5.206937925523043
+          ],
+          [
+            33.18355329108577,
+            13.957229171322112,
+            2.2489089804767133
+          ],
+          [
+            41.128053233768895,
+            14.133840949562511,
+            2.2501575398225455
+          ],
+          [
+            41.104169528549704,
+            14.079565945555025,
+            2.191944435302638
+          ],
+          [
+            41.74117163070137,
+            14.189220270504997,
+            2.3530704512470564
+          ],
+          [
+            41.44804463902984,
+            14.192584560147523,
+            2.6317059961853673
+          ],
+          [
+            41.437527130056566,
+            14.184537018500514,
+            2.6211876089588912
+          ],
+          [
+            39.118863049885476,
+            14.303606234211287,
+            4.957860762757782
+          ],
+          [
+            39.76785094539663,
+            14.128282152913357,
+            4.505230661600805
+          ],
+          [
+            40.855897975600456,
+            13.957508603421537,
+            3.7600244166941152
+          ],
+          [
+            41.59125446788693,
+            14.217803914378422,
+            4.176866847181145
+          ],
+          [
+            41.590419576698196,
+            14.212581786158786,
+            4.172621943575201
+          ],
+          [
+            44.68892781447355,
+            14.233224892371197,
+            3.525143638169709
+          ],
+          [
+            45.64178236042311,
+            14.188226439027694,
+            2.9752243106474694
+          ],
+          [
+            44.830195770888984,
+            14.208181413003828,
+            3.775095052441145
+          ],
+          [
+            25.42863512629996,
+            14.063168355442222,
+            2.3367675419752203
+          ],
+          [
+            31.77696433494816,
+            13.966074830298744,
+            1.7956696502800682
+          ],
+          [
+            30.438296436631802,
+            14.165308604923005,
+            3.372923064405228
+          ],
+          [
+            30.42956234666366,
+            14.161595348242074,
+            3.3717304054956543
+          ],
+          [
+            34.96805964403637,
+            14.1597728049653,
+            1.553347449122775
+          ],
+          [
+            30.8024894938236,
+            14.148969273840777,
+            3.8248031206716604
+          ],
+          [
+            32.47851548005107,
+            13.83281190715558,
+            3.4016971646379233
+          ],
+          [
+            32.27452863541188,
+            13.592732285584539,
+            3.1287081498243197
+          ],
+          [
+            32.4352624208441,
+            14.194214153968517,
+            4.819704090369122
+          ],
+          [
+            33.67012573263055,
+            14.310356813156716,
+            5.246115737430188
+          ],
+          [
+            39.87121996460411,
+            14.311000901013827,
+            2.4139365200464553
+          ],
+          [
+            39.21315342240056,
+            13.913849477282781,
+            2.3170722713633793
+          ],
+          [
+            42.87058600239158,
+            14.133518998043286,
+            1.8643534355858762
+          ],
+          [
+            40.78059105109041,
+            13.951464576801044,
+            2.8710740269393327
+          ],
+          [
+            41.30306481824993,
+            13.9225731717721,
+            2.8997210722989806
+          ],
+          [
+            43.20439463268555,
+            14.178334758594467,
+            2.251527963561884
+          ],
+          [
+            43.21937753858276,
+            14.192299877612278,
+            2.2739171438581423
+          ],
+          [
+            44.321431007073954,
+            14.258535721676957,
+            1.9506950566027328
+          ],
+          [
+            44.292537420422626,
+            14.230994848053115,
+            1.9150860956613585
+          ],
+          [
+            44.475402811810675,
+            14.09911487553827,
+            2.2062451875566254
+          ],
+          [
+            40.233509166729405,
+            14.211575471217607,
+            4.739425760557872
+          ],
+          [
+            41.701260323356195,
+            13.672173834273345,
+            3.483894459392886
+          ],
+          [
+            41.701260323356195,
+            13.672173834273345,
+            3.483894459392886
+          ],
+          [
+            41.75692779405396,
+            14.290508246349873,
+            4.647335349093652
+          ],
+          [
+            45.30402784848918,
+            14.142322514139707,
+            2.617114881598205
+          ],
+          [
+            44.8201564178286,
+            14.357025903723553,
+            3.2457247374002947
+          ],
+          [
+            45.21035021700955,
+            14.253319174050937,
+            3.178292222812459
+          ],
+          [
+            24.977997836780276,
+            14.042315622416133,
+            2.9903945952858777
+          ],
+          [
+            34.49734868615491,
+            14.253260507417586,
+            1.7040420359133748
+          ],
+          [
+            39.76821987283901,
+            14.119899302188472,
+            1.7058227610930956
+          ],
+          [
+            40.950188261292524,
+            14.301312376546235,
+            1.9319618444672102
+          ],
+          [
+            42.17982287174796,
+            14.17734094979599,
+            1.8193706380250418
+          ],
+          [
+            42.18035079227822,
+            14.18142920846887,
+            1.8240949311168109
+          ],
+          [
+            40.200046217251,
+            14.194801110320014,
+            3.5985420342161447
+          ],
+          [
+            42.08171211316788,
+            14.302198714645826,
+            3.1999780905619346
+          ],
+          [
+            44.969695146867714,
+            14.141657607072105,
+            1.6792987372047463
+          ],
+          [
+            40.65155977318942,
+            14.177636830333121,
+            4.444237159675353
+          ],
+          [
+            41.22802164621618,
+            14.097964017223624,
+            4.3399608225544455
+          ],
+          [
+            45.38921576216981,
+            14.151184473808371,
+            2.2109647272843844
+          ],
+          [
+            42.16344933915731,
+            14.168988465374973,
+            4.461044739079227
+          ],
+          [
+            44.62192205888318,
+            14.184161161563843,
+            4.275282611260877
+          ],
+          [
+            27.087908448094915,
+            14.05748993879223,
+            4.816283174992925
+          ],
+          [
+            39.92104839694525,
+            13.736731822533642,
+            1.820319001615772
+          ],
+          [
+            40.69248455210915,
+            14.882641117512058,
+            3.1666514180749914
+          ],
+          [
+            43.69017083675469,
+            14.128164775532397,
+            1.1446740487966025
+          ],
+          [
+            43.525725381797926,
+            14.093547103823155,
+            1.7422328814553651
+          ],
+          [
+            45.57214380655584,
+            13.982234445028539,
+            0.8432465916658742
+          ]
+        ],
+        "sparseY": {
+          "count": 63,
+          "median": 14.165308604923005,
+          "p10": 13.928351452777889,
+          "p90": 14.301255925030345,
+          "mad": 0.06734458769938101
+        },
+        "denseVisiblePointCount": 12430,
+        "denseY": {
+          "count": 12430,
+          "median": 14.293554803285502,
+          "p10": 14.119166266651792,
+          "p90": 14.503367412089606,
+          "mad": 0.09568059822360908
+        },
+        "currentPartHeight": 13.768,
+        "currentPartPolygon": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            48.268,
+            6.246
+          ],
+          [
+            19.761,
+            7.396
+          ]
+        ],
+        "sparsePlane": {
+          "normal": [
+            -0.005756064983473218,
+            0.9996705423158828,
+            -0.025013487197401943
+          ],
+          "offset": -13.868718360552403,
+          "centre": [
+            39.36443646622741,
+            14.181413893196034,
+            3.104025058913247
+          ],
+          "thresholdMetres": 0.15,
+          "retainedCount": 51,
+          "inputCount": 63,
+          "absoluteResidualAllMetres": {
+            "count": 63,
+            "median": 0.05729124113021555,
+            "p10": 0.01221973110839194,
+            "p90": 0.25781161719949325,
+            "mad": 0.04250668019898285
+          },
+          "absoluteResidualInliersMetres": {
+            "count": 51,
+            "median": 0.04017106237285617,
+            "p10": 0.007063311617999446,
+            "p90": 0.13507099242097276,
+            "mad": 0.02660874668987212
+          },
+          "angleToCampusUpDegrees": 1.4707856199727318
+        },
+        "densePlane": {
+          "normal": [
+            -0.0023633881179839045,
+            0.9987594511716616,
+            -0.0497390499696665
+          ],
+          "offset": -14.0073769344953,
+          "centre": [
+            37.788168830968786,
+            14.282202424395638,
+            3.379615715072438
+          ],
+          "thresholdMetres": 0.15,
+          "retainedCount": 8923,
+          "inputCount": 12430,
+          "absoluteResidualAllMetres": {
+            "count": 12430,
+            "median": 0.0872829829801347,
+            "p10": 0.014871223065833128,
+            "p90": 0.26095808746127924,
+            "mad": 0.0553923269075387
+          },
+          "absoluteResidualInliersMetres": {
+            "count": 8923,
+            "median": 0.058867497830879856,
+            "p10": 0.01057946529519498,
+            "p90": 0.12399177784320656,
+            "mad": 0.03361743697597497
+          },
+          "angleToCampusUpDegrees": 2.854233301094205
+        },
+        "planeYAtCurrentPartCorners": [
+          14.004245229900157,
+          14.139612461881768,
+          14.307500062045609,
+          14.172132830063997
+        ],
+        "roofHeightDeltaFromCurrentAtCorners": [
+          0.23624522990015606,
+          0.37161246188176733,
+          0.5395000620456081,
+          0.4041328300639968
+        ]
+      },
+      "wallMeasurement": {
+        "id": "south-outer-wall-visible",
+        "kind": "outer-wall",
+        "polygons": [
+          [
+            [
+              366,
+              365
+            ],
+            [
+              637,
+              438
+            ],
+            [
+              629,
+              508
+            ],
+            [
+              375,
+              432
+            ]
+          ]
+        ],
+        "currentPartId": "boxue-south-wing",
+        "sourceImage": "aerial_f0001300.jpg",
+        "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+        "sparseTracks": [
+          4679,
+          4680,
+          9078,
+          125,
+          4696,
+          11488,
+          10982,
+          10986,
+          9899,
+          10989,
+          9093,
+          11493,
+          702,
+          11496,
+          8537,
+          180,
+          181,
+          8540,
+          8539,
+          2501,
+          178,
+          179,
+          6915,
+          9099,
+          186,
+          2506,
+          13030,
+          204,
+          19614,
+          238,
+          239,
+          4789,
+          117,
+          118,
+          6227,
+          663,
+          142,
+          149,
+          9218,
+          692,
+          693,
+          701,
+          720,
+          8236,
+          188,
+          1120,
+          11127,
+          730,
+          4752,
+          737,
+          738,
+          745,
+          3123,
+          1081,
+          656,
+          8233,
+          1097,
+          17819,
+          1107,
+          1114,
+          1115,
+          8793,
+          1123,
+          11724,
+          9308,
+          766,
+          15083,
+          1383,
+          7219,
+          5693,
+          5702,
+          1406,
+          1407,
+          8303,
+          1405,
+          5707,
+          3867,
+          16967,
+          3572,
+          3578,
+          9376,
+          1563,
+          11301,
+          1583,
+          1702,
+          1704,
+          1706,
+          1708,
+          1797,
+          5935,
+          1804,
+          1794,
+          1799,
+          1800,
+          1918,
+          1920,
+          1809,
+          1810,
+          4357,
+          1926,
+          11352,
+          11353,
+          1963,
+          1922,
+          13768,
+          1974,
+          1978,
+          1979,
+          12783,
+          1984
+        ],
+        "sparseCampusPoints": [
+          [
+            26.075701346569858,
+            10.334859001193294,
+            7.357788087329972
+          ],
+          [
+            26.06468126840995,
+            10.324192397340347,
+            7.346105612628058
+          ],
+          [
+            24.668075943102046,
+            10.61014787149307,
+            8.860248164784146
+          ],
+          [
+            26.231281027453235,
+            10.058134316333636,
+            7.382697063525974
+          ],
+          [
+            28.066520081072916,
+            10.195194379015177,
+            7.462092140110265
+          ],
+          [
+            30.069018100844573,
+            11.028307348983724,
+            7.822107347181721
+          ],
+          [
+            24.628594857567776,
+            8.219653510731753,
+            7.248358512120724
+          ],
+          [
+            29.425902955567274,
+            9.76918607132874,
+            7.43448249542292
+          ],
+          [
+            31.138081580891743,
+            10.4227181586498,
+            7.559205863421802
+          ],
+          [
+            26.646800510023944,
+            8.280393581157426,
+            7.416877300822655
+          ],
+          [
+            30.20273006134471,
+            8.595789628784203,
+            7.477848340037767
+          ],
+          [
+            39.44687102978716,
+            12.121446486351196,
+            7.3036915477658795
+          ],
+          [
+            38.95898893145511,
+            11.83948918734977,
+            7.249239187417629
+          ],
+          [
+            30.75456713640701,
+            8.296213487443588,
+            7.320865681023605
+          ],
+          [
+            28.775826546130553,
+            10.590791721926152,
+            11.670963121169933
+          ],
+          [
+            40.39849011117492,
+            11.9535238947918,
+            7.382065609908345
+          ],
+          [
+            40.49705142494965,
+            12.125642805019986,
+            7.503777245904182
+          ],
+          [
+            30.462666226188986,
+            8.086367800183758,
+            7.812826778749233
+          ],
+          [
+            30.462125214244658,
+            8.083275053857669,
+            7.811956304914844
+          ],
+          [
+            40.25103618377608,
+            11.64244556949322,
+            7.445898270154281
+          ],
+          [
+            32.9525007059102,
+            8.40001125917658,
+            7.2768357226700715
+          ],
+          [
+            32.95557564699525,
+            8.409755027200923,
+            7.279586401763133
+          ],
+          [
+            26.280808084769582,
+            5.718322046822877,
+            7.538751561950228
+          ],
+          [
+            40.11939891555984,
+            11.539729147125605,
+            7.60806594821203
+          ],
+          [
+            40.07080676548464,
+            11.470375341366925,
+            7.535828584259754
+          ],
+          [
+            42.302385554472835,
+            11.846142704396527,
+            6.982939851273748
+          ],
+          [
+            29.491098259974734,
+            5.895891125321668,
+            7.456113664530015
+          ],
+          [
+            38.97875916800699,
+            9.487105133629953,
+            7.2876737883514195
+          ],
+          [
+            39.04267810640322,
+            8.618960784226317,
+            7.340308463020399
+          ],
+          [
+            35.986860985979696,
+            6.24819396405843,
+            7.371367463225305
+          ],
+          [
+            35.99157417522124,
+            6.247409612607697,
+            7.376078639367826
+          ],
+          [
+            39.274986254656284,
+            7.90876744005935,
+            7.944403608114541
+          ],
+          [
+            27.116828968690953,
+            10.916299779075722,
+            7.337148593175492
+          ],
+          [
+            27.11289088220574,
+            10.910023567753868,
+            7.334727177435809
+          ],
+          [
+            28.962552053340076,
+            10.998304974466201,
+            7.457378145815831
+          ],
+          [
+            26.075316759306496,
+            9.125085675027684,
+            7.292880622669998
+          ],
+          [
+            24.515205631889508,
+            7.817107358302998,
+            7.473515653275562
+          ],
+          [
+            30.614794180587893,
+            10.255891428761046,
+            7.690752917392622
+          ],
+          [
+            27.12138692734365,
+            8.527158211614726,
+            7.318708205420016
+          ],
+          [
+            32.97242102455253,
+            9.57419259832217,
+            7.267364526772511
+          ],
+          [
+            32.97242102455253,
+            9.57419259832217,
+            7.267364526772511
+          ],
+          [
+            26.10565447087231,
+            6.181021374612477,
+            7.585198821223948
+          ],
+          [
+            41.93955130819136,
+            11.924122212809138,
+            7.272119342610075
+          ],
+          [
+            43.3666690123193,
+            12.674037599636286,
+            7.397332441568409
+          ],
+          [
+            39.39227514117104,
+            11.308386938074342,
+            7.9225397307249
+          ],
+          [
+            42.141700369233604,
+            11.715177368316972,
+            7.4746865923071795
+          ],
+          [
+            43.42976858347066,
+            12.052578344986891,
+            7.46799297337747
+          ],
+          [
+            43.42846420002029,
+            12.06889274646145,
+            7.478316939773698
+          ],
+          [
+            31.336016868017524,
+            6.736727346415641,
+            7.421537437719557
+          ],
+          [
+            33.00165657889179,
+            6.178920871200873,
+            7.349424884895633
+          ],
+          [
+            33.00165657889179,
+            6.178920871200873,
+            7.349424884895633
+          ],
+          [
+            41.98416307135847,
+            9.751235375828749,
+            7.334767819419092
+          ],
+          [
+            25.10543553255164,
+            10.110445205613146,
+            7.359773192028193
+          ],
+          [
+            26.55148970575914,
+            10.501792565741638,
+            7.369473938000468
+          ],
+          [
+            25.409393487253617,
+            9.089282183280204,
+            7.325139920992235
+          ],
+          [
+            25.80120380019546,
+            8.678727783611734,
+            7.377734358766986
+          ],
+          [
+            25.762819504502865,
+            8.657717267669753,
+            7.340139106416842
+          ],
+          [
+            33.62616541116056,
+            11.34028160576053,
+            7.230514182539139
+          ],
+          [
+            25.59808774846028,
+            6.8719743302707315,
+            7.372669967888513
+          ],
+          [
+            30.854169415889444,
+            8.053568426115397,
+            7.867845527024464
+          ],
+          [
+            30.854731451806472,
+            8.048874290512558,
+            7.866825408120484
+          ],
+          [
+            34.13237157356593,
+            8.856644621078352,
+            7.126947613827014
+          ],
+          [
+            40.08892469787889,
+            10.473006484772313,
+            7.510810317639823
+          ],
+          [
+            40.10525160341402,
+            10.468537764141807,
+            7.543171399652948
+          ],
+          [
+            39.741042744746395,
+            7.227617082563917,
+            7.960148521056233
+          ],
+          [
+            39.65738311169106,
+            7.011154208809913,
+            7.806176139325174
+          ],
+          [
+            25.909707108400156,
+            9.843556240552864,
+            7.342319714470612
+          ],
+          [
+            29.171205798478894,
+            10.538040110547072,
+            7.398557511438099
+          ],
+          [
+            23.627962542558336,
+            7.90619672204739,
+            7.297852559210305
+          ],
+          [
+            25.073454501823626,
+            7.8143384911442055,
+            7.449100714159954
+          ],
+          [
+            29.039989710951197,
+            11.020031557762259,
+            12.43590446731411
+          ],
+          [
+            40.107857460953106,
+            11.225455218957244,
+            7.546833817698143
+          ],
+          [
+            40.10762206678797,
+            11.229305022755952,
+            7.546942665473161
+          ],
+          [
+            31.095182891368474,
+            7.318433177656225,
+            7.559293360258586
+          ],
+          [
+            30.737772379462875,
+            7.197487271842881,
+            7.9115553054841
+          ],
+          [
+            26.841442353457367,
+            4.760897543596798,
+            7.436926383105458
+          ],
+          [
+            37.0318020076309,
+            8.894757163572507,
+            7.105120200346043
+          ],
+          [
+            37.15396018461016,
+            9.106705371908774,
+            7.270523525547212
+          ],
+          [
+            39.799140358382566,
+            10.65189752087229,
+            7.853889115211722
+          ],
+          [
+            34.054784151726366,
+            5.499848058544067,
+            7.180848270744171
+          ],
+          [
+            26.242911394649134,
+            9.032282503620252,
+            7.205092156360884
+          ],
+          [
+            26.48099362859105,
+            6.353406295401157,
+            7.584545863213762
+          ],
+          [
+            43.11359959407787,
+            8.999664639516183,
+            7.333861211547259
+          ],
+          [
+            42.39727338566918,
+            8.37457063575404,
+            7.456375660586879
+          ],
+          [
+            26.038625519395474,
+            4.975002466408249,
+            7.414531935931038
+          ],
+          [
+            33.28784048385566,
+            5.73207174310226,
+            7.406515418909827
+          ],
+          [
+            42.00254154808998,
+            8.928179536394843,
+            7.182212432374968
+          ],
+          [
+            36.31411646751602,
+            5.75803293284001,
+            7.408616792779291
+          ],
+          [
+            30.448816079972296,
+            10.773227388344864,
+            7.818924976707443
+          ],
+          [
+            33.07829049217269,
+            8.734406132502386,
+            6.983574020726451
+          ],
+          [
+            33.224210326739225,
+            8.90454609410579,
+            7.166392941682311
+          ],
+          [
+            24.822666143254644,
+            9.443555644517218,
+            7.620298881630021
+          ],
+          [
+            25.655711591435022,
+            8.081093591730294,
+            7.458780222754115
+          ],
+          [
+            25.534041565358322,
+            7.961619119357891,
+            7.371714604236971
+          ],
+          [
+            30.97400281516606,
+            9.29261795461123,
+            7.676451013537822
+          ],
+          [
+            31.95381147689421,
+            8.291152780155628,
+            7.411160773628922
+          ],
+          [
+            36.49093080152417,
+            9.182004099868585,
+            7.338453120589691
+          ],
+          [
+            36.5141622712639,
+            9.220315921260323,
+            7.379926570085296
+          ],
+          [
+            42.713377342140575,
+            11.608493007552163,
+            7.921842975894236
+          ],
+          [
+            30.95467374815796,
+            5.8249327298954725,
+            7.6189658819371715
+          ],
+          [
+            36.500972499252654,
+            7.3489908289892085,
+            7.212002134620256
+          ],
+          [
+            36.500972499252654,
+            7.3489908289892085,
+            7.212002134620256
+          ],
+          [
+            27.730775252797734,
+            9.290118688938229,
+            7.318894139646844
+          ],
+          [
+            27.608994503315124,
+            5.50529517399773,
+            7.23007090715916
+          ],
+          [
+            38.78395920060819,
+            10.831146861326786,
+            7.599194384318189
+          ],
+          [
+            32.17727091986481,
+            6.674080304883169,
+            7.070903327800828
+          ],
+          [
+            35.74062764924587,
+            7.2739595468932805,
+            7.429220682808307
+          ],
+          [
+            35.54744531170523,
+            7.03913782930659,
+            7.250081887637755
+          ],
+          [
+            41.31008891826146,
+            6.6091981367758095,
+            7.035380272534866
+          ],
+          [
+            41.43856200584209,
+            6.971101640100315,
+            7.3186832354219575
+          ]
+        ],
+        "sparseY": {
+          "count": 110,
+          "median": 8.963922087955513,
+          "p10": 6.180811324271317,
+          "p90": 11.611888263746268,
+          "mad": 1.6149312589663047
+        },
+        "denseVisiblePointCount": 25148,
+        "denseY": {
+          "count": 25148,
+          "median": 8.810625470640161,
+          "p10": 6.330298391487086,
+          "p90": 11.63947475984841,
+          "mad": 1.4701592532364138
+        },
+        "currentPartHeight": 13.768,
+        "currentPartPolygon": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ],
+          [
+            48.268,
+            6.246
+          ],
+          [
+            19.761,
+            7.396
+          ]
+        ],
+        "planNormalDirection": [
+          0.04029484757423559,
+          0.9991878328217219
+        ],
+        "sparsePlanNormalCoordinate": {
+          "count": 110,
+          "median": 8.690752558086231,
+          "p10": 8.389408957189854,
+          "p90": 9.212580456950056,
+          "mad": 0.258885428245482
+        },
+        "densePlanNormalCoordinate": {
+          "count": 25148,
+          "median": 8.853552291567965,
+          "p10": 8.506857122222982,
+          "p90": 9.330323385736383,
+          "mad": 0.23753072652669704
+        },
+        "currentPartPlanNormalRange": [
+          1.5328599627152222,
+          1.532479174768976,
+          8.185878906517678,
+          8.186259694463924
+        ],
+        "sparseFreePlane": {
+          "normal": [
+            -0.00016362847232412008,
+            0.002273788859122559,
+            0.9999974015515976
+          ],
+          "offset": -7.384231585075209,
+          "centre": [
+            32.227642315588035,
+            8.92653441401844,
+            7.373333538675227
+          ],
+          "thresholdMetres": 0.12,
+          "retainedCount": 60,
+          "inputCount": 110,
+          "absoluteResidualAllMetres": {
+            "count": 110,
+            "median": 0.10176959561075982,
+            "p10": 0.018879885039208233,
+            "p90": 0.460944700046399,
+            "mad": 0.0728725562185275
+          },
+          "absoluteResidualInliersMetres": {
+            "count": 60,
+            "median": 0.047285566984658356,
+            "p10": 0.007066697190071381,
+            "p90": 0.10051147659036008,
+            "mad": 0.028625946783015888
+          },
+          "angleToCampusUpDegrees": 89.869721382609
+        },
+        "denseFreePlane": {
+          "normal": [
+            -0.0032488129963893064,
+            0.02053585879478532,
+            0.9997838384959397
+          ],
+          "offset": -7.5946431169775845,
+          "centre": [
+            32.188420992527156,
+            8.783667172306684,
+            7.518128028775698
+          ],
+          "thresholdMetres": 0.12,
+          "retainedCount": 4637,
+          "inputCount": 8383,
+          "absoluteResidualAllMetres": {
+            "count": 8383,
+            "median": 0.10069216502885059,
+            "p10": 0.016817178628322264,
+            "p90": 0.4176767038689335,
+            "mad": 0.0714339954939236
+          },
+          "absoluteResidualInliersMetres": {
+            "count": 4637,
+            "median": 0.048699003116617234,
+            "p10": 0.009645726476883354,
+            "p90": 0.1000544471990747,
+            "mad": 0.027321088221615497
+          },
+          "angleToCampusUpDegrees": 88.82329924583047
+        }
+      },
+      "finalPlaneInlierTrackIds": [
+        4679,
+        4680,
+        125,
+        4696,
+        10986,
+        10989,
+        9093,
+        11493,
+        702,
+        11496,
+        180,
+        2501,
+        178,
+        179,
+        13030,
+        204,
+        19614,
+        238,
+        239,
+        117,
+        118,
+        6227,
+        663,
+        142,
+        9218,
+        692,
+        693,
+        720,
+        8236,
+        1120,
+        11127,
+        730,
+        4752,
+        737,
+        738,
+        745,
+        3123,
+        1081,
+        656,
+        8233,
+        1097,
+        1107,
+        15083,
+        1383,
+        7219,
+        5693,
+        5707,
+        16967,
+        11301,
+        1583,
+        1702,
+        1704,
+        1708,
+        1799,
+        1800,
+        1920,
+        1809,
+        1810,
+        1963,
+        1978,
+        1984
+      ],
+      "wallVerticalExtrapolationReferenceY": 8.92653441401844,
+      "interpretationZh": "外墙ROI中60/110点支持近垂直实面，稠密面独立检出相近约0.15m偏差；只把南翼外侧两顶点投到该实面在中部Y的截线，内侧接廊边完全不动。向地面挤出仍为结构解释，不声称直接看到树后的墙脚。",
+      "roofInterpretationZh": "南翼63个独立3D track屋面Y中位14.165m；不是多加一层。原统一13.768m低约0.397m。屋面实点约1.47°低坡和稠密偏差保留，建议仅用该翼近似顶高，不让其它翼或栏杆跟随重分层。",
+      "galleryConnectionPolicy": {
+        "adjacentPartId": "boxue-south-open-gallery",
+        "unchangedContactEdge": [
+          [
+            19.493,
+            0.748
+          ],
+          [
+            48.0,
+            -0.402
+          ]
+        ],
+        "floorLevelsDoNotRescale": [
+          0.0,
+          3.442,
+          6.884,
+          10.326,
+          13.768
+        ],
+        "unchangedGalleryHeight": 13.768,
+        "noteZh": "仅外边改变，朝院落内边仍与原南侧开廊接墙边重合；楼板与蓝栏杆层位保留既有实景近似，不因屋面顶高改变自动均分。"
+      },
+      "evidence": [
+        "aerial:52",
+        "aerial:49-55.64",
+        "local-sfm:aerial-009",
+        "dense-stereo:aerial-009"
+      ],
+      "sourceROIsImage": "artifacts/detailed-reconstruction/boxue/measurement-rois-52.jpg"
+    }
+  ],
+  "notAcceptedAsNewMeasurements": [
+    "Unseen ground-wall footline",
+    "Full courtyard floor or drainage slope",
+    "Exact gallery width from mixed rail/backwall ROIs",
+    "Unseen rear building connections"
+  ],
+  "limitationsZh": [
+    "修改候选尚未应用共享frame或src生成器；root需复看实点和原片。",
+    "同翼真实观测表面与解释性白模分开；完整开放mesh保留，不能由此补背面或树后结构。",
+    "近似米制的全局±15%尺度保留，局部Sim3 bootstrap稳定性不能代替相机系统精度。"
+  ]
+}

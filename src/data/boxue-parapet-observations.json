@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 1,
+  "entityId": "boxue",
+  "id": "boxue-south-front-visible-parapet",
+  "status": "multiview-supported-visible-edge-approximate-thin-wall",
+  "sourceAlignment": "artifacts/detailed-reconstruction/boxue/alignment.json",
+  "sourceModel": "artifacts/local-sfm-v1/aerial-009/models/0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "localToCampus": {
+    "scale": 3.3564685230613938,
+    "rotation": [
+      [
+        0.8584740081421113,
+        0.3182466648732399,
+        -0.40217090601071215
+      ],
+      [
+        0.006767637682989212,
+        -0.7911387599155504,
+        -0.611599265564859
+      ],
+      [
+        -0.5128124183603683,
+        0.5223203259077163,
+        -0.6813258403429647
+      ]
+    ],
+    "translation": [
+      67.9431694035348,
+      53.51399610597566,
+      44.770620835617024
+    ]
+  },
+  "points": [
+    {
+      "id": "west-visible-corner",
+      "observations": [
+        {
+          "image": "aerial_f0001248.jpg",
+          "seconds": 49.92,
+          "pixel": [
+            276,
+            332
+          ],
+          "role": "triangulation-fit"
+        },
+        {
+          "image": "aerial_f0001300.jpg",
+          "seconds": 52.0,
+          "pixel": [
+            319,
+            308
+          ],
+          "role": "independent-held-out-view"
+        },
+        {
+          "image": "aerial_f0001352.jpg",
+          "seconds": 54.08,
+          "pixel": [
+            362,
+            281
+          ],
+          "role": "triangulation-fit"
+        }
+      ],
+      "rawLocalPoint": [
+        -6.6401254288665195,
+        -1.122447830750974,
+        20.511195705573055
+      ],
+      "campusPoint": [
+        19.923528477143286,
+        14.23808431150458,
+        7.32603861090481
+      ],
+      "fitResidualPixels": [
+        0.3499293004321089,
+        1.7099884054815107,
+        0.11677414031390754,
+        -2.1430010408236626
+      ],
+      "fitRmsPixels": 1.3831667038899773,
+      "triangulationAngleDegrees": 19.063944726755548,
+      "heldOutPredictionPixel": [
+        319.99246860600965,
+        308.70738872519826
+      ],
+      "heldOutResidualPixels": 1.218766894222335,
+      "pixelPerturbation": {
+        "trials": 350,
+        "uniformPixelPlusMinus": 1.5,
+        "campusP025MedianP975": [
+          [
+            19.63562607537814,
+            13.956350950026973,
+            7.059243239200171
+          ],
+          [
+            19.907429422171038,
+            14.234282952619377,
+            7.327180876459241
+          ],
+          [
+            20.197440345664333,
+            14.498004220667273,
+            7.577151680646542
+          ]
+        ],
+        "maximumDistanceFromNominalMetres": 0.549136865523158
+      }
+    },
+    {
+      "id": "east-visible-corner",
+      "observations": [
+        {
+          "image": "aerial_f0001248.jpg",
+          "seconds": 49.92,
+          "pixel": [
+            718,
+            398
+          ],
+          "role": "triangulation-fit"
+        },
+        {
+          "image": "aerial_f0001300.jpg",
+          "seconds": 52.0,
+          "pixel": [
+            682,
+            428
+          ],
+          "role": "independent-held-out-view"
+        },
+        {
+          "image": "aerial_f0001352.jpg",
+          "seconds": 54.08,
+          "pixel": [
+            631,
+            435
+          ],
+          "role": "triangulation-fit"
+        }
+      ],
+      "rawLocalPoint": [
+        0.35842947446713846,
+        1.3326219519211198,
+        17.12840050433892
+      ],
+      "campusPoint": [
+        47.278267167701216,
+        14.822035593300377,
+        7.319905561507582
+      ],
+      "fitResidualPixels": [
+        0.11411733143211222,
+        0.5532425867524466,
+        0.06748063498480406,
+        -0.6051505663207308
+      ],
+      "fitRmsPixels": 0.4152893476679779,
+      "triangulationAngleDegrees": 26.499066370690286,
+      "heldOutPredictionPixel": [
+        680.1541453335294,
+        427.438805949321
+      ],
+      "heldOutResidualPixels": 1.9292791949971158,
+      "pixelPerturbation": {
+        "trials": 350,
+        "uniformPixelPlusMinus": 1.5,
+        "campusP025MedianP975": [
+          [
+            47.17915596844027,
+            14.616466855387333,
+            7.1173742469298436
+          ],
+          [
+            47.2736251711556,
+            14.819227162301491,
+            7.3114386203906285
+          ],
+          [
+            47.37550584128583,
+            15.026382624856598,
+            7.510329318920111
+          ]
+        ],
+        "maximumDistanceFromNominalMetres": 0.3854460173013778
+      }
+    },
+    {
+      "id": "middle-roof-ridge-front-intersection",
+      "observations": [
+        {
+          "image": "aerial_f0001248.jpg",
+          "seconds": 49.92,
+          "pixel": [
+            570,
+            373
+          ],
+          "role": "triangulation-fit"
+        },
+        {
+          "image": "aerial_f0001300.jpg",
+          "seconds": 52.0,
+          "pixel": [
+            554,
+            383
+          ],
+          "role": "independent-held-out-view"
+        },
+        {
+          "image": "aerial_f0001352.jpg",
+          "seconds": 54.08,
+          "pixel": [
+            535,
+            376
+          ],
+          "role": "triangulation-fit"
+        }
+      ],
+      "rawLocalPoint": [
+        -1.8236651864769609,
+        0.5098981860394242,
+        18.24273695607448
+      ],
+      "campusPoint": [
+        38.607655272569374,
+        14.669630703980545,
+        7.085132924143828
+      ],
+      "fitResidualPixels": [
+        0.14170504503681514,
+        0.6874708615548002,
+        0.07157480287605722,
+        -0.7879633356752151
+      ],
+      "fitRmsPixels": 0.528844418532271,
+      "triangulationAngleDegrees": 24.312311077664035,
+      "heldOutPredictionPixel": [
+        554.5690567078924,
+        382.75191474402
+      ],
+      "heldOutResidualPixels": 0.6207832399735085,
+      "pixelPerturbation": {
+        "trials": 350,
+        "uniformPixelPlusMinus": 1.5,
+        "campusP025MedianP975": [
+          [
+            38.46494432916689,
+            14.46709450920857,
+            6.868083446649704
+          ],
+          [
+            38.59478957882654,
+            14.654721568464876,
+            7.085085554514258
+          ],
+          [
+            38.755319150781,
+            14.896434205832724,
+            7.286532211057524
+          ]
+        ],
+        "maximumDistanceFromNominalMetres": 0.44129471643471163
+      }
+    }
+  ],
+  "independentMiddlePointToEndLineDistanceMetres": 0.23896195440042922,
+  "independentMiddlePointResidualXYZMetres": [
+    -0.0007505700171037688,
+    0.03267370678973691,
+    -0.23671645734959057
+  ],
+  "middleImageLineChecks": [
+    {
+      "image": "aerial_f0001248.jpg",
+      "pointId": "middle-roof-ridge-front-intersection",
+      "fittedIntoEndSegment": false,
+      "perpendicularResidualPixels": 3.7722610811607136
+    },
+    {
+      "image": "aerial_f0001300.jpg",
+      "pointId": "middle-roof-ridge-front-intersection",
+      "fittedIntoEndSegment": false,
+      "perpendicularResidualPixels": 2.707330273052026
+    },
+    {
+      "image": "aerial_f0001352.jpg",
+      "pointId": "middle-roof-ridge-front-intersection",
+      "fittedIntoEndSegment": false,
+      "perpendicularResidualPixels": 2.45651154631968
+    }
+  ],
+  "proposedThinWall": {
+    "baseY": 14.165,
+    "thicknessEstimate": 0.12,
+    "observedTopEdge": [
+      [
+        19.923528477143286,
+        14.23808431150458,
+        7.32603861090481
+      ],
+      [
+        47.278267167701216,
+        14.822035593300377,
+        7.319905561507582
+      ]
+    ],
+    "vertices": [
+      [
+        19.923515024887035,
+        14.165,
+        7.266038612412837
+      ],
+      [
+        19.923515024887035,
+        14.23808431150458,
+        7.266038612412837
+      ],
+      [
+        19.923541929399537,
+        14.165,
+        7.386038609396783
+      ],
+      [
+        19.923541929399537,
+        14.23808431150458,
+        7.386038609396783
+      ],
+      [
+        47.27825371544496,
+        14.165,
+        7.259905563015609
+      ],
+      [
+        47.27825371544496,
+        14.822035593300377,
+        7.259905563015609
+      ],
+      [
+        47.27828061995747,
+        14.165,
+        7.379905559999555
+      ],
+      [
+        47.27828061995747,
+        14.822035593300377,
+        7.379905559999555
+      ]
+    ],
+    "triangles": [
+      [
+        0,
+        4,
+        1
+      ],
+      [
+        4,
+        5,
+        1
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        3,
+        7,
+        6
+      ],
+      [
+        1,
+        5,
+        3
+      ],
+      [
+        5,
+        7,
+        3
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        2,
+        6,
+        4
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        2
+      ],
+      [
+        4,
+        6,
+        5
+      ],
+      [
+        6,
+        7,
+        5
+      ]
+    ],
+    "endpointHeightsAboveBase": [
+      0.07308431150458006,
+      0.6570355933003782
+    ],
+    "renderByDefault": false,
+    "kind": "observed-parapet-edge-with-estimated-thickness"
+  },
+  "evidence": [
+    "aerial:49.92",
+    "aerial:52",
+    "aerial:54.08",
+    "local-detail:boxue"
+  ],
+  "limitationsZh": [
+    "只观察正面一段檐口/女儿墙顶边，不延到背面或整圈，不从单墙面射线推全部最高沿。",
+    "两端用49.92/54.08真实同名角点三角化，52整帧留出；中间屋脊相交点独立检查端点定义线，不参与端点拟合。",
+    "手工角点约±1.5px扰动另存，薄墙截面0.12m是估计；细黑边与白角混像会影响读点。",
+    "中间点与端线约0.24m差异包含屋脊交接宽度和观测误差，未强弯墙或声称厘米级边线。",
+    "可见东端x约47.28，未延长到现白模末端48.27；两者仍有单体几何差异，真实观测mesh用于核对。",
+    "底Y14.165来自内屋面近似，不是周边最高沿。此薄wall是受约束的解释性细部，不是全表面扫描。",
+    "西端高度95%范围跨过内屋面Y14.165，只能看作渐薄边段；东端高出基面约0.657m的证据更强，不把西端正高73mm称为精密实测。"
+  ]
+}

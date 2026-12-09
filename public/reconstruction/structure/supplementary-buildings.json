@@ -1,0 +1,2693 @@
+{
+  "objects": [
+    {
+      "id": "main-entrance",
+      "name": "四重方框校门",
+      "type": "building",
+      "parts": [
+        {
+          "id": "gate-frame-1-west-post",
+          "name": "第1重west立柱",
+          "polygon": [
+            [
+              -7.43295699,
+              -96.139986241
+            ],
+            [
+              -6.782993283,
+              -96.139985436
+            ],
+            [
+              -6.782974063,
+              -95.460019069
+            ],
+            [
+              -7.43303776,
+              -95.460018475
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.539999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -4.75,
+              0.0
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-1-west-stone-base",
+          "name": "第1重west石纹柱脚",
+          "polygon": [
+            [
+              -7.48300194,
+              -96.199991515
+            ],
+            [
+              -6.733028434,
+              -96.199990801
+            ],
+            [
+              -6.733029102,
+              -95.400012395
+            ],
+            [
+              -7.483002609,
+              -95.400013109
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              -4.75,
+              0.0
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-1-east-post",
+          "name": "第1重east立柱",
+          "polygon": [
+            [
+              2.066974063,
+              -96.139980931
+            ],
+            [
+              2.71703776,
+              -96.139981525
+            ],
+            [
+              2.71695699,
+              -95.460013759
+            ],
+            [
+              2.066993283,
+              -95.460014564
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.539999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              4.75,
+              0.0
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-1-east-stone-base",
+          "name": "第1重east石纹柱脚",
+          "polygon": [
+            [
+              2.017029102,
+              -96.199987605
+            ],
+            [
+              2.767002609,
+              -96.199986891
+            ],
+            [
+              2.76700194,
+              -95.400008485
+            ],
+            [
+              2.017028434,
+              -95.400009199
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              4.75,
+              0.0
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-1-beam",
+          "name": "第1重横梁",
+          "polygon": [
+            [
+              -7.43295699,
+              -96.139986241
+            ],
+            [
+              2.71703776,
+              -96.139981525
+            ],
+            [
+              2.71695699,
+              -95.460013759
+            ],
+            [
+              -7.43303776,
+              -95.460018475
+            ]
+          ],
+          "baseY": 6.1899999999999995,
+          "height": 0.86,
+          "kind": "gate-beam",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              0,
+              0.0
+            ],
+            "width": 10.15,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-1-red-center",
+          "name": "第1重红色中块",
+          "polygon": [
+            [
+              -2.697987833,
+              -96.182477808
+            ],
+            [
+              -2.018021466,
+              -96.182497028
+            ],
+            [
+              -2.018012213,
+              -95.467527092
+            ],
+            [
+              -2.69797858,
+              -95.467507872
+            ]
+          ],
+          "baseY": 6.27,
+          "height": 0.7,
+          "kind": "gate-accent",
+          "detailMaterial": "red",
+          "localBox": {
+            "centerXZ": [
+              0,
+              -0.025
+            ],
+            "width": 0.68,
+            "depth": 0.7150000000000001
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-2-west-post",
+          "name": "第2重west立柱",
+          "polygon": [
+            [
+              -7.357951915,
+              -91.740005087
+            ],
+            [
+              -6.707988209,
+              -91.740004281
+            ],
+            [
+              -6.707968989,
+              -91.060037915
+            ],
+            [
+              -7.358032685,
+              -91.06003732
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.289999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -4.675,
+              4.4
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-2-west-stone-base",
+          "name": "第2重west石纹柱脚",
+          "polygon": [
+            [
+              -7.407996866,
+              -91.800010361
+            ],
+            [
+              -6.65802336,
+              -91.800009647
+            ],
+            [
+              -6.658024028,
+              -91.000031241
+            ],
+            [
+              -7.407997534,
+              -91.000031955
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              -4.675,
+              4.4
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-2-east-post",
+          "name": "第2重east立柱",
+          "polygon": [
+            [
+              1.991964438,
+              -91.739999639
+            ],
+            [
+              2.642028135,
+              -91.740000234
+            ],
+            [
+              2.642047355,
+              -91.060033867
+            ],
+            [
+              1.991983658,
+              -91.060033273
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.289999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              4.675,
+              4.4
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-2-east-stone-base",
+          "name": "第2重east石纹柱脚",
+          "polygon": [
+            [
+              1.942019477,
+              -91.800006313
+            ],
+            [
+              2.691992984,
+              -91.800005599
+            ],
+            [
+              2.691992315,
+              -91.000027193
+            ],
+            [
+              1.942018809,
+              -91.000027907
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              4.675,
+              4.4
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-2-beam",
+          "name": "第2重横梁",
+          "polygon": [
+            [
+              -7.357951915,
+              -91.740005087
+            ],
+            [
+              2.642028135,
+              -91.740000234
+            ],
+            [
+              2.642047355,
+              -91.060033867
+            ],
+            [
+              -7.358032685,
+              -91.06003732
+            ]
+          ],
+          "baseY": 5.9399999999999995,
+          "height": 0.86,
+          "kind": "gate-beam",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              0,
+              4.4
+            ],
+            "width": 10.0,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-2-red-center",
+          "name": "第2重红色中块",
+          "polygon": [
+            [
+              -2.697990808,
+              -91.78254658
+            ],
+            [
+              -2.018023041,
+              -91.78246581
+            ],
+            [
+              -2.018013788,
+              -91.067495874
+            ],
+            [
+              -2.697980155,
+              -91.067476654
+            ]
+          ],
+          "baseY": 6.02,
+          "height": 0.7,
+          "kind": "gate-accent",
+          "detailMaterial": "red",
+          "localBox": {
+            "centerXZ": [
+              0,
+              4.375
+            ],
+            "width": 0.68,
+            "depth": 0.7150000000000001
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-3-west-post",
+          "name": "第3重west立柱",
+          "polygon": [
+            [
+              -7.283046831,
+              -87.340022532
+            ],
+            [
+              -6.632983134,
+              -87.340023127
+            ],
+            [
+              -6.632962514,
+              -86.65995677
+            ],
+            [
+              -7.283026211,
+              -86.659956176
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.039999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -4.6,
+              8.8
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-3-west-stone-base",
+          "name": "第3重west石纹柱脚",
+          "polygon": [
+            [
+              -7.332991792,
+              -87.400029206
+            ],
+            [
+              -6.583018285,
+              -87.400028492
+            ],
+            [
+              -6.583017554,
+              -86.599950096
+            ],
+            [
+              -7.33299106,
+              -86.59995081
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              -4.6,
+              8.8
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-3-east-post",
+          "name": "第3重east立柱",
+          "polygon": [
+            [
+              1.916954813,
+              -87.340018348
+            ],
+            [
+              2.56701851,
+              -87.340018942
+            ],
+            [
+              2.56703913,
+              -86.659952585
+            ],
+            [
+              1.916975433,
+              -86.659951991
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 4.039999999999999,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              4.6,
+              8.8
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-3-east-stone-base",
+          "name": "第3重east石纹柱脚",
+          "polygon": [
+            [
+              1.867009852,
+              -87.400025022
+            ],
+            [
+              2.616983359,
+              -87.400024308
+            ],
+            [
+              2.61698269,
+              -86.600045902
+            ],
+            [
+              1.867009184,
+              -86.600046616
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              4.6,
+              8.8
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-3-beam",
+          "name": "第3重横梁",
+          "polygon": [
+            [
+              -7.283046831,
+              -87.340022532
+            ],
+            [
+              2.56701851,
+              -87.340018942
+            ],
+            [
+              2.56703913,
+              -86.659952585
+            ],
+            [
+              -7.283026211,
+              -86.659956176
+            ]
+          ],
+          "baseY": 5.6899999999999995,
+          "height": 0.86,
+          "kind": "gate-beam",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              0,
+              8.8
+            ],
+            "width": 9.85,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-3-red-center",
+          "name": "第3重红色中块",
+          "polygon": [
+            [
+              -2.697992383,
+              -87.382515362
+            ],
+            [
+              -2.018026017,
+              -87.382534582
+            ],
+            [
+              -2.018015364,
+              -86.667464656
+            ],
+            [
+              -2.69798313,
+              -86.667545426
+            ]
+          ],
+          "baseY": 5.77,
+          "height": 0.7,
+          "kind": "gate-accent",
+          "detailMaterial": "red",
+          "localBox": {
+            "centerXZ": [
+              0,
+              8.775
+            ],
+            "width": 0.68,
+            "depth": 0.7150000000000001
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-4-west-post",
+          "name": "第4重west立柱",
+          "polygon": [
+            [
+              -7.208041757,
+              -82.940041378
+            ],
+            [
+              -6.55797806,
+              -82.940041973
+            ],
+            [
+              -6.55795744,
+              -82.259975616
+            ],
+            [
+              -7.208021137,
+              -82.259975021
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 3.7899999999999996,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -4.525,
+              13.200000000000001
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-4-west-stone-base",
+          "name": "第4重west石纹柱脚",
+          "polygon": [
+            [
+              -7.257986717,
+              -83.000048052
+            ],
+            [
+              -6.508013211,
+              -83.000047338
+            ],
+            [
+              -6.508012479,
+              -82.199968942
+            ],
+            [
+              -7.257985986,
+              -82.199969656
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              -4.525,
+              13.200000000000001
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-4-east-post",
+          "name": "第4重east立柱",
+          "polygon": [
+            [
+              1.842045178,
+              -82.940038456
+            ],
+            [
+              2.492008885,
+              -82.940037651
+            ],
+            [
+              2.492029505,
+              -82.259971294
+            ],
+            [
+              1.841965808,
+              -82.259970699
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 3.7899999999999996,
+          "kind": "gate-column",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              4.525,
+              13.200000000000001
+            ],
+            "width": 0.65,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "浅灰面板柱从石纹基座顶起，到本框横梁底止；三段只接触不实体重叠，净空与柱脚位置保持。截面/高度为影像估计。"
+        },
+        {
+          "id": "gate-frame-4-east-stone-base",
+          "name": "第4重east石纹柱脚",
+          "polygon": [
+            [
+              1.792000227,
+              -83.00004373
+            ],
+            [
+              2.541973734,
+              -83.000043016
+            ],
+            [
+              2.541974465,
+              -82.19996462
+            ],
+            [
+              1.792000959,
+              -82.199965334
+            ]
+          ],
+          "baseY": 0,
+          "height": 1.65,
+          "kind": "gate-plinth",
+          "detailMaterial": "stone",
+          "localBox": {
+            "centerXZ": [
+              4.525,
+              13.200000000000001
+            ],
+            "width": 0.75,
+            "depth": 0.8
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-4-beam",
+          "name": "第4重横梁",
+          "polygon": [
+            [
+              -7.208041757,
+              -82.940041378
+            ],
+            [
+              2.492008885,
+              -82.940037651
+            ],
+            [
+              2.492029505,
+              -82.259971294
+            ],
+            [
+              -7.208021137,
+              -82.259975021
+            ]
+          ],
+          "baseY": 5.4399999999999995,
+          "height": 0.86,
+          "kind": "gate-beam",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              0,
+              13.200000000000001
+            ],
+            "width": 9.700000000000001,
+            "depth": 0.68
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-frame-4-red-center",
+          "name": "第4重红色中块",
+          "polygon": [
+            [
+              -2.697993959,
+              -82.982484144
+            ],
+            [
+              -2.018027592,
+              -82.982503364
+            ],
+            [
+              -2.018018339,
+              -82.267533428
+            ],
+            [
+              -2.697984706,
+              -82.267514208
+            ]
+          ],
+          "baseY": 5.52,
+          "height": 0.7,
+          "kind": "gate-accent",
+          "detailMaterial": "red",
+          "localBox": {
+            "centerXZ": [
+              0,
+              13.175
+            ],
+            "width": 0.68,
+            "depth": 0.7150000000000001
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-1",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              2.319477183,
+              -94.320037507
+            ],
+            [
+              2.364482573,
+              -94.319967555
+            ],
+            [
+              2.364541387,
+              -94.080044867
+            ],
+            [
+              2.319537397,
+              -94.080014829
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              4.7,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-2",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              2.48829424,
+              -94.320000865
+            ],
+            [
+              2.53329823,
+              -94.320030904
+            ],
+            [
+              2.533258453,
+              -94.080006825
+            ],
+            [
+              2.488254464,
+              -94.079976787
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              4.86875,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-3",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              2.657011307,
+              -94.319962824
+            ],
+            [
+              2.702015296,
+              -94.319992862
+            ],
+            [
+              2.70197552,
+              -94.079968783
+            ],
+            [
+              2.65697013,
+              -94.080038735
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.0375000000000005,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-4",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              2.825726973,
+              -94.320024772
+            ],
+            [
+              2.870732363,
+              -94.31995482
+            ],
+            [
+              2.870791177,
+              -94.080032131
+            ],
+            [
+              2.825787187,
+              -94.080002093
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.206250000000001,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-5",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              2.99454403,
+              -94.31998813
+            ],
+            [
+              3.03954802,
+              -94.320018168
+            ],
+            [
+              3.039508243,
+              -94.079994089
+            ],
+            [
+              2.994504254,
+              -94.079964051
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.375,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-6",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              3.163259697,
+              -94.320050078
+            ],
+            [
+              3.208265086,
+              -94.319980126
+            ],
+            [
+              3.20822531,
+              -94.079956047
+            ],
+            [
+              3.16321992,
+              -94.080025999
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.54375,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-7",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              3.331976763,
+              -94.320012036
+            ],
+            [
+              3.376980753,
+              -94.320042074
+            ],
+            [
+              3.377040967,
+              -94.080019395
+            ],
+            [
+              3.332036977,
+              -94.079989357
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.7125,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-8",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              3.50079382,
+              -94.319975394
+            ],
+            [
+              3.54579781,
+              -94.320005432
+            ],
+            [
+              3.545758033,
+              -94.079981353
+            ],
+            [
+              3.500754043,
+              -94.079951315
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.8812500000000005,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-post-9",
+          "name": "侧边收拢伸缩门立杆",
+          "polygon": [
+            [
+              3.669509487,
+              -94.320037342
+            ],
+            [
+              3.714514876,
+              -94.31996739
+            ],
+            [
+              3.7144737,
+              -94.080043302
+            ],
+            [
+              3.66946971,
+              -94.080013263
+            ]
+          ],
+          "baseY": 0.15,
+          "height": 1.65,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              6.050000000000001,
+              1.6
+            ],
+            "width": 0.045,
+            "depth": 0.24
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "收拢状态放在车道外侧，保留中央通行。收拢长度1.35m与杆距为影像估计。"
+        },
+        {
+          "id": "gate-folded-leaf-bottom-rail",
+          "name": "收拢门横杆",
+          "polygon": [
+            [
+              2.31953726,
+              -94.230029528
+            ],
+            [
+              3.714474963,
+              -94.229958011
+            ],
+            [
+              3.714515014,
+              -94.169952691
+            ],
+            [
+              2.319477321,
+              -94.170022808
+            ]
+          ],
+          "baseY": 0.25,
+          "height": 0.055,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.375,
+              1.6
+            ],
+            "width": 1.395,
+            "depth": 0.06
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "只显示侧边收拢金属门，不生成全幅关闭栏门。"
+        },
+        {
+          "id": "gate-folded-leaf-top-rail",
+          "name": "收拢门横杆",
+          "polygon": [
+            [
+              2.31953726,
+              -94.230029528
+            ],
+            [
+              3.714474963,
+              -94.229958011
+            ],
+            [
+              3.714515014,
+              -94.169952691
+            ],
+            [
+              2.319477321,
+              -94.170022808
+            ]
+          ],
+          "baseY": 1.65,
+          "height": 0.055,
+          "kind": "folded-gate-member",
+          "detailMaterial": "metal",
+          "localBox": {
+            "centerXZ": [
+              5.375,
+              1.6
+            ],
+            "width": 1.395,
+            "depth": 0.06
+          },
+          "evidence": [
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "只显示侧边收拢金属门，不生成全幅关闭栏门。"
+        }
+      ],
+      "evidence": [
+        "aerial:28",
+        "aerial:30",
+        "pano:cf53901951b7d8a4",
+        "video-gate:40"
+      ],
+      "notesZh": [
+        "四重递进方框在28秒航拍、40秒门内视频及cf539全景共同可数。",
+        "前框定位沿已注册北口路面中心，前后沿入口轴递进；门体白色低纹理区域无≥3视图合格track，尺寸不称实测。",
+        "柱脚/柱为地面实体，横梁baseY为实际净空上方。中央通行口保留，伸缩门仅以一侧收拢状态显示，不生成封闭全宽栏门。"
+      ],
+      "reliability": "影像实物对应明确；北口由注册相机地面控制定位，构件尺寸/局部遮挡仍含估算",
+      "position": [
+        -2.357999971,
+        8.55,
+        -89.20417237
+      ]
+    },
+    {
+      "id": "gatehouse-west",
+      "name": "校门西侧门房",
+      "type": "building",
+      "parts": [
+        {
+          "id": "gatehouse-west-body",
+          "name": "门房实体",
+          "polygon": [
+            [
+              -15.507988581,
+              -95.599986573
+            ],
+            [
+              -9.70802015,
+              -95.599983478
+            ],
+            [
+              -9.708025123,
+              -84.199966225
+            ],
+            [
+              -15.507993554,
+              -84.19996932
+            ]
+          ],
+          "baseY": 0,
+          "height": 3.05,
+          "kind": "gatehouse",
+          "detailMaterial": "tile",
+          "localBox": {
+            "centerXZ": [
+              -10.25,
+              5.9
+            ],
+            "width": 5.8,
+            "depth": 11.4
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gatehouse-west-roof",
+          "name": "平屋顶薄檐",
+          "polygon": [
+            [
+              -15.638021158,
+              -95.729978915
+            ],
+            [
+              -9.578027808,
+              -95.730016054
+            ],
+            [
+              -9.577992547,
+              -84.069973882
+            ],
+            [
+              -15.637987296,
+              -84.070036734
+            ]
+          ],
+          "baseY": 3.05,
+          "height": 0.18,
+          "kind": "gatehouse-roof",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -10.25,
+              5.9
+            ],
+            "width": 6.06,
+            "depth": 11.66
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gatehouse-west-side-canopy",
+          "name": "门柱旁侧通行雨檐",
+          "polygon": [
+            [
+              -9.707970361,
+              -95.825006227
+            ],
+            [
+              -7.108015544,
+              -95.825004405
+            ],
+            [
+              -7.108016835,
+              -94.175042693
+            ],
+            [
+              -9.707971652,
+              -94.175044515
+            ]
+          ],
+          "baseY": 2.82,
+          "height": 0.22,
+          "kind": "gatehouse-canopy",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              -6.05,
+              0.8
+            ],
+            "width": 2.5999999999999996,
+            "depth": 1.65
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        }
+      ],
+      "evidence": [
+        "aerial:28",
+        "aerial:30",
+        "pano:cf53901951b7d8a4",
+        "video-gate:40"
+      ],
+      "notesZh": [
+        "平顶门房、靠门的窗带和短雨檐由全景/门内视频支持。",
+        "门房侧边放在现有北轴砖步道外，保留车道与侧步道；背部长度/未见房间不作内部空间恢复。",
+        "外侧深蓝墙脚/红书卷符号与牌匾来自门外全景，门内灰墙以视频比例解释，不调整全校灯光。"
+      ],
+      "reliability": "影像实物对应明确；北口由注册相机地面控制定位，构件尺寸/局部遮挡仍含估算",
+      "position": [
+        -11.208002551,
+        4.73,
+        -91.600000752
+      ]
+    },
+    {
+      "id": "gatehouse-east",
+      "name": "校门东侧门房",
+      "type": "building",
+      "parts": [
+        {
+          "id": "gatehouse-east-body",
+          "name": "门房实体",
+          "polygon": [
+            [
+              4.092032311,
+              -95.599977901
+            ],
+            [
+              9.292041935,
+              -95.599975657
+            ],
+            [
+              9.292036962,
+              -84.199958404
+            ],
+            [
+              4.092027338,
+              -84.199960648
+            ]
+          ],
+          "baseY": 0,
+          "height": 3.05,
+          "kind": "gatehouse",
+          "detailMaterial": "tile",
+          "localBox": {
+            "centerXZ": [
+              9.05,
+              5.9
+            ],
+            "width": 5.2,
+            "depth": 11.4
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gatehouse-east-roof",
+          "name": "平屋顶薄檐",
+          "polygon": [
+            [
+              3.961999734,
+              -95.729970243
+            ],
+            [
+              9.422034277,
+              -95.730008233
+            ],
+            [
+              9.421969548,
+              -84.069964662
+            ],
+            [
+              3.962033596,
+              -84.070028062
+            ]
+          ],
+          "baseY": 3.05,
+          "height": 0.18,
+          "kind": "gatehouse-roof",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              9.05,
+              5.9
+            ],
+            "width": 5.46,
+            "depth": 11.66
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        },
+        {
+          "id": "gatehouse-east-side-canopy",
+          "name": "门柱旁侧通行雨檐",
+          "polygon": [
+            [
+              2.392015498,
+              -95.825000495
+            ],
+            [
+              4.09198211,
+              -95.82499925
+            ],
+            [
+              4.091980819,
+              -94.175037538
+            ],
+            [
+              2.392014208,
+              -94.175038783
+            ]
+          ],
+          "baseY": 2.82,
+          "height": 0.22,
+          "kind": "gatehouse-canopy",
+          "detailMaterial": "panel",
+          "localBox": {
+            "centerXZ": [
+              5.6000000000000005,
+              0.8
+            ],
+            "width": 1.700000000000001,
+            "depth": 1.65
+          },
+          "evidence": [
+            "aerial:28",
+            "aerial:30",
+            "pano:cf53901951b7d8a4",
+            "video-gate:40"
+          ],
+          "notesZh": "源视频/全景可见对应构件；局部截面、绝对宽深高度含影像比例估计。"
+        }
+      ],
+      "evidence": [
+        "aerial:28",
+        "aerial:30",
+        "pano:cf53901951b7d8a4",
+        "video-gate:40"
+      ],
+      "notesZh": [
+        "平顶门房、靠门的窗带和短雨檐由全景/门内视频支持。",
+        "门房侧边放在现有北轴砖步道外，保留车道与侧步道；背部长度/未见房间不作内部空间恢复。",
+        "外侧深蓝墙脚/红书卷符号与牌匾来自门外全景，门内灰墙以视频比例解释，不调整全校灯光。"
+      ],
+      "reliability": "影像实物对应明确；北口由注册相机地面控制定位，构件尺寸/局部遮挡仍含估算",
+      "position": [
+        5.542014028,
+        4.73,
+        -91.599993323
+      ]
+    },
+    {
+      "id": "student-dining",
+      "name": "学生餐厅",
+      "type": "building",
+      "parts": [
+        {
+          "id": "dining-west-hall",
+          "name": "餐厅西段两层大厅",
+          "polygon": [
+            [
+              -119.677,
+              -54.101
+            ],
+            [
+              -99.573,
+              -54.101
+            ],
+            [
+              -99.573,
+              -44.694
+            ],
+            [
+              -119.677,
+              -44.694
+            ]
+          ],
+          "height": 9.5676,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "roofHeight": 9.567630901141044,
+          "frontParapetTopEstimate": 10.95,
+          "notesZh": "屋面低于前缘壁柱/高檐；大厅为两层高窗空间，不作三四层普通教室。"
+        },
+        {
+          "id": "dining-east-hall",
+          "name": "餐厅东段两层大厅",
+          "polygon": [
+            [
+              -99.573,
+              -54.101
+            ],
+            [
+              -77.182,
+              -54.101
+            ],
+            [
+              -77.182,
+              -44.694
+            ],
+            [
+              -99.573,
+              -44.694
+            ]
+          ],
+          "height": 10.9288,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "roofHeight": 10.928812468641652
+        },
+        {
+          "id": "dining-east-round-stair",
+          "name": "餐厅东端圆弧楼梯筒",
+          "polygon": [
+            [
+              -85.024,
+              -44.944
+            ],
+            [
+              -80.0914,
+              -44.944
+            ],
+            [
+              -80.0914,
+              -37.4472
+            ],
+            [
+              -80.2792,
+              -36.5034
+            ],
+            [
+              -80.8138,
+              -35.7033
+            ],
+            [
+              -81.6139,
+              -35.1687
+            ],
+            [
+              -82.5577,
+              -34.9809
+            ],
+            [
+              -83.5015,
+              -35.1687
+            ],
+            [
+              -84.3017,
+              -35.7033
+            ],
+            [
+              -84.8363,
+              -36.5034
+            ],
+            [
+              -85.024,
+              -37.4472
+            ]
+          ],
+          "height": 13.1781,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "notesZh": "楼梯筒比主屋顶高，正面连续竖窗不能按分格数认定4层。"
+        },
+        {
+          "id": "dining-east-low-annex",
+          "name": "餐厅东端低附体",
+          "polygon": [
+            [
+              -80.682,
+              -37.786
+            ],
+            [
+              -76.451,
+              -37.786
+            ],
+            [
+              -76.451,
+              -34.914
+            ],
+            [
+              -80.682,
+              -34.914
+            ]
+          ],
+          "height": 3.6,
+          "baseY": 0,
+          "floors": 1,
+          "kind": "low-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "heightStatus": "photo-proportion-and-nearby-local-points-estimate",
+          "notesZh": "小附体可见面，不扩成绕餐厅通路；不能堵北操场围网入口。"
+        }
+      ],
+      "renderByDefault": true,
+      "evidence": [
+        "aerial:76",
+        "aerial:80",
+        "aerial:82",
+        "pano:bc4fb12b3d87ba04:f",
+        "pano:e00e6c91ece85ab5",
+        "pano:525d922b025a6f58"
+      ],
+      "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+      "identity": {
+        "status": "directly-readable-sign",
+        "sceneId": "bc4fb12b3d87ba04",
+        "face": "f",
+        "text": "学生餐厅"
+      },
+      "notesZh": [
+        "餐厅由至少两层高窗大厅、较高东端圆弧楼梯筒及低附体组成，不能以外接矩形统一高程。",
+        "原屋面边/退台与画框截断保留；背墙按可见平屋面与用户方正先验解释，不含校外住宅高层。"
+      ]
+    },
+    {
+      "id": "north-sports-white-building",
+      "name": "操场北侧白楼（用途待核）",
+      "type": "building",
+      "parts": [
+        {
+          "id": "north-white-main",
+          "name": "操场北侧白楼（用途待核）",
+          "polygon": [
+            [
+              -147.874521736,
+              -53.634589515
+            ],
+            [
+              -123.169321837,
+              -53.634589515
+            ],
+            [
+              -123.169318264,
+              -45.151960485
+            ],
+            [
+              -147.874518298,
+              -45.151970484
+            ]
+          ],
+          "height": 11.2,
+          "baseY": 0,
+          "floors": 3,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:82",
+            "user:north-sports-white-school-building"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "heightStatus": "estimated-no-roof-point-fit",
+          "renderByDefault": true,
+          "wallFitSource": "reference/spatial-layout/north-sports-review/observations.json:whiteFrontWallFit",
+          "roofHeightEstimate": 11.2,
+          "notesZh": "前墙线由实际局部三维立面点独立拟合，前后墙保持平行、两侧正交；北侧后墙与11.2m楼高仍估计。旧北端铺地有窗点误投地问题，不据此缩白楼。"
+        }
+      ],
+      "renderByDefault": true,
+      "identityStatus": "school-confirmed-function-unknown",
+      "campusOwnership": "user-confirmed-school-building",
+      "evidence": [
+        "aerial:82",
+        "user:north-sports-white-school-building"
+      ],
+      "reliability": "用户确认属于学校、三排窗可见；实际三维墙面拟合，后屋缘及高程为估计",
+      "notesZh": [
+        "用户2026-10-28回复：也属于学校，具体做什么不知道。仅建已圈定白楼，不将后方住宅高层纳入校园。"
+      ],
+      "canonicalAxisAlignment": {
+        "schemaVersion": 1,
+        "entityId": "north-sports-white-building",
+        "sourceFile": "src/data/reconstructed-north-sports.json",
+        "snapshotFile": "artifacts/arterial-straightening/buildings/before-reconstructed-north-sports.json",
+        "anchorPartId": "north-white-main",
+        "pivotXZ": [
+          -135.52192,
+          -49.393275
+        ],
+        "rotationDegreesXZ": -0.7715445781552773,
+        "rotationRadiansXZ": -0.013465993214720307,
+        "threeObjectRotationYEquivalentDegrees": 0.7715445781552773,
+        "matrixXZHomogeneous": [
+          [
+            0.9999093348834309,
+            0.013465586246978906,
+            0.6528222938587831
+          ],
+          [
+            -0.013465586246978906,
+            0.9999093348834309,
+            -1.8293603491517842
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrixDeterminant": 1.0,
+        "beforeGeometry": {
+          "parts": [
+            {
+              "id": "north-white-main",
+              "polygon": [
+                [
+                  -147.81629,
+                  -53.80054
+                ],
+                [
+                  -123.11333,
+                  -53.46787
+                ],
+                [
+                  -123.22755,
+                  -44.98601
+                ],
+                [
+                  -147.93051,
+                  -45.31869
+                ]
+              ],
+              "baseY": 0,
+              "height": 11.2,
+              "floors": 3
+            }
+          ],
+          "courtyards": []
+        },
+        "afterGeometry": {
+          "parts": [
+            {
+              "id": "north-white-main",
+              "polygon": [
+                [
+                  -147.874521736,
+                  -53.634589515
+                ],
+                [
+                  -123.169321837,
+                  -53.634589515
+                ],
+                [
+                  -123.169318264,
+                  -45.151960485
+                ],
+                [
+                  -147.874518298,
+                  -45.151970484
+                ]
+              ],
+              "baseY": 0,
+              "height": 11.2,
+              "floors": 3
+            }
+          ],
+          "courtyards": []
+        },
+        "validation": {
+          "maximumXZMatrixResidualMetres": 0.0,
+          "maximumPartEdgeLengthChangeMetres": 8.287912578452961e-10,
+          "maximumHeightChangeMetres": 0.0,
+          "semanticPartIdsPreserved": true
+        },
+        "interpretationZh": "按用户确认的方正楼体与笔直主路关系，对解释性楼体作整组刚性转正；保留平面旋转中心、尺寸、层数和高度。原像点、实际轨迹、扫描与SfM坐标不改，这不是新增测绘或相机标定。",
+        "sourceMeasurementsChanged": false,
+        "applyObject3DRotationAgain": false
+      }
+    },
+    {
+      "id": "lizhi-shiben-elevated-link",
+      "name": "励志—师本二楼直连廊",
+      "type": "building",
+      "elevatedLink": true,
+      "parts": [
+        {
+          "id": "lizhi-shiben-elevated-link-deck-and-columns",
+          "name": "励志—师本二楼直连廊",
+          "kind": "elevated-bridge",
+          "structure": "open",
+          "polygon": [
+            [
+              -57.237763788,
+              1.270344293
+            ],
+            [
+              -55.237763788,
+              1.270208113
+            ],
+            [
+              -55.238711657,
+              35.404453162
+            ],
+            [
+              -54.26887835,
+              35.404453162
+            ],
+            [
+              -54.26887835,
+              37.404453162
+            ],
+            [
+              -57.238767195,
+              37.404453162
+            ]
+          ],
+          "baseY": 0,
+          "height": 3.632,
+          "floors": 1,
+          "levels": [
+            3.632
+          ],
+          "slabThickness": 0.18,
+          "supports": [
+            [
+              -57.057937426,
+              7.523249229
+            ],
+            [
+              -55.417937426,
+              7.523249229
+            ],
+            [
+              -57.058062762,
+              12.036783218
+            ],
+            [
+              -55.418062762,
+              12.036783218
+            ],
+            [
+              -57.058188098,
+              16.550317207
+            ],
+            [
+              -55.418188098,
+              16.550317207
+            ],
+            [
+              -57.058313434,
+              21.063851195
+            ],
+            [
+              -55.418313434,
+              21.063851195
+            ],
+            [
+              -57.05843877,
+              25.577385184
+            ],
+            [
+              -55.41843877,
+              25.577385184
+            ],
+            [
+              -57.058564106,
+              30.090919173
+            ],
+            [
+              -55.418564106,
+              30.090919173
+            ],
+            [
+              -57.058689442,
+              34.604453162
+            ],
+            [
+              -55.418689442,
+              34.604453162
+            ],
+            [
+              -54.44887835,
+              35.604453162
+            ],
+            [
+              -54.44887835,
+              37.204453161
+            ]
+          ],
+          "columnWidth": 0.22,
+          "blueRailPaths": [
+            [
+              [
+                -55.317763787,
+                1.270205891
+              ],
+              [
+                -55.318711657,
+                35.40445094
+              ]
+            ],
+            [
+              [
+                -55.238711657,
+                35.484453161
+              ],
+              [
+                -54.26887835,
+                35.484453161
+              ]
+            ],
+            [
+              [
+                -54.26887835,
+                37.324453162
+              ],
+              [
+                -57.238767195,
+                37.324453162
+              ]
+            ],
+            [
+              [
+                -57.158767195,
+                37.404455383
+              ],
+              [
+                -57.157763788,
+                1.270346515
+              ]
+            ]
+          ],
+          "blueRailLevels": [
+            3.632
+          ],
+          "galleryFasciaHeight": 0.24,
+          "evidence": [
+            "user:straight-exterior-gallery-connections",
+            "aerial:64",
+            "aerial:72",
+            "aerial:112"
+          ],
+          "sourceData": "src/data/reconstructed-elevated-links.json",
+          "noAdditionalRoof": true,
+          "notesZh": "主跨延续原连廊轴线；同高外侧接台在南楼端面中走廊处接合，不凿北墙或端面体块。栏杆沿联合外缘，起端与楼端留口，平台与主跨之间没有横栏。",
+          "reliability": "主跨方向和楼外端接由用户纠正；桥宽、平台大小、柱距及遮挡接点为解释估计。"
+        }
+      ],
+      "position": [
+        -56.238739426,
+        3.632,
+        19.337364682
+      ],
+      "originEntityId": "lizhi",
+      "originPartId": "lizhi-low-front-wing",
+      "targetEntityId": "shiben",
+      "targetPartId": "shiben-main",
+      "walkY": 3.632,
+      "originNominalSlabLevel": 3.542,
+      "originSlabThickness": 0.18,
+      "displayCenterline": [
+        [
+          -56.237763788,
+          1.270276203
+        ],
+        [
+          -56.238739426,
+          36.404453162
+        ]
+      ],
+      "mainSpanCenterline": [
+        [
+          -56.237763788,
+          1.270276203
+        ],
+        [
+          -56.238767195,
+          37.404453162
+        ]
+      ],
+      "mainSpanPolygon": [
+        [
+          -57.237763788,
+          1.270344293
+        ],
+        [
+          -55.237763788,
+          1.270208113
+        ],
+        [
+          -55.238767195,
+          37.404453162
+        ],
+        [
+          -57.238767195,
+          37.404453162
+        ]
+      ],
+      "walkingPath": [
+        [
+          -56.237763788,
+          1.270276203
+        ],
+        [
+          -56.238739426,
+          36.404453162
+        ],
+        [
+          -54.26887835,
+          36.404453162
+        ]
+      ],
+      "exteriorConnection": {
+        "kind": "external-end-corridor-landing",
+        "targetEntityId": "shiben",
+        "targetPartId": "shiben-main",
+        "centerXZ": [
+          -54.26887835,
+          36.404453162
+        ],
+        "side": "west",
+        "outwardNormalXZ": [
+          -1,
+          0
+        ],
+        "platformPolygon": [
+          [
+            -55.238711657,
+            35.404453162
+          ],
+          [
+            -54.26887835,
+            35.404453162
+          ],
+          [
+            -54.26887835,
+            37.404453162
+          ],
+          [
+            -55.238767195,
+            37.404453162
+          ]
+        ],
+        "centerCorridorAxisZ": 36.404453162,
+        "walkY": 3.632,
+        "buildingBodyCut": false,
+        "doorVisual": {
+          "width": 1.6,
+          "height": 2.3,
+          "material": "doorRed",
+          "evidenceStatus": "112秒师本端面红双门可见；尺寸估计",
+          "geometryMode": "surface-panel-on-intact-wall"
+        }
+      },
+      "spanLength": 36.134176958,
+      "angleFromSouthDegrees": -0.001591043,
+      "evidence": [
+        "user:straight-exterior-gallery-connections",
+        "aerial:64",
+        "aerial:72",
+        "aerial:112"
+      ],
+      "notesZh": "主跨延续原连廊轴线；同高外侧接台在南楼端面中走廊处接合，不凿北墙或端面体块。栏杆沿联合外缘，起端与楼端留口，平台与主跨之间没有横栏。",
+      "reliability": "主跨方向和楼外端接由用户纠正；桥宽、平台大小、柱距及遮挡接点为解释估计。"
+    },
+    {
+      "id": "boxue-chaoyue-elevated-link",
+      "name": "博学—超越二楼直连廊",
+      "type": "building",
+      "elevatedLink": true,
+      "parts": [
+        {
+          "id": "boxue-chaoyue-elevated-link-deck-and-columns",
+          "name": "博学—超越二楼直连廊",
+          "kind": "elevated-bridge",
+          "structure": "open",
+          "polygon": [
+            [
+              50.199763788,
+              1.270208113
+            ],
+            [
+              52.199763788,
+              1.270344293
+            ],
+            [
+              52.200772419,
+              37.592564708
+            ],
+            [
+              47.591156991,
+              37.592564708
+            ],
+            [
+              47.591156991,
+              35.592564708
+            ],
+            [
+              50.200716881,
+              35.592564708
+            ]
+          ],
+          "baseY": 0,
+          "height": 3.664,
+          "floors": 1,
+          "levels": [
+            3.664
+          ],
+          "slabThickness": 0.18,
+          "supports": [
+            [
+              50.379937426,
+              7.523249229
+            ],
+            [
+              52.019937426,
+              7.523249229
+            ],
+            [
+              50.380063633,
+              12.068135142
+            ],
+            [
+              52.020063633,
+              12.068135142
+            ],
+            [
+              50.380189839,
+              16.613021055
+            ],
+            [
+              52.020189839,
+              16.613021055
+            ],
+            [
+              50.380316046,
+              21.157906969
+            ],
+            [
+              52.020316046,
+              21.157906969
+            ],
+            [
+              50.380442252,
+              25.702792882
+            ],
+            [
+              52.020442252,
+              25.702792882
+            ],
+            [
+              50.380568459,
+              30.247678795
+            ],
+            [
+              52.020568459,
+              30.247678795
+            ],
+            [
+              50.380694666,
+              34.792564708
+            ],
+            [
+              52.020694666,
+              34.792564708
+            ],
+            [
+              47.771156991,
+              35.792564708
+            ],
+            [
+              47.771156991,
+              37.392564708
+            ]
+          ],
+          "columnWidth": 0.22,
+          "blueRailPaths": [
+            [
+              [
+                52.119763788,
+                1.270346515
+              ],
+              [
+                52.120772419,
+                37.59256693
+              ]
+            ],
+            [
+              [
+                52.200772419,
+                37.512564708
+              ],
+              [
+                47.591156991,
+                37.512564708
+              ]
+            ],
+            [
+              [
+                47.591156991,
+                35.672564708
+              ],
+              [
+                50.200716881,
+                35.672564708
+              ]
+            ],
+            [
+              [
+                50.280716881,
+                35.592562486
+              ],
+              [
+                50.279763787,
+                1.270205891
+              ]
+            ]
+          ],
+          "blueRailLevels": [
+            3.664
+          ],
+          "galleryFasciaHeight": 0.24,
+          "evidence": [
+            "user:straight-exterior-gallery-connections",
+            "aerial:54"
+          ],
+          "sourceData": "src/data/reconstructed-elevated-links.json",
+          "noAdditionalRoof": true,
+          "notesZh": "主跨延续原连廊轴线；同高外侧接台在南楼端面中走廊处接合，不凿北墙或端面体块。栏杆沿联合外缘，起端与楼端留口，平台与主跨之间没有横栏。",
+          "reliability": "主跨方向和楼外端接由用户纠正；桥宽、平台大小、柱距及遮挡接点为解释估计。"
+        }
+      ],
+      "position": [
+        51.20074465,
+        3.664,
+        19.431420455
+      ],
+      "originEntityId": "boxue",
+      "originPartId": "boxue-low-front-gallery",
+      "targetEntityId": "chaoyue",
+      "targetPartId": "chaoyue-main",
+      "walkY": 3.664,
+      "originNominalSlabLevel": 3.574,
+      "originSlabThickness": 0.18,
+      "displayCenterline": [
+        [
+          51.199763788,
+          1.270276203
+        ],
+        [
+          51.20074465,
+          36.592564708
+        ]
+      ],
+      "mainSpanCenterline": [
+        [
+          51.199763788,
+          1.270276203
+        ],
+        [
+          51.200772419,
+          37.592564708
+        ]
+      ],
+      "mainSpanPolygon": [
+        [
+          50.199763788,
+          1.270208113
+        ],
+        [
+          52.199763788,
+          1.270344293
+        ],
+        [
+          52.200772419,
+          37.592564708
+        ],
+        [
+          50.200772419,
+          37.592564708
+        ]
+      ],
+      "walkingPath": [
+        [
+          51.199763788,
+          1.270276203
+        ],
+        [
+          51.20074465,
+          36.592564708
+        ],
+        [
+          47.591156991,
+          36.592564708
+        ]
+      ],
+      "exteriorConnection": {
+        "kind": "external-end-corridor-landing",
+        "targetEntityId": "chaoyue",
+        "targetPartId": "chaoyue-main",
+        "centerXZ": [
+          47.591156991,
+          36.592564708
+        ],
+        "side": "east",
+        "outwardNormalXZ": [
+          1,
+          0
+        ],
+        "platformPolygon": [
+          [
+            50.200716881,
+            35.592564708
+          ],
+          [
+            47.591156991,
+            35.592564708
+          ],
+          [
+            47.591156991,
+            37.592564708
+          ],
+          [
+            50.200772419,
+            37.592564708
+          ]
+        ],
+        "centerCorridorAxisZ": 36.592564708,
+        "walkY": 3.664,
+        "buildingBodyCut": false,
+        "doorVisual": {
+          "width": 1.6,
+          "height": 2.3,
+          "material": "dark",
+          "evidenceStatus": "端门形被树挡，按用户中走廊端接作中性门面示意",
+          "geometryMode": "surface-panel-on-intact-wall"
+        }
+      },
+      "spanLength": 36.322288505,
+      "angleFromSouthDegrees": 0.001591043,
+      "evidence": [
+        "user:straight-exterior-gallery-connections",
+        "aerial:54"
+      ],
+      "notesZh": "主跨延续原连廊轴线；同高外侧接台在南楼端面中走廊处接合，不凿北墙或端面体块。栏杆沿联合外缘，起端与楼端留口，平台与主跨之间没有横栏。",
+      "reliability": "主跨方向和楼外端接由用户纠正；桥宽、平台大小、柱距及遮挡接点为解释估计。"
+    }
+  ],
+  "features": [],
+  "sources": [
+    {
+      "path": "src/data/entrance-detail-observations.json",
+      "sha256": "63e66251f818fed8d3282d9845e1cf5a433aec06d43f2f9762cef3635518648c",
+      "limitationsZh": [
+        "全校米制尺度仍约±15%，门体尺寸、两侧门房深度及牌匾位置为多源参照估计。",
+        "没有门体合格多视图track，不把真实路缘锚定误称为门柱/梁测绘。",
+        "门外街道路面、石狮精细雕刻、门房内部不在本轮生成，保持源观测记录。",
+        "不改变已建北路、宿舍路接口、博学外巷或全校灯光与颜色。"
+      ],
+      "unrenderedCandidateIds": []
+    },
+    {
+      "path": "src/data/reconstructed-north-sports.json",
+      "sha256": "a68845b8153bcf7eaf831d04847d5ccc5bb06eb2426b5ed85ff1f00cec325285",
+      "limitationsZh": [
+        "高度来自真实aerial014局部点经独立Sim3到校园；留出中位0.139m/P95约0.795m不代表绝对米制精度，最大离群保留。",
+        "整体校园尺度仍约±15%；墙脚由屋缘向下解释，檐口退距、后侧和正交规整含近似。",
+        "西内屋面与较高女儿墙分开记录；小附体与白楼无独立合格屋面拟合，明确为估计。白楼前墙有真实三维立面点，但不能据此声称屋顶实测。",
+        "全景用于身份、门窗、瓷砖、通行语义，未把未通过的全景pose当三维测量。"
+      ],
+      "unrenderedCandidateIds": []
+    },
+    {
+      "path": "src/data/reconstructed-elevated-links.json",
+      "sha256": "7270ca128ed854cff9d8ac6e557f2d6758ac4dabf35af1adfbcf24d4e5ce60fa",
+      "limitationsZh": [
+        "用户已纠正为原轴直延及楼外端部接台；旧斜桥和北长墙凹槽不再生成。",
+        "平台对准中走廊端面；师本红双门有112秒原片，超越端门与平台尺寸仍为解释。",
+        "原相机/像点及实际扫描不改；保留板心与板顶的正确高度约定，不新画全楼内部。"
+      ],
+      "unrenderedCandidateIds": []
+    }
+  ]
+}

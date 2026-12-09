@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "surfacePolicy": "Interpreted structural white model separate from observed multi-view points",
+  "pointCount": 12414,
+  "pointSource": "aerial-campus-coarse/model-0-qualified.ply",
+  "allQualifiedPointsRetained": true,
+  "transformSource": "frame.json",
+  "cameraCount": 74,
+  "cameraPathsAcrossHardCuts": false,
+  "evidenceFrameCount": 109,
+  "supplementaryEvidenceFrameCount": 10,
+  "notSurveyGeometry": true,
+  "scienceObservatoryInterpretation": {
+    "measuredSource": "science-observatory.json",
+    "displayCenterX": -2.519,
+    "policy": "Source measurements retained; editable appearance uses the reviewed avenue axis."
+  }
+}

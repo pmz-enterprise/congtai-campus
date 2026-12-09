@@ -1,0 +1,35 @@
+[
+  {
+    "id": "esri-wayback-2017",
+    "title": "2017归档卫星图 · 实拍2016-01-26",
+    "image": "/references/osm-wayback-2017-overview.jpg",
+    "sourceUrl": "https://www.arcgis.com/home/item.html?id=142407ec40104d678072fc4347aeacd2",
+    "imageUrl": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/23264/17/51191/107217",
+    "publishedAt": "2017-10-25",
+    "capturedAt": "2016-01-26",
+    "note": "Esri World Imagery Wayback 2017-10-25归档；影像元数据SRC_DATE=20160126，DigitalGlobe WV02，原始分辨率0.5米，标称水平精度10.16米。图像北向上，可见西侧椭圆跑道、东侧楼群及北侧校门道路。",
+    "usage": "校园布局、建筑足迹、场地位置与尺寸估计的主要依据。2017是归档时间，实际拍摄为2016年。影像不直接证明蓝顶体量为图书馆；该体量归回实验楼及图书馆改放东侧的校正另据2026-10-26用户在校记忆alumni-memory-2017。"
+  },
+  {
+    "id": "exam-map-2023",
+    "title": "丛台校区平面示意图 · 2023年公开",
+    "image": "/references/map-exam-2023-b.jpeg",
+    "sourceUrl": "https://www.sohu.com/a/745572898_121106842",
+    "imageUrl": "https://p6.itc.cn/q_70/images03/20231220/e29432d5304e4b58ba02989eb835bef5.jpeg",
+    "publishedAt": "2023-12-20",
+    "capturedAt": null,
+    "note": "邯郸招生考试考点提示的转载，文章第6考点明确列出丛台路46号；示意图标注科学馆、实验楼、师本楼、超越楼、励志楼、博学楼及男女生公寓。原图南在上、东在左，需旋转180度与北向上卫星图对照。",
+    "usage": "建筑命名和相对位置的交叉核对。图为示意图且晚于2017年，不能直接当作2017年的测绘图或等比例平面。此图未标图书馆；图书馆东侧位置与原西侧体量属实验楼的校正来自独立的用户在校记忆alumni-memory-2017。"
+  },
+  {
+    "id": "osm-boundary",
+    "title": "OSM校区边界 · 卫星图叠加",
+    "image": "/references/osm-wayback-2017-boundary-overlay.jpg",
+    "sourceUrl": "https://www.openstreetmap.org/way/1466153441",
+    "imageUrl": "https://www.openstreetmap.org/api/0.6/way/1466153441/full",
+    "publishedAt": "2026-01-11",
+    "capturedAt": null,
+    "note": "OSM way 1466153441标记amenity=school、education=school，未填写校名；与丛台老校区POI、邻接丛台公园的方位和2016影像中的校园范围相符。坐标WGS84，保存在osm-campus-boundary.geojson。",
+    "usage": "用作校园边界与公园邻接关系的辅助约束。该众包边界为2026年录入，不能解释为2017年历史确权或测绘边界。"
+  }
+]

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3ed" />
+    <meta name="description" content="逐场景查看邯郸一中丛台校区的公开校园全景，与视频和结构模型交叉核对。" />
+    <title>校园全景 · 重返一中</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/panorama-viewer.css" />
+  </head>
+  <body>
+    <main class="panorama-app">
+      <aside class="panorama-sidebar" aria-label="全景场景目录">
+        <a class="panorama-home" href="./structure.html">重返一中 <span>／ 丛台校区</span></a>
+        <header>
+          <p class="panorama-kicker">原景 · 逐处核对</p>
+          <h1>校园全景</h1>
+          <p class="panorama-intro">转过身，看看楼与路的关系。</p>
+        </header>
+        <div class="panorama-picker">
+          <label for="panorama-scenes">选择场景 <span id="panorama-count">28处</span></label>
+          <select id="panorama-scenes" disabled aria-label="选择全景场景"><option>正在读取场景…</option></select>
+          <div class="scene-navigation">
+            <button id="panorama-previous" type="button" disabled>← 上一处</button>
+            <button id="panorama-next" type="button" disabled>下一处 →</button>
+          </div>
+        </div>
+        <details class="panorama-directory">
+          <summary>展开场景目录 <span aria-hidden="true">＋</span></summary>
+          <div id="panorama-scene-list"></div>
+        </details>
+        <div class="panorama-context">
+          <span class="context-dot" aria-hidden="true"></span>
+          <p>全景只覆盖部分校园。<br />目录顺序不代表相邻或道路连通；结合视频与校园记忆一起核对。</p>
+        </div>
+        <p class="panorama-source">场景名称沿用原站，拍摄年份待核实。原水印保留；网页图片作等比例缩小。</p>
+        <nav class="panorama-links" aria-label="其他核对资料">
+          <a href="./structure.html">全校结构核对 <span>↗</span></a>
+          <a href="./reconstruction.html">逐段查看视频 <span>↗</span></a>
+          <a id="panorama-source" href="http://www.cm720.com/tour/201998c0555be124" target="_blank" rel="noopener">驰鸣全景 · 原始来源 <span>↗</span></a>
+        </nav>
+      </aside>
+      <section class="panorama-stage" id="panorama-viewport" aria-label="可拖动环视的校园全景">
+        <div class="panorama-heading">
+          <p id="panorama-position">公开全景</p>
+          <h2 id="panorama-title">正在展开校园…</h2>
+        </div>
+        <div class="panorama-tools" aria-label="全景查看工具">
+          <button id="panorama-reset" type="button" title="回到初始方向" aria-label="回到初始方向">复位</button>
+          <button id="panorama-zoom-in" type="button" title="放大" aria-label="放大全景">＋</button>
+          <button id="panorama-zoom-out" type="button" title="缩小" aria-label="缩小全景">−</button>
+          <button id="panorama-fullscreen" type="button" aria-label="全屏查看" title="全屏查看">全屏</button>
+        </div>
+        <div id="panorama-loading" class="panorama-loading" role="status"><span></span><p>正在展开全景…</p></div>
+        <div id="panorama-error" class="panorama-error" role="alert" hidden><h2>这处全景暂未展开</h2><p id="panorama-error-message"></p><button id="panorama-retry" type="button">重新加载</button></div>
+        <footer class="panorama-footer">
+          <p id="panorama-status" role="status">公开原景 · 保留原始朝向与水印</p>
+          <p class="panorama-gestures">拖动环视 · 滚轮缩放 · 方向键转动</p>
+        </footer>
+      </section>
+    </main>
+    <script type="module" src="./src/panorama-viewer.js"></script>
+  </body>
+</html>

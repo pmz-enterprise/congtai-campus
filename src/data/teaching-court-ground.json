@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceData": "src/data/teaching-court-ground.json",
+  "scopeZh": "两处内院地面及低连廊地面层细节；保留既有楼位/道路/楼板/楼梯。",
+  "sourceReview": "reference/spatial-layout/teaching-court-ground-review/README.md",
+  "limitationsZh": [
+    "灰色颗粒方格硬地、绿色涂装台基、低廊外缘围网和门旁长凳由全景支持。",
+    "确切铺地格宽、网孔、凳长及设备尺寸为解释性近似，不是现场测绘。",
+    "台阶按现有内院.072m与廊板.18m的高差适配，不抬高已确认楼梯入口。",
+    "门体采用侧收的折叠构件表示；原片门的开闭状态不同，不新增贯穿校外的道路。"
+  ],
+  "entities": [
+    {
+      "entityId": "boxue",
+      "sourceIds": [
+        "pano:9461803bf8443b52",
+        "immersive:425",
+        "aerial:52"
+      ],
+      "courtSurfaceId": "boxue-inner-court-paving",
+      "courtTopY": 0.072,
+      "courtOverlayY": 0.075,
+      "pavingGridMetres": 0.9,
+      "lowspanPartId": "boxue-low-front-gallery",
+      "galleryPartIds": [
+        "boxue-north-open-gallery",
+        "boxue-south-open-gallery",
+        "boxue-west-open-gallery",
+        "boxue-low-front-gallery"
+      ],
+      "galleryTopY": 0.18,
+      "floorPaintTopY": 0.184,
+      "greenEdgeBandWidth": 0.42,
+      "stepDepth": 0.3,
+      "intermediateStepTopY": 0.126,
+      "gate": {
+        "zRange": [
+          -12.650373921000002,
+          -9.520185175
+        ],
+        "bayIndex": 3,
+        "openingCentreZ": -11.085279548,
+        "height": 2.52,
+        "baseY": 0.184,
+        "foldedWidth": 0.23,
+        "state": "side-folded-display-interpretation",
+        "displayBasis": "central observed structural bay; exact leaf positions estimated"
+      },
+      "fence": {
+        "outerEdgeIndex": 3,
+        "height": 2.52,
+        "meshPitch": 0.22,
+        "wireWidth": 0.009,
+        "zRange": [
+          -23.260940159,
+          1.0903810629999986
+        ],
+        "courtyardOffsetMetres": 0.08
+      },
+      "benches": {
+        "zRuns": [
+          [
+            -19.730751413,
+            -12.930373921000001
+          ],
+          [
+            -9.240185175,
+            -2.439807683000002
+          ]
+        ],
+        "seatHeightAboveGallery": 0.44,
+        "seatDepth": 0.36,
+        "offsetFromFence": 0.48,
+        "slabThickness": 0.1
+      },
+      "bulletinBoards": {
+        "zFractions": [
+          0.25,
+          0.7
+        ],
+        "width": 1.65,
+        "height": 0.85,
+        "centreY": 1.62
+      }
+    },
+    {
+      "entityId": "lizhi",
+      "sourceIds": [
+        "pano:48fdd1c6f6be0134",
+        "immersive:580",
+        "aerial:64"
+      ],
+      "courtSurfaceId": "lizhi-inner-court-paving",
+      "courtTopY": 0.072,
+      "courtOverlayY": 0.075,
+      "pavingGridMetres": 0.9,
+      "lowspanPartId": "lizhi-low-front-wing",
+      "galleryPartIds": [
+        "lizhi-north-open-gallery",
+        "lizhi-south-open-gallery",
+        "lizhi-east-open-gallery",
+        "lizhi-low-front-wing"
+      ],
+      "galleryTopY": 0.18,
+      "floorPaintTopY": 0.184,
+      "greenEdgeBandWidth": 0.42,
+      "stepDepth": 0.3,
+      "intermediateStepTopY": 0.126,
+      "gate": {
+        "zRange": [
+          -12.650373921000002,
+          -9.520185175
+        ],
+        "bayIndex": 3,
+        "openingCentreZ": -11.085279548,
+        "height": 2.52,
+        "baseY": 0.184,
+        "foldedWidth": 0.23,
+        "state": "side-folded-display-interpretation",
+        "displayBasis": "central observed structural bay; exact leaf positions estimated"
+      },
+      "fence": {
+        "outerEdgeIndex": 3,
+        "height": 2.52,
+        "meshPitch": 0.22,
+        "wireWidth": 0.009,
+        "zRange": [
+          -23.260940159,
+          1.0903810629999986
+        ],
+        "courtyardOffsetMetres": 0.08
+      },
+      "benches": {
+        "zRuns": [
+          [
+            -19.730751413,
+            -12.930373921000001
+          ],
+          [
+            -9.240185175,
+            -2.439807683000002
+          ]
+        ],
+        "seatHeightAboveGallery": 0.44,
+        "seatDepth": 0.36,
+        "offsetFromFence": 0.48,
+        "slabThickness": 0.1
+      },
+      "bulletinBoards": {
+        "zFractions": [
+          0.28,
+          0.72
+        ],
+        "width": 1.65,
+        "height": 0.85,
+        "centreY": 1.62
+      }
+    }
+  ]
+}

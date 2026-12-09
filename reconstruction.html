@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5ef" />
+    <title>校园影像逐段核查 · 丛台校区</title>
+    <meta name="description" content="逐段查看丛台校区原视频、关键帧与局部重建结果。所有局部模型均保留质量和定位的不确定性。" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/reconstruction-audit.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#audit-detail">跳到当前片段</a>
+    <header class="audit-header">
+      <div class="audit-brand"><span class="brand-mark" aria-hidden="true">一</span><span>丛台校区<br /><small>校园影像核查</small></span></div>
+      <div class="heading-copy"><p class="eyebrow">从原片出发，逐段核对</p><h1>先看清每一段，再谈校园全貌。</h1></div>
+      <button id="refresh-audit" class="quiet-button" type="button">刷新进度 <span aria-hidden="true">↻</span></button>
+    </header>
+    <a class="structure-audit-entry" href="./structure.html"><span><strong>全校结构核对</strong><small>把已定位的楼群与路面放到同一坐标，查看院落开口与证据。</small></span><span aria-hidden="true">查看结构白模 ↗</span></a>
+    <div class="audit-notice" role="note"><span class="notice-dot" aria-hidden="true"></span><p id="audit-warning">正在读取逐段审阅记录。局部点云尚未拼接到校园，尺度与朝向未统一。</p></div>
+    <section id="audit-totals" class="audit-totals" aria-label="各类处理数量"></section>
+    <main class="audit-workspace">
+      <aside class="segment-browser" aria-label="选择视频和片段">
+        <div class="browser-heading"><h2>原片与切段</h2><span id="visible-count" class="small-label"></span></div>
+        <label class="filter-label" for="video-filter">来源视频</label>
+        <select id="video-filter"><option value="all">全部视频</option></select>
+        <div class="filter-row"><div><label class="filter-label" for="status-filter">处理状态</label><select id="status-filter"><option value="all">全部状态</option><option value="usable">局部可用 / 可审查</option><option value="fragmentary">片段不完整</option><option value="failed">失败 / 退化</option><option value="pending">待处理 / 处理中</option><option value="not-attempted">不适合重建</option></select></div><div><label class="filter-label" for="search-filter">查找片段</label><input id="search-filter" type="search" placeholder="编号 / 画面内容" autocomplete="off" /></div></div>
+        <label class="checkbox-label"><input id="unlocated-filter" type="checkbox" /> 只看定位尚不明确的片段</label>
+        <p id="video-summary" class="video-summary"></p>
+        <div id="segment-list" class="segment-list" aria-label="片段列表"></div>
+        <p id="empty-list" class="empty-list" hidden>没有符合筛选条件的片段。</p>
+      </aside>
+      <section id="audit-detail" class="audit-detail" aria-label="当前片段证据" tabindex="-1">
+        <div id="audit-loading" class="loading-state" role="status">正在读取本地核查记录…</div>
+        <div id="audit-error" class="loading-state error-state" role="alert" hidden></div>
+        <article id="segment-detail" hidden>
+          <div class="detail-heading"><div><p id="detail-source" class="eyebrow"></p><h2 id="detail-title"></h2><p id="detail-time" class="detail-time"></p></div><span id="detail-status" class="status-badge"></span></div>
+          <p id="detail-observation" class="detail-observation"></p>
+          <div id="detail-location" class="location-note"></div>
+          <div class="evidence-heading"><h3>原片关键帧</h3><span class="small-label">保留时码，逐段核对</span></div>
+          <div id="keyframes" class="keyframes"></div>
+          <section class="model-section" aria-label="当前片段的局部重建">
+            <div class="evidence-heading"><h3>局部重建</h3><span id="model-quality" class="small-label"></span></div>
+            <div id="metrics" class="metric-grid"></div>
+            <p id="quality-note" class="quality-note"></p>
+            <div id="representation-control" class="representation-control" hidden><label for="cloud-representation">查看这一局部的</label><select id="cloud-representation"></select><span class="small-label">同一局部，不与其他片段叠放</span></div>
+            <div id="cloud-shell" class="cloud-shell">
+              <div id="cloud-viewport" aria-label="单个片段的局部点云视图"></div>
+              <div id="cloud-placeholder" class="cloud-placeholder"><span class="cloud-symbol" aria-hidden="true">∴</span><p id="cloud-placeholder-text">选择一个片段查看重建状态。</p><button id="load-cloud" type="button" class="primary-button" hidden>打开这段局部点云</button></div>
+              <div id="cloud-loading" class="cloud-loading" role="status" hidden>正在载入局部点云…</div>
+              <div id="cloud-controls" class="cloud-controls" hidden><button id="reset-cloud" class="viewer-button" type="button">复位</button><label><input id="show-cameras" type="checkbox" checked /> 相机</label><label>点大小 <input id="point-size" type="range" min="1" max="5" value="2" step=".25" /></label></div>
+              <p id="cloud-caption" class="cloud-caption" hidden>局部点云，尚未拼接到校园 · 拖动旋转，滚轮缩放</p>
+            </div>
+            <div class="local-warning">每段采用独立局部坐标。点云有形状不代表重建可靠，尺度、朝向和楼宇位置仍需核实。</div>
+            <div id="resource-links" class="resource-links"></div>
+          </section>
+          <details class="audit-notes"><summary>审阅说明与相邻片段的关系</summary><p id="detail-notes"></p><div id="alignment-links"></div><p id="method-details" class="small-label"></p></details>
+        </article>
+      </section>
+    </main>
+    <footer class="audit-footer"><span>原始视频 → 独立切段 → 局部重建 → 核实位置</span><span id="updated-at"></span></footer>
+    <dialog id="frame-dialog" class="frame-dialog"><div class="dialog-top"><p id="frame-dialog-title"></p><button id="close-frame" type="button" class="quiet-button">关闭 <span aria-hidden="true">×</span></button></div><img id="frame-dialog-image" alt="" /><a id="frame-original" class="quiet-link" target="_blank" rel="noopener">打开这张关键帧 ↗</a></dialog>
+    <script type="module" src="./src/reconstruction-audit.js"></script>
+  </body>
+</html>

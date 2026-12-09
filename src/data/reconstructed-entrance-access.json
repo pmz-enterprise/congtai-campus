@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "features": [
+    {
+      "id": "boxue-main-entry-walk",
+      "name": "博学楼门洞步行通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          15.77,
+          -12.0547
+        ],
+        [
+          15.7701,
+          -9.2547
+        ],
+        [
+          27.2457,
+          -9.2548
+        ],
+        [
+          27.2458,
+          -12.0548
+        ]
+      ],
+      "access": "gate-controlled",
+      "passagePartId": "boxue-west-cross-wing",
+      "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "reliability": "全景/地面片确认门洞及硬地；门洞位置和尺度随近似楼体，门禁是否开放不由照片推断",
+      "evidence": [
+        "pano:2183f449afbb737d",
+        "immersive:410",
+        "aerial:52"
+      ],
+      "materialRole": "concrete",
+      "surfaceY": 0.164
+    },
+    {
+      "id": "boxue-inner-court-paving",
+      "name": "博学楼内院硬地",
+      "kind": "plaza",
+      "polygon": [
+        [
+          49.659384801,
+          -19.866104579
+        ],
+        [
+          27.178090667,
+          -19.865850937
+        ],
+        [
+          27.178068743,
+          -1.72961249
+        ],
+        [
+          49.659362877,
+          -1.729866132
+        ]
+      ],
+      "surfaceY": 0.072,
+      "materialRole": "concrete",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "evidence": [
+        "pano:9461803bf8443b52",
+        "pano:2183f449afbb737d",
+        "immersive:410",
+        "aerial:52"
+      ],
+      "reliability": "内院全景与既有院落边界共同解释；檐下地面尺度仍随近似楼体",
+      "notesZh": "内院为真实硬质铺地。只铺现有开放内院范围，廊下仍由原楼板结构表示，不新增车行穿院路线。"
+    },
+    {
+      "id": "lizhi-main-entry-walk",
+      "name": "励志楼门洞步行通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -20.808,
+          -12.0547
+        ],
+        [
+          -20.8081,
+          -9.2547
+        ],
+        [
+          -32.2837,
+          -9.2548
+        ],
+        [
+          -32.2838,
+          -12.0548
+        ]
+      ],
+      "access": "gate-controlled",
+      "passagePartId": "lizhi-east-cross-wing",
+      "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "reliability": "全景/地面片确认门洞及硬地；门洞位置和尺度随近似楼体，门禁是否开放不由照片推断",
+      "evidence": [
+        "pano:48fdd1c6f6be0134",
+        "immersive:580",
+        "aerial:64"
+      ],
+      "materialRole": "concrete",
+      "surfaceY": 0.164
+    },
+    {
+      "id": "lizhi-inner-court-paving",
+      "name": "励志楼内院硬地",
+      "kind": "plaza",
+      "polygon": [
+        [
+          -54.697384801,
+          -19.866104579
+        ],
+        [
+          -32.216090667,
+          -19.865850937
+        ],
+        [
+          -32.216068743,
+          -1.72961249
+        ],
+        [
+          -54.697362877,
+          -1.729866132
+        ]
+      ],
+      "surfaceY": 0.072,
+      "materialRole": "concrete",
+      "sourceData": "src/data/reconstructed-entrance-access.json",
+      "evidence": [
+        "pano:63922959c3819dc9",
+        "pano:48fdd1c6f6be0134",
+        "immersive:580",
+        "aerial:64"
+      ],
+      "reliability": "内院全景与既有院落边界共同解释；檐下地面尺度仍随近似楼体",
+      "notesZh": "内院为真实硬质铺地。只铺现有开放内院范围，廊下仍由原楼板结构表示，不新增车行穿院路线。"
+    }
+  ],
+  "buildingRefinements": [
+    {
+      "entityId": "boxue",
+      "partId": "boxue-west-cross-wing",
+      "target": "frame",
+      "baselinePolygon": [
+        [
+          25.52863625,
+          -23.851447144
+        ],
+        [
+          17.721533779,
+          -23.851422893
+        ],
+        [
+          17.721843123,
+          2.541922365
+        ],
+        [
+          25.527945607,
+          2.54190324
+        ]
+      ],
+      "openings": [
+        {
+          "id": "boxue-main-gated-passage",
+          "axisEdgeIndex": 1,
+          "fractionRange": [
+            0.4469563260655831,
+            0.5530436739344169
+          ],
+          "clearHeight": 3.0,
+          "widthEstimate": 2.8,
+          "access": "gate-controlled",
+          "evidence": [
+            "pano:2183f449afbb737d",
+            "immersive:410"
+          ],
+          "placementBasis": "Observed through-doorway in a named teaching wing; centre follows the existing approximate forecourt midpoint; width 2.8 m and height 3.0 m are photo-informed estimates, not survey",
+          "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。"
+        }
+      ]
+    },
+    {
+      "entityId": "lizhi",
+      "partId": "lizhi-east-cross-wing",
+      "target": "frame",
+      "baselinePolygon": [
+        [
+          -30.56663625,
+          -23.851447144
+        ],
+        [
+          -22.759533779,
+          -23.851422893
+        ],
+        [
+          -22.759843123,
+          2.541922365
+        ],
+        [
+          -30.565945607,
+          2.54190324
+        ]
+      ],
+      "openings": [
+        {
+          "id": "lizhi-main-gated-passage",
+          "axisEdgeIndex": 1,
+          "fractionRange": [
+            0.4469563260655831,
+            0.5530436739344169
+          ],
+          "clearHeight": 3.0,
+          "widthEstimate": 2.8,
+          "access": "gate-controlled",
+          "evidence": [
+            "pano:48fdd1c6f6be0134",
+            "immersive:580"
+          ],
+          "placementBasis": "Observed through-doorway in a named teaching wing; centre follows the existing approximate forecourt midpoint; width 2.8 m and height 3.0 m are photo-informed estimates, not survey",
+          "notesZh": "原片/全景可见从主路门前穿向内院的门洞。门洞宽高及端面中线位置仍含估计，保留门禁属性；没有把整层架空。"
+        }
+      ]
+    }
+  ],
+  "limitationsZh": [
+    "门洞的存在由影像确认，绝对位置、2.8米宽和3米高仍为估计。",
+    "门禁属于受控通行，连续铺地不代表门始终打开。"
+  ]
+}

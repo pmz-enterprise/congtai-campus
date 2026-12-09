@@ -1,0 +1,90 @@
+{
+  "source": {
+    "itemID": "142407ec40104d678072fc4347aeacd2",
+    "itemTitle": "World Imagery (Wayback 2017-10-25)",
+    "itemURL": "https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/23264/{level}/{row}/{col}",
+    "metadataLayerUrl": "https://metadata.maptiles.arcgis.com/arcgis/rest/services/World_Imagery_Metadata_2017_r18/MapServer",
+    "metadataLayerItemID": "f672a5e8779f4f8fbf9a487f1534c262",
+    "layerIdentifier": "WB_2017_R18"
+  },
+  "zoom": 18,
+  "tileOrigin": [
+    214434,
+    102381
+  ],
+  "sizePixels": [
+    768,
+    1024
+  ],
+  "northWest": [
+    114.48028564453125,
+    36.61883440069682
+  ],
+  "southEast": [
+    114.48440551757812,
+    36.61442534338384
+  ],
+  "errors": [
+    [
+      214434,
+      102381,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214434,
+      102382,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214434,
+      102383,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214434,
+      102384,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214435,
+      102381,
+      "HTTP Error 403: Forbidden"
+    ],
+    [
+      214435,
+      102382,
+      "HTTP Error 403: Forbidden"
+    ],
+    [
+      214435,
+      102383,
+      "HTTP Error 403: Forbidden"
+    ],
+    [
+      214435,
+      102384,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214436,
+      102381,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214436,
+      102382,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214436,
+      102383,
+      "HTTP Error 404: Not Found"
+    ],
+    [
+      214436,
+      102384,
+      "HTTP Error 404: Not Found"
+    ]
+  ],
+  "note": "Wayback publication date is not image capture date; image metadata still to inspect."
+}

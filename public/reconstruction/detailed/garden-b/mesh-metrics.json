@@ -1,0 +1,132 @@
+{
+  "generatedAt": "2026-10-26T16:20:54.632672+00:00",
+  "method": "Open3D TSDF fusion of calibrated original-camera plane-sweep depth maps with >=2 other depth-map checks",
+  "vertices": 89480,
+  "triangles": 106350,
+  "observations": [
+    {
+      "file": "pair-00-consistent.npz",
+      "source": "immersive_f0010180.jpg",
+      "acceptedPixels": 1438
+    },
+    {
+      "file": "pair-01-consistent.npz",
+      "source": "immersive_f0010210.jpg",
+      "acceptedPixels": 1534
+    },
+    {
+      "file": "pair-02-consistent.npz",
+      "source": "immersive_f0010240.jpg",
+      "acceptedPixels": 4856
+    },
+    {
+      "file": "pair-03-consistent.npz",
+      "source": "immersive_f0010270.jpg",
+      "acceptedPixels": 7481
+    },
+    {
+      "file": "pair-04-consistent.npz",
+      "source": "immersive_f0010300.jpg",
+      "acceptedPixels": 7408
+    },
+    {
+      "file": "pair-05-consistent.npz",
+      "source": "immersive_f0010330.jpg",
+      "acceptedPixels": 13426
+    },
+    {
+      "file": "pair-06-consistent.npz",
+      "source": "immersive_f0010360.jpg",
+      "acceptedPixels": 13046
+    },
+    {
+      "file": "pair-07-consistent.npz",
+      "source": "immersive_f0010390.jpg",
+      "acceptedPixels": 13671
+    },
+    {
+      "file": "pair-08-consistent.npz",
+      "source": "immersive_f0010420.jpg",
+      "acceptedPixels": 7205
+    },
+    {
+      "file": "pair-09-consistent.npz",
+      "source": "immersive_f0010450.jpg",
+      "acceptedPixels": 5919
+    },
+    {
+      "file": "pair-10-consistent.npz",
+      "source": "immersive_f0010480.jpg",
+      "acceptedPixels": 7058
+    },
+    {
+      "file": "pair-11-consistent.npz",
+      "source": "immersive_f0010510.jpg",
+      "acceptedPixels": 9246
+    },
+    {
+      "file": "pair-12-consistent.npz",
+      "source": "immersive_f0010550.jpg",
+      "acceptedPixels": 13805
+    },
+    {
+      "file": "pair-13-consistent.npz",
+      "source": "immersive_f0010580.jpg",
+      "acceptedPixels": 14439
+    },
+    {
+      "file": "pair-14-consistent.npz",
+      "source": "immersive_f0010610.jpg",
+      "acceptedPixels": 4061
+    },
+    {
+      "file": "pair-16-consistent.npz",
+      "source": "immersive_f0010670.jpg",
+      "acceptedPixels": 3985
+    },
+    {
+      "file": "pair-17-consistent.npz",
+      "source": "immersive_f0010700.jpg",
+      "acceptedPixels": 11076
+    },
+    {
+      "file": "pair-18-consistent.npz",
+      "source": "immersive_f0010730.jpg",
+      "acceptedPixels": 19512
+    },
+    {
+      "file": "pair-19-consistent.npz",
+      "source": "immersive_f0010760.jpg",
+      "acceptedPixels": 22873
+    },
+    {
+      "file": "pair-20-consistent.npz",
+      "source": "immersive_f0010790.jpg",
+      "acceptedPixels": 19367
+    },
+    {
+      "file": "pair-21-consistent.npz",
+      "source": "immersive_f0010820.jpg",
+      "acceptedPixels": 22644
+    },
+    {
+      "file": "pair-22-consistent.npz",
+      "source": "immersive_f0010850.jpg",
+      "acceptedPixels": 26158
+    },
+    {
+      "file": "pair-23-consistent.npz",
+      "source": "immersive_f0010880.jpg",
+      "acceptedPixels": 24302
+    }
+  ],
+  "voxelLengthLocalUnits": 0.023681198557217918,
+  "sdfTruncationLocalUnits": 0.09472479422887167,
+  "absoluteScaleKnown": false,
+  "coordinateSystem": "Local COLMAP frame, arbitrary scale; unaligned to campus or other clips",
+  "glbWritten": true,
+  "surfacePolicy": "Observed open surfaces. No Poisson closing, no invented building backfaces, no ground-coordinate placement.",
+  "elapsedSeconds": 0.45948934499756433,
+  "depthMethod": "Original calibrated undistorted camera CPU inverse-depth plane sweep; best-two independent-view 7x7 NCC, uniqueness and >=2 other depth map consistency",
+  "sourceSelectedModel": 1
+}

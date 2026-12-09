@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": 1,
+  "sourceData": "src/data/classroom-junctions.json",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "authorityZh": "用户确认两侧分栋每三扇外窗对应一间教室；最靠主横楼那间的门窗也需按完整房间调整；实际建筑不应打穿，主路侧外墙完整保留。",
+  "roomBoundaryPolicyZh": "保留九个外窗，把相邻三窗分成一间；所有房间均按完整物理墙段布置内侧门窗，包括藏在主横楼连接处的最内间，不压缩到外露墙段。",
+  "limitationsZh": [
+    "教室范围由当前楼翼和九个外窗推导；门窗宽度及距墙端位置仍为解释性估计。",
+    "局部连接仅延到侧翼最内教室的端墙：北约3.98米、南约2.79米，保留主路侧完整外墙，不作为贯穿主横楼的通道。",
+    "最内教室在连接处遮挡的内墙段纳入门窗布局，完整教室室内隔墙和更深处交通仍未实测。",
+    "原始结构观测、九个外窗及真实扫描不移动，楼内梯和外侧两组梯保持。"
+  ],
+  "wings": [
+    {
+      "partId": "boxue-north-wing",
+      "outerFacade": "boxue-north-outer",
+      "outerEdgeIndex": 0,
+      "innerFacade": "boxue-court-north",
+      "innerEdgeIndex": 2,
+      "innerWallLength": 27.504361417000478,
+      "innerVisibleRange": [
+        0.14485041583125852,
+        1
+      ],
+      "crosswingWallIntersectionXZ": [
+        25.528575137425673,
+        -21.515992231503233
+      ],
+      "rooms": [
+        {
+          "outerBayIndices": [
+            0,
+            1,
+            2
+          ],
+          "outerBayFractions": [
+            0.055,
+            0.163,
+            0.271
+          ],
+          "outerFractionRange": [
+            0,
+            0.325
+          ],
+          "innerFractionRange": [
+            0.675,
+            1
+          ],
+          "polygonXZ": [
+            [
+              49.048652581,
+              -28.980093341
+            ],
+            [
+              40.110060115924995,
+              -28.980093341
+            ],
+            [
+              40.110000905475005,
+              -21.51599494905
+            ],
+            [
+              49.048918366,
+              -21.515996615
+            ]
+          ],
+          "areaM2": 66.71973909819718,
+          "exteriorWindowGroupCenterXZ": [
+            44.565604667746996,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.837,
+          "exposedInnerFractionRange": [
+            0.675,
+            1
+          ],
+          "exposedInnerLengthM": 8.938917460525154,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.7044498747932878,
+              "width": 0.82,
+              "centerXZ": [
+                40.92000090547499,
+                -21.51599510001006
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.8375,
+              "width": 1.88,
+              "centerXZ": [
+                44.57945963573751,
+                -21.515995782024998
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.9705501252067122,
+              "width": 0.82,
+              "centerXZ": [
+                48.23891836600002,
+                -21.51599646403994
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            3,
+            4,
+            5
+          ],
+          "outerBayFractions": [
+            0.379,
+            0.487,
+            0.595
+          ],
+          "outerFractionRange": [
+            0.325,
+            0.649
+          ],
+          "innerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "polygonXZ": [
+            [
+              40.110060115924995,
+              -28.980093341
+            ],
+            [
+              31.198971012281,
+              -28.980093341
+            ],
+            [
+              31.198587806367,
+              -21.515993288226
+            ],
+            [
+              40.110000905475005,
+              -21.51599494905
+            ]
+          ],
+          "areaM2": 66.51446241586945,
+          "exteriorWindowGroupCenterXZ": [
+            35.654515564103,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.5130000000000001,
+          "exposedInnerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "exposedInnerLengthM": 8.911413099108156,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.3804498747932878,
+              "width": 0.82,
+              "centerXZ": [
+                32.00858780636699,
+                -21.515993439186058
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.513,
+              "width": 1.88,
+              "centerXZ": [
+                35.654294355921,
+                -21.515994118637998
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.6455501252067123,
+              "width": 0.82,
+              "centerXZ": [
+                39.30000090547502,
+                -21.51599479808994
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            6,
+            7,
+            8
+          ],
+          "outerBayFractions": [
+            0.703,
+            0.811,
+            0.919
+          ],
+          "outerFractionRange": [
+            0.649,
+            1
+          ],
+          "innerFractionRange": [
+            0,
+            0.351
+          ],
+          "polygonXZ": [
+            [
+              31.198971012281,
+              -28.980093341
+            ],
+            [
+              21.54529115,
+              -28.980093341
+            ],
+            [
+              21.544556949,
+              -21.515991489
+            ],
+            [
+              31.198587806367,
+              -21.515993288226
+            ]
+          ],
+          "areaM2": 72.057350984966,
+          "exteriorWindowGroupCenterXZ": [
+            26.743426460459002,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.18900000000000006,
+          "exposedInnerFractionRange": [
+            0.14485041583125852,
+            0.351
+          ],
+          "exposedInnerLengthM": 5.670012668941426,
+          "crosswingOverlapPolygonXZ": [
+            [
+              21.54478667319531,
+              -23.851434769071343
+            ],
+            [
+              21.544556949,
+              -21.515991489
+            ],
+            [
+              25.528575137425673,
+              -21.515992231503233
+            ],
+            [
+              25.52863625,
+              -23.851447144
+            ]
+          ],
+          "crosswingOverlapM2": 9.304274784855238,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.029449874793287804,
+              "width": 0.82,
+              "centerXZ": [
+                22.354556948999985,
+                -21.51599163996006
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.1755,
+              "width": 1.88,
+              "centerXZ": [
+                26.3715723776835,
+                -21.515992388613
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.32155012520671217,
+              "width": 0.82,
+              "centerXZ": [
+                30.388587806367013,
+                -21.51599313726594
+              ]
+            }
+          ],
+          "openingLayoutFractionRange": [
+            0,
+            0.351
+          ],
+          "openingLayoutPolicyZh": "按完整三外窗教室内墙排门—窗—门，藏在连接处的墙段参与布局；不压缩到外露半段。"
+        }
+      ]
+    },
+    {
+      "partId": "boxue-south-wing",
+      "outerFacade": "boxue-south-outer",
+      "outerEdgeIndex": 2,
+      "innerFacade": "boxue-court-south",
+      "innerEdgeIndex": 0,
+      "innerWallLength": 26.91935372600067,
+      "innerVisibleRange": [
+        0,
+        0.8964482573623281
+      ],
+      "crosswingWallIntersectionXZ": [
+        25.528014211007207,
+        -0.07984142420690409
+      ],
+      "rooms": [
+        {
+          "outerBayIndices": [
+            0,
+            1,
+            2
+          ],
+          "outerBayFractions": [
+            0.055,
+            0.163,
+            0.271
+          ],
+          "outerFractionRange": [
+            0,
+            0.325
+          ],
+          "innerFractionRange": [
+            0.675,
+            1
+          ],
+          "polygonXZ": [
+            [
+              22.740345256,
+              6.723249229
+            ],
+            [
+              31.489135216625,
+              6.723247279325
+            ],
+            [
+              31.48925818295,
+              -0.079842752675
+            ],
+            [
+              22.740468222,
+              -0.079840803
+            ]
+          ],
+          "areaM2": 59.51880577405537,
+          "exteriorWindowGroupCenterXZ": [
+            27.128199913175003,
+            6.7232482511630005
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.837,
+          "exposedInnerFractionRange": [
+            0.675,
+            0.8964482573623281
+          ],
+          "exposedInnerLengthM": 5.961243971942942,
+          "crosswingOverlapPolygonXZ": [
+            [
+              25.528014211007214,
+              -0.07984142420690409
+            ],
+            [
+              22.740468222,
+              -0.079840803
+            ],
+            [
+              22.740420833796072,
+              2.5419100694531616
+            ],
+            [
+              25.527945607,
+              2.54190324
+            ]
+          ],
+          "crosswingOverlapM2": 7.308214664338482,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.7050898754199156,
+              "width": 0.82,
+              "centerXZ": [
+                30.67925818295002,
+                -0.07984257216583736
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.8375,
+              "width": 1.88,
+              "centerXZ": [
+                27.114863202475,
+                -0.0798417778375
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.9699101245800844,
+              "width": 0.82,
+              "centerXZ": [
+                23.55046822199998,
+                -0.07984098350916265
+              ]
+            }
+          ],
+          "openingLayoutFractionRange": [
+            0.675,
+            1
+          ],
+          "openingLayoutPolicyZh": "按完整三外窗教室内墙排门—窗—门，藏在连接处的墙段参与布局；不压缩到外露半段。"
+        },
+        {
+          "outerBayIndices": [
+            3,
+            4,
+            5
+          ],
+          "outerBayFractions": [
+            0.379,
+            0.487,
+            0.595
+          ],
+          "outerFractionRange": [
+            0.325,
+            0.649
+          ],
+          "innerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "polygonXZ": [
+            [
+              31.489135216625,
+              6.723247279325
+            ],
+            [
+              40.211005823525,
+              6.723245335649
+            ],
+            [
+              40.211128790174,
+              -0.079844696351
+            ],
+            [
+              31.48925818295,
+              -0.079842752675
+            ]
+          ],
+          "areaM2": 59.33567098705824,
+          "exteriorWindowGroupCenterXZ": [
+            35.850070520075,
+            6.723246307487
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.5130000000000001,
+          "exposedInnerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "exposedInnerLengthM": 8.721870607224218,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.38108987541991557,
+              "width": 0.82,
+              "centerXZ": [
+                39.40112879017402,
+                -0.07984451584183735
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.513,
+              "width": 1.88,
+              "centerXZ": [
+                35.850193486562,
+                -0.079843724513
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.6449101245800845,
+              "width": 0.82,
+              "centerXZ": [
+                32.299258182949984,
+                -0.07984293318416265
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            6,
+            7,
+            8
+          ],
+          "outerBayFractions": [
+            0.703,
+            0.811,
+            0.919
+          ],
+          "outerFractionRange": [
+            0.649,
+            1
+          ],
+          "innerFractionRange": [
+            0,
+            0.351
+          ],
+          "polygonXZ": [
+            [
+              40.211005823525,
+              6.723245335649
+            ],
+            [
+              49.659698981,
+              6.72324323
+            ],
+            [
+              49.659821948,
+              -0.079846802
+            ],
+            [
+              40.211128790174,
+              -0.079844696351
+            ]
+          ],
+          "areaM2": 64.28031023597978,
+          "exteriorWindowGroupCenterXZ": [
+            44.571941126975,
+            6.723244363810999
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.18900000000000006,
+          "exposedInnerFractionRange": [
+            0,
+            0.351
+          ],
+          "exposedInnerLengthM": 9.448693157826234,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.030089875419915566,
+              "width": 0.82,
+              "centerXZ": [
+                48.84982194800002,
+                -0.07984662149083735
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.1755,
+              "width": 1.88,
+              "centerXZ": [
+                44.935475369087,
+                -0.0798457491755
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.3209101245800844,
+              "width": 0.82,
+              "centerXZ": [
+                41.02112879017398,
+                -0.07984487686016264
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "partId": "lizhi-north-wing",
+      "outerFacade": "lizhi-north-outer",
+      "outerEdgeIndex": 0,
+      "innerFacade": "lizhi-court-north",
+      "innerEdgeIndex": 2,
+      "innerWallLength": 27.504361417000474,
+      "innerVisibleRange": [
+        0.1448504158312584,
+        1
+      ],
+      "crosswingWallIntersectionXZ": [
+        -30.56657513742567,
+        -21.515992231503233
+      ],
+      "rooms": [
+        {
+          "outerBayIndices": [
+            0,
+            1,
+            2
+          ],
+          "outerBayFractions": [
+            0.055,
+            0.163,
+            0.271
+          ],
+          "outerFractionRange": [
+            0,
+            0.325
+          ],
+          "innerFractionRange": [
+            0.675,
+            1
+          ],
+          "polygonXZ": [
+            [
+              -54.086652581,
+              -28.980093341
+            ],
+            [
+              -45.148060115925006,
+              -28.980093341
+            ],
+            [
+              -45.148000905475,
+              -21.51599494905
+            ],
+            [
+              -54.086918366,
+              -21.515996615
+            ]
+          ],
+          "areaM2": 66.71973909819724,
+          "exteriorWindowGroupCenterXZ": [
+            -49.603604667747,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.837,
+          "exposedInnerFractionRange": [
+            0.675,
+            1
+          ],
+          "exposedInnerLengthM": 8.938917460525152,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.7044498747932879,
+              "width": 0.82,
+              "centerXZ": [
+                -45.95800090547499,
+                -21.51599510001006
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.8375,
+              "width": 1.88,
+              "centerXZ": [
+                -49.617459635737504,
+                -21.515995782024998
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.9705501252067121,
+              "width": 0.82,
+              "centerXZ": [
+                -53.27691836600001,
+                -21.51599646403994
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            3,
+            4,
+            5
+          ],
+          "outerBayFractions": [
+            0.379,
+            0.487,
+            0.595
+          ],
+          "outerFractionRange": [
+            0.325,
+            0.649
+          ],
+          "innerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "polygonXZ": [
+            [
+              -45.148060115925006,
+              -28.980093341
+            ],
+            [
+              -36.236971012281,
+              -28.980093341
+            ],
+            [
+              -36.236587806367,
+              -21.515993288226
+            ],
+            [
+              -45.148000905475,
+              -21.51599494905
+            ]
+          ],
+          "areaM2": 66.51446241586945,
+          "exteriorWindowGroupCenterXZ": [
+            -40.692515564103005,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.5130000000000001,
+          "exposedInnerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "exposedInnerLengthM": 8.911413099108156,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.3804498747932878,
+              "width": 0.82,
+              "centerXZ": [
+                -37.046587806366986,
+                -21.515993439186058
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.513,
+              "width": 1.88,
+              "centerXZ": [
+                -40.692294355921,
+                -21.515994118637998
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.6455501252067122,
+              "width": 0.82,
+              "centerXZ": [
+                -44.33800090547501,
+                -21.51599479808994
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            6,
+            7,
+            8
+          ],
+          "outerBayFractions": [
+            0.703,
+            0.811,
+            0.919
+          ],
+          "outerFractionRange": [
+            0.649,
+            1
+          ],
+          "innerFractionRange": [
+            0,
+            0.351
+          ],
+          "polygonXZ": [
+            [
+              -36.236971012281,
+              -28.980093341
+            ],
+            [
+              -26.58329115,
+              -28.980093341
+            ],
+            [
+              -26.582556949,
+              -21.515991489
+            ],
+            [
+              -36.236587806367,
+              -21.515993288226
+            ]
+          ],
+          "areaM2": 72.05735098496609,
+          "exteriorWindowGroupCenterXZ": [
+            -31.781426460459002,
+            -28.980093341
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.18900000000000006,
+          "exposedInnerFractionRange": [
+            0.1448504158312584,
+            0.351
+          ],
+          "exposedInnerLengthM": 5.670012668941427,
+          "crosswingOverlapPolygonXZ": [
+            [
+              -26.58278667319531,
+              -23.851434769071346
+            ],
+            [
+              -26.582556949,
+              -21.515991489
+            ],
+            [
+              -30.56657513742567,
+              -21.515992231503233
+            ],
+            [
+              -30.56663625,
+              -23.851447144
+            ]
+          ],
+          "crosswingOverlapM2": 9.304274784855295,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.02944987479328781,
+              "width": 0.82,
+              "centerXZ": [
+                -27.392556948999985,
+                -21.51599163996006
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.1755,
+              "width": 1.88,
+              "centerXZ": [
+                -31.4095723776835,
+                -21.515992388613
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.32155012520671217,
+              "width": 0.82,
+              "centerXZ": [
+                -35.42658780636701,
+                -21.51599313726594
+              ]
+            }
+          ],
+          "openingLayoutFractionRange": [
+            0,
+            0.351
+          ],
+          "openingLayoutPolicyZh": "按完整三外窗教室内墙排门—窗—门，藏在连接处的墙段参与布局；不压缩到外露半段。"
+        }
+      ]
+    },
+    {
+      "partId": "lizhi-south-wing",
+      "outerFacade": "lizhi-south-outer",
+      "outerEdgeIndex": 2,
+      "innerFacade": "lizhi-court-south",
+      "innerEdgeIndex": 0,
+      "innerWallLength": 26.919353726000665,
+      "innerVisibleRange": [
+        0,
+        0.8964482573623279
+      ],
+      "crosswingWallIntersectionXZ": [
+        -30.566014211007214,
+        -0.07984142420690409
+      ],
+      "rooms": [
+        {
+          "outerBayIndices": [
+            0,
+            1,
+            2
+          ],
+          "outerBayFractions": [
+            0.055,
+            0.163,
+            0.271
+          ],
+          "outerFractionRange": [
+            0,
+            0.325
+          ],
+          "innerFractionRange": [
+            0.675,
+            1
+          ],
+          "polygonXZ": [
+            [
+              -27.778345256,
+              6.723249229
+            ],
+            [
+              -36.527135216625,
+              6.723247279325
+            ],
+            [
+              -36.52725818295,
+              -0.079842752675
+            ],
+            [
+              -27.778468222,
+              -0.079840803
+            ]
+          ],
+          "areaM2": 59.518805774055366,
+          "exteriorWindowGroupCenterXZ": [
+            -32.166199913175,
+            6.7232482511630005
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.837,
+          "exposedInnerFractionRange": [
+            0.675,
+            0.8964482573623279
+          ],
+          "exposedInnerLengthM": 5.961243971942935,
+          "crosswingOverlapPolygonXZ": [
+            [
+              -30.566014211007214,
+              -0.07984142420690409
+            ],
+            [
+              -27.778468222,
+              -0.079840803
+            ],
+            [
+              -27.778420833796073,
+              2.5419100694531616
+            ],
+            [
+              -30.565945607,
+              2.54190324
+            ]
+          ],
+          "crosswingOverlapM2": 7.308214664338475,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.7050898754199156,
+              "width": 0.82,
+              "centerXZ": [
+                -35.71725818295002,
+                -0.07984257216583736
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.8375,
+              "width": 1.88,
+              "centerXZ": [
+                -32.152863202475004,
+                -0.0798417778375
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.9699101245800844,
+              "width": 0.82,
+              "centerXZ": [
+                -28.58846822199998,
+                -0.07984098350916265
+              ]
+            }
+          ],
+          "openingLayoutFractionRange": [
+            0.675,
+            1
+          ],
+          "openingLayoutPolicyZh": "按完整三外窗教室内墙排门—窗—门，藏在连接处的墙段参与布局；不压缩到外露半段。"
+        },
+        {
+          "outerBayIndices": [
+            3,
+            4,
+            5
+          ],
+          "outerBayFractions": [
+            0.379,
+            0.487,
+            0.595
+          ],
+          "outerFractionRange": [
+            0.325,
+            0.649
+          ],
+          "innerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "polygonXZ": [
+            [
+              -36.527135216625,
+              6.723247279325
+            ],
+            [
+              -45.249005823525,
+              6.723245335649
+            ],
+            [
+              -45.249128790174,
+              -0.079844696351
+            ],
+            [
+              -36.52725818295,
+              -0.079842752675
+            ]
+          ],
+          "areaM2": 59.335670987058265,
+          "exteriorWindowGroupCenterXZ": [
+            -40.888070520075004,
+            6.723246307487
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.5130000000000001,
+          "exposedInnerFractionRange": [
+            0.351,
+            0.675
+          ],
+          "exposedInnerLengthM": 8.721870607224217,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.38108987541991557,
+              "width": 0.82,
+              "centerXZ": [
+                -44.43912879017402,
+                -0.07984451584183735
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.513,
+              "width": 1.88,
+              "centerXZ": [
+                -40.888193486562,
+                -0.079843724513
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.6449101245800845,
+              "width": 0.82,
+              "centerXZ": [
+                -37.33725818294998,
+                -0.07984293318416265
+              ]
+            }
+          ]
+        },
+        {
+          "outerBayIndices": [
+            6,
+            7,
+            8
+          ],
+          "outerBayFractions": [
+            0.703,
+            0.811,
+            0.919
+          ],
+          "outerFractionRange": [
+            0.649,
+            1
+          ],
+          "innerFractionRange": [
+            0,
+            0.351
+          ],
+          "polygonXZ": [
+            [
+              -45.249005823525,
+              6.723245335649
+            ],
+            [
+              -54.697698981,
+              6.72324323
+            ],
+            [
+              -54.697821948,
+              -0.079846802
+            ],
+            [
+              -45.249128790174,
+              -0.079844696351
+            ]
+          ],
+          "areaM2": 64.2803102359798,
+          "exteriorWindowGroupCenterXZ": [
+            -49.609941126975,
+            6.723244363810999
+          ],
+          "exteriorGroupCenterProjectedToInnerFraction": 0.18900000000000006,
+          "exposedInnerFractionRange": [
+            0,
+            0.351
+          ],
+          "exposedInnerLengthM": 9.448693157826233,
+          "crosswingOverlapPolygonXZ": [],
+          "crosswingOverlapM2": 0,
+          "candidateOpenings": [
+            {
+              "type": "door+transom",
+              "fraction": 0.03008987541991557,
+              "width": 0.82,
+              "centerXZ": [
+                -53.88782194800002,
+                -0.07984662149083735
+              ]
+            },
+            {
+              "type": "wide-window",
+              "fraction": 0.1755,
+              "width": 1.88,
+              "centerXZ": [
+                -49.973475369087,
+                -0.0798457491755
+              ]
+            },
+            {
+              "type": "door+transom",
+              "fraction": 0.3209101245800844,
+              "width": 0.82,
+              "centerXZ": [
+                -46.05912879017398,
+                -0.07984487686016264
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "junctions": [
+    {
+      "id": "boxue-north-gallery-into-main",
+      "entityId": "boxue",
+      "partId": "boxue-west-cross-wing",
+      "edgeIndex": 3,
+      "fractionRange": [
+        0.8490129049473195,
+        0.9115087375411093
+      ],
+      "width": 1.6494744077524217,
+      "galleryPartId": "boxue-north-open-gallery",
+      "cornerPartId": "boxue-nw-gallery-corner",
+      "depth": 3.9839966039743686,
+      "floorTopY": [
+        0.184,
+        3.532,
+        6.974,
+        10.416
+      ],
+      "clearHeight": 2.7,
+      "sourceIds": [
+        "pano:9461803bf8443b52"
+      ],
+      "continuationPolicyZh": "局部楼板与墙体凹入仅到最内教室的端墙，供内门通行；主路侧完整外墙保留，不贯穿楼体。",
+      "clearApproachLateralRange": [
+        0.18,
+        1.4694744077524218
+      ],
+      "clearApproachWidth": 1.2894744077524218,
+      "approachClearancePolicyZh": "名义廊宽约1.65米，保留边缘廊柱；入口净带约1.41米。藏在连接处的门框、窗台和防盗栏有墙外突出，沿全段按约1.29米连续净带核查。",
+      "depthPolicy": "main-side-classroom-end-wall",
+      "classroomEndWallXZ": [
+        21.544556949,
+        -21.515991489
+      ],
+      "servedInnerClassroomExteriorBayIndices": [
+        6,
+        7,
+        8
+      ],
+      "outerFacadeMustRemainClosed": true,
+      "entranceClearLateralRange": [
+        0.18,
+        1.5894744077524217
+      ],
+      "entranceClearWidth": 1.4094744077524217
+    },
+    {
+      "id": "boxue-south-gallery-into-main",
+      "entityId": "boxue",
+      "partId": "boxue-west-cross-wing",
+      "edgeIndex": 3,
+      "fractionRange": [
+        0.09932341824208774,
+        0.16182320912850012
+      ],
+      "width": 1.6495788803565687,
+      "galleryPartId": "boxue-south-open-gallery",
+      "cornerPartId": "boxue-sw-gallery-corner",
+      "depth": 2.787567564545082,
+      "floorTopY": [
+        0.184,
+        3.532,
+        6.974,
+        10.416
+      ],
+      "clearHeight": 2.7,
+      "sourceIds": [
+        "pano:9461803bf8443b52"
+      ],
+      "continuationPolicyZh": "局部楼板与墙体凹入仅到最内教室的端墙，供内门通行；主路侧完整外墙保留，不贯穿楼体。",
+      "clearApproachLateralRange": [
+        0.18,
+        1.4695788803565688
+      ],
+      "clearApproachWidth": 1.2895788803565686,
+      "approachClearancePolicyZh": "名义廊宽约1.65米，保留边缘廊柱；入口净带约1.41米。藏在连接处的门框、窗台和防盗栏有墙外突出，沿全段按约1.29米连续净带核查。",
+      "depthPolicy": "main-side-classroom-end-wall",
+      "classroomEndWallXZ": [
+        22.740468222,
+        -0.079840803
+      ],
+      "servedInnerClassroomExteriorBayIndices": [
+        0,
+        1,
+        2
+      ],
+      "outerFacadeMustRemainClosed": true,
+      "entranceClearLateralRange": [
+        0.06,
+        1.4695788803565688
+      ],
+      "entranceClearWidth": 1.4095788803565688
+    },
+    {
+      "id": "lizhi-north-gallery-into-main",
+      "entityId": "lizhi",
+      "partId": "lizhi-east-cross-wing",
+      "edgeIndex": 3,
+      "fractionRange": [
+        0.8490129049473195,
+        0.9115087375411093
+      ],
+      "width": 1.6494744077524217,
+      "galleryPartId": "lizhi-north-open-gallery",
+      "cornerPartId": "lizhi-northeast-gallery-corner",
+      "depth": 3.983996603974365,
+      "floorTopY": [
+        0.184,
+        3.63175,
+        7.1735,
+        10.71525
+      ],
+      "clearHeight": 2.7,
+      "sourceIds": [
+        "pano:48fdd1c6f6be0134"
+      ],
+      "continuationPolicyZh": "局部楼板与墙体凹入仅到最内教室的端墙，供内门通行；主路侧完整外墙保留，不贯穿楼体。",
+      "clearApproachLateralRange": [
+        0.18,
+        1.4694744077524218
+      ],
+      "clearApproachWidth": 1.2894744077524218,
+      "approachClearancePolicyZh": "名义廊宽约1.65米，保留边缘廊柱；入口净带约1.41米。藏在连接处的门框、窗台和防盗栏有墙外突出，沿全段按约1.29米连续净带核查。",
+      "depthPolicy": "main-side-classroom-end-wall",
+      "classroomEndWallXZ": [
+        -26.582556949,
+        -21.515991489
+      ],
+      "servedInnerClassroomExteriorBayIndices": [
+        6,
+        7,
+        8
+      ],
+      "outerFacadeMustRemainClosed": true,
+      "entranceClearLateralRange": [
+        0.18,
+        1.5894744077524217
+      ],
+      "entranceClearWidth": 1.4094744077524217
+    },
+    {
+      "id": "lizhi-south-gallery-into-main",
+      "entityId": "lizhi",
+      "partId": "lizhi-east-cross-wing",
+      "edgeIndex": 3,
+      "fractionRange": [
+        0.09932341824208774,
+        0.16182320912850012
+      ],
+      "width": 1.6495788803565687,
+      "galleryPartId": "lizhi-south-open-gallery",
+      "cornerPartId": "lizhi-southeast-gallery-corner",
+      "depth": 2.787567564545082,
+      "floorTopY": [
+        0.184,
+        3.63175,
+        7.1735,
+        10.71525
+      ],
+      "clearHeight": 2.7,
+      "sourceIds": [
+        "pano:48fdd1c6f6be0134"
+      ],
+      "continuationPolicyZh": "局部楼板与墙体凹入仅到最内教室的端墙，供内门通行；主路侧完整外墙保留，不贯穿楼体。",
+      "clearApproachLateralRange": [
+        0.18,
+        1.4695788803565688
+      ],
+      "clearApproachWidth": 1.2895788803565686,
+      "approachClearancePolicyZh": "名义廊宽约1.65米，保留边缘廊柱；入口净带约1.41米。藏在连接处的门框、窗台和防盗栏有墙外突出，沿全段按约1.29米连续净带核查。",
+      "depthPolicy": "main-side-classroom-end-wall",
+      "classroomEndWallXZ": [
+        -27.778468222,
+        -0.079840803
+      ],
+      "servedInnerClassroomExteriorBayIndices": [
+        0,
+        1,
+        2
+      ],
+      "outerFacadeMustRemainClosed": true,
+      "entranceClearLateralRange": [
+        0.06,
+        1.4695788803565688
+      ],
+      "entranceClearWidth": 1.4095788803565688
+    }
+  ]
+}

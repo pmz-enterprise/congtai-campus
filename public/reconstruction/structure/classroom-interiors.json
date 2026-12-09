@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sourceData": "src/data/classroom-junctions.json",
+  "roomCount": 48,
+  "partitionCount": 32,
+  "wallThickness": 0.18,
+  "outerWallThickness": 0.24,
+  "slabThickness": 0.18,
+  "authorityZh": "每三扇既有外窗对应一间独立教室，用户授权加入隔墙；主路侧外墙保持完整。",
+  "limitationsZh": [
+    "仅划分已确认的两栋楼四侧翼48间教室；主横楼房间分界未由现有门窗清单确定。",
+    "隔墙18厘米、外墙24厘米及楼板18厘米为表现估计，未测量室内净尺寸。"
+  ]
+}

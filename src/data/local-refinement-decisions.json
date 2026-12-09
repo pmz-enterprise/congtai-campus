@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-10-27",
+  "decisions": [
+    {
+      "id": "boxue-south-visible-wall-and-roof",
+      "source": "src/data/boxue-local-refinement.json",
+      "accepted": true,
+      "scopeZh": "仅南翼内屋面近似顶高和有真实墙面支持的外侧边；内侧接廊边不动。",
+      "limitationZh": "屋面铺层中位14.165米不等于最高女儿墙；隐蔽墙脚仍为向下延拓。"
+    },
+    {
+      "id": "boxue-south-observed-parapet-edge",
+      "source": "src/data/boxue-parapet-observations.json",
+      "accepted": true,
+      "scopeZh": "只加入两端多视角三角化支持的正面可见短墙段，不延长到现体块东端，不补整圈。",
+      "limitationZh": "厚度0.12米为估计；西端仅高出内屋面约0.073米，扰动区间包含低于基面，保留为不确定薄边；中点偏线约0.24米，线性顶边仍是局部解释。"
+    }
+  ]
+}

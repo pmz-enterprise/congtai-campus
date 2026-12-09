@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.DS_Store
+test-results/
+playwright-report/
+.tools/
+.leadtek-*.log.*
+__pycache__/
+*.pyc
+cloudflare-photo-worker/node_modules/
+cloudflare-photo-worker/.wrangler/
+
+# Exclude 17GB offline SfM artifacts while keeping README preview PNGs
+artifacts/*
+!artifacts/*.png
+
+# Exclude 2.5GB raw reference videos/panoramas while keeping required build JSON & small anchor specs
+reference/*
+!reference/spatial-layout/
+reference/spatial-layout/*
+!reference/spatial-layout/landmarks/
+reference/spatial-layout/landmarks/*
+!reference/spatial-layout/landmarks/science-observatory.json
+!reference/reconstruction/
+reference/reconstruction/*.jpg

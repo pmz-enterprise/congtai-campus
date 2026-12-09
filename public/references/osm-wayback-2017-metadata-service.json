@@ -1,0 +1,213 @@
+{
+ "currentVersion": 10.91,
+ "serviceDescription": "This World Imagery Metadata service provides detailed information for each image source in World Imagery (Wayback 2017-10-25).  With this service, a user can point and click anywhere on the map to get additional information about the imagery at that location.  However, the information provided is only relevant to World Imagery (Wayback 2017-10-25). Learn more in <a href=\"https://goto.arcgisonline.com/metadata.maptiles/World_Imagery_Metadata_2017_r18 \" target=\"_new\" >ArcGIS Online<\/a>.",
+ "mapName": "Layers",
+ "description": "This World Imagery Metadata service provides detailed information for each image source in World Imagery (Wayback 2017-10-25).  With this service, a user can point and click anywhere on the map to get additional information about the imagery at that location.  However, the information provided is only relevant to World Imagery (Wayback 2017-10-25).",
+ "copyrightText": "Source:  Esri, DigitalGlobe, Earthstar Geograpics, CNES/Airbus DS, USDA FSA, USGS, Aerogrid, IGN, IGP, and the GIS User Community",
+ "supportsDynamicLayers": false,
+ "layers": [
+  {
+   "id": 0,
+   "name": "1.9cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 106,
+   "maxScale": 0,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 1,
+   "name": "3.7cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 212,
+   "maxScale": 106,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 2,
+   "name": "7.5cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 425,
+   "maxScale": 212,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 3,
+   "name": "15cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 850,
+   "maxScale": 425,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 4,
+   "name": "30cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 1700,
+   "maxScale": 850,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 5,
+   "name": "60cm Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 3400,
+   "maxScale": 1700,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 6,
+   "name": "1.2m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 6800,
+   "maxScale": 3400,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 7,
+   "name": "2.4m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 13500,
+   "maxScale": 6800,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 8,
+   "name": "4.8m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 27000,
+   "maxScale": 13500,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 9,
+   "name": "9.6m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 54000,
+   "maxScale": 27000,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 10,
+   "name": "19m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 108000,
+   "maxScale": 54000,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 11,
+   "name": "38m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 216000,
+   "maxScale": 108000,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 12,
+   "name": "75m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 432000,
+   "maxScale": 216000,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  },
+  {
+   "id": 13,
+   "name": "150m Resolution Metadata",
+   "parentLayerId": -1,
+   "defaultVisibility": true,
+   "subLayerIds": null,
+   "minScale": 0,
+   "maxScale": 432000,
+   "type": "Feature Layer",
+   "geometryType": "esriGeometryPolygon"
+  }
+ ],
+ "tables": [],
+ "spatialReference": {
+  "wkid": 102100,
+  "latestWkid": 3857
+ },
+ "singleFusedMapCache": false,
+ "initialExtent": {
+  "xmin": -3.606751501650001E7,
+  "ymin": -1.4001819853866465E7,
+  "xmax": -5180428.9861097615,
+  "ymax": 8137183.26601769,
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  }
+ },
+ "fullExtent": {
+  "xmin": -2.00375070672E7,
+  "ymin": -2.00375083424E7,
+  "xmax": 2.0037507067199998E7,
+  "ymax": 2.0037508342600003E7,
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  }
+ },
+ "minScale": 0,
+ "maxScale": 0,
+ "units": "esriMeters",
+ "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+ "documentInfo": {
+  "Title": "",
+  "Author": "",
+  "Comments": "This World Imagery Metadata service provides detailed information for each image source in World Imagery (Wayback 2017-10-25).  With this service, a user can point and click anywhere on the map to get additional information about the imagery at that location.  However, the information provided is only relevant to World Imagery (Wayback 2017-10-25).",
+  "Subject": "",
+  "Category": "",
+  "AntialiasingMode": "None",
+  "TextAntialiasingMode": "Force",
+  "Keywords": "imagery,metadata"
+ },
+ "capabilities": "Map,Query,Data",
+ "supportedQueryFormats": "JSON, geoJSON",
+ "exportTilesAllowed": false,
+ "referenceScale": 0,
+ "supportsDatumTransformation": true,
+ "maxRecordCount": 1000,
+ "maxImageHeight": 4096,
+ "maxImageWidth": 4096,
+ "supportedExtensions": "KmlServer"
+}

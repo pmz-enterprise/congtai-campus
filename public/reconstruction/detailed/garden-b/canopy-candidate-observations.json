@@ -1,0 +1,302 @@
+{
+  "schemaVersion": "garden-canopy-contours-1",
+  "sourceModel": "artifacts/local-sfm-v1/immersive-017/models/1",
+  "componentSelection": "metrics.selectedModel=1, 71 registered source images",
+  "canopyId": "garden-b-middle-height-round-shelter",
+  "nameZh": "三圆棚中等高度圆棚：全景l面右侧，视频354.33左侧主棚",
+  "boundarySemantics": "orange underside meets pale outer rim; same physical lower disk plane, points along visible arc need not be identical points between views",
+  "coordinateFrame": "Original immersive017 model1 arbitrary local units; no campus orientation/metric scale",
+  "views": [
+    {
+      "image": "immersive_f0010540.jpg",
+      "seconds": 351.333333,
+      "role": "fit",
+      "pixels": [
+        [
+          865,
+          80
+        ],
+        [
+          900,
+          86
+        ],
+        [
+          930,
+          89
+        ],
+        [
+          1044,
+          89
+        ],
+        [
+          1080,
+          85
+        ],
+        [
+          1130,
+          81
+        ],
+        [
+          1180,
+          74
+        ],
+        [
+          1210,
+          63
+        ],
+        [
+          1220,
+          56
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            942,
+            1034
+          ],
+          "reason": "foreground trunk; no edge invented behind it"
+        }
+      ]
+    },
+    {
+      "image": "immersive_f0010630.jpg",
+      "seconds": 354.333333,
+      "role": "fit",
+      "pixels": [
+        [
+          15,
+          65
+        ],
+        [
+          70,
+          88
+        ],
+        [
+          130,
+          108
+        ],
+        [
+          190,
+          126
+        ],
+        [
+          250,
+          138
+        ],
+        [
+          300,
+          145
+        ],
+        [
+          445,
+          159
+        ],
+        [
+          500,
+          156
+        ],
+        [
+          550,
+          150
+        ],
+        [
+          600,
+          141
+        ],
+        [
+          640,
+          128
+        ],
+        [
+          670,
+          107
+        ],
+        [
+          681,
+          86
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            320,
+            440
+          ],
+          "reason": "column cap/shaft meets underside, obscures rim; omit interval"
+        }
+      ]
+    },
+    {
+      "image": "immersive_f0010610.jpg",
+      "seconds": 353.666667,
+      "role": "heldout",
+      "pixels": [
+        [
+          565,
+          40
+        ],
+        [
+          600,
+          54
+        ],
+        [
+          650,
+          67
+        ],
+        [
+          700,
+          75
+        ],
+        [
+          745,
+          81
+        ],
+        [
+          855,
+          82
+        ],
+        [
+          900,
+          77
+        ],
+        [
+          950,
+          67
+        ],
+        [
+          1000,
+          55
+        ],
+        [
+          1040,
+          41
+        ],
+        [
+          1060,
+          28
+        ]
+      ],
+      "occlusions": [
+        {
+          "pixelRange": [
+            760,
+            850
+          ],
+          "reason": "column cap intersects lower arc; omit"
+        }
+      ]
+    }
+  ],
+  "columnCenterLines": [
+    {
+      "image": "immersive_f0010540.jpg",
+      "pixels": [
+        [
+          780,
+          85
+        ],
+        [
+          776,
+          370
+        ]
+      ],
+      "identity": "other taller canopy visible same frame; common axial direction only"
+    },
+    {
+      "image": "immersive_f0010540.jpg",
+      "pixels": [
+        [
+          1060,
+          95
+        ],
+        [
+          1042,
+          345
+        ]
+      ],
+      "identity": "middle canopy"
+    },
+    {
+      "image": "immersive_f0010610.jpg",
+      "pixels": [
+        [
+          333,
+          45
+        ],
+        [
+          331,
+          570
+        ]
+      ],
+      "identity": "taller canopy"
+    },
+    {
+      "image": "immersive_f0010610.jpg",
+      "pixels": [
+        [
+          805,
+          78
+        ],
+        [
+          782,
+          640
+        ]
+      ],
+      "identity": "middle canopy"
+    },
+    {
+      "image": "immersive_f0010630.jpg",
+      "pixels": [
+        [
+          400,
+          147
+        ],
+        [
+          363,
+          700
+        ]
+      ],
+      "identity": "middle canopy"
+    }
+  ],
+  "centerSeedObservations": [
+    {
+      "image": "immersive_f0010540.jpg",
+      "pixel": [
+        1052,
+        79
+      ]
+    },
+    {
+      "image": "immersive_f0010630.jpg",
+      "pixel": [
+        397,
+        128
+      ]
+    }
+  ],
+  "panoramaIndependentAppearance": {
+    "sceneId": "4712c49ee900a84f",
+    "face": "l",
+    "cropPixels": [
+      1150,
+      650,
+      2000,
+      1850
+    ],
+    "supports": [
+      "three separate round orange-underside shelters with individual round white columns",
+      "middle height shelter at panorama right, tallest overhead left, lowest behind left",
+      "ribbed pale perimeter distinct from orange soffit"
+    ],
+    "notUsedForFit": true,
+    "reason": "whole-scene common-center panorama pose remains unaccepted"
+  },
+  "limits": [
+    "manual contour reading about +/-2 pixels; source SfM camera/shape error additional",
+    "assumes one planar circular underside and common column axis; this is a source-constrained primitive fit, not dense mesh",
+    "only visible rim portions used; no hidden disk surface pixels sampled as measurements"
+  ],
+  "clickReviewCorrectionZh": "放大原图复核后初稿部分端点点在立面白色肋圈上缘而非橙底/圈下沿，已统一边界语义。原初稿和未通过的30px尾差留在initial-mixed-rim-trial，不能静默当通过。"
+}

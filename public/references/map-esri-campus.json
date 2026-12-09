@@ -1,0 +1,17 @@
+{
+  "request": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=114.480%2C36.615%2C114.484%2C36.620&bboxSR=4326&size=1600%2C1600&imageSR=4326&format=png&f=json",
+  "href": "https://server.arcgisonline.com/arcgis/rest/directories/arcgisoutput/World_Imagery_MapServer/_ags_mapb98858fe54c34a2fac31c47b0320853f.png",
+  "width": 1600,
+  "height": 1600,
+  "extent": {
+    "xmin": 114.47950000000003,
+    "ymin": 36.615,
+    "xmax": 114.48450000000003,
+    "ymax": 36.62,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "scale": 1314.7945057581583
+}

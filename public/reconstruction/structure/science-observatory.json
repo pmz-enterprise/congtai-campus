@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "id": "science-observatory",
+  "center": [
+    -4.15660686337707,
+    103.69229333237107
+  ],
+  "baseY": 15.906,
+  "ringY": 17.967832991337303,
+  "radius": 3.043791297863823,
+  "towerRadius": 2.77556952363207,
+  "topY": 24.487411639108277,
+  "confidence": "视频原帧ROI与全校真实地面frame下实际多视轨迹支持；局部形状估计，中等置信，米制尺度约±15%",
+  "geometry": {
+    "sphereCenterY": 21.443620341244454,
+    "shutterArchTopYObserved": 24.744,
+    "shutterArchPolicy": "Raised shutter ribs arch approximately .25m above the fitted shell; optional coarse rib only, exact slit orientation is not fitted.",
+    "domeBaseY": 20.51020260796841,
+    "domeEquatorY": 21.443620341244454,
+    "outerRingRadius": 3.881491656956191,
+    "outerRingLowerY": 17.967832991337303,
+    "outerRingUpperYEstimate": 19.1,
+    "towerUpperYEstimate": 17.8,
+    "drumUpperY": 20.51020260796841,
+    "lowerDomeSkirtHeight": 0.9334177332760447,
+    "renderPolicy": "Base cylinder from roof baseY to ringY; thin outward circular balcony/ring about ringY–19.1, smaller drum continues to domeBaseY; opaque dome short skirt rises to sphere equator, then upper hemisphere. All heights are approximate observed primitive simplifications. No full sphere under the roof, hidden stair mechanism or telescope added."
+  },
+  "evidence": {
+    "videoId": "aerial",
+    "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+    "frame": "src/data/reconstructed-frame.json",
+    "referenceSeconds": [
+      126,
+      138,
+      164
+    ],
+    "sourceROIs": "reference/spatial-layout/landmarks/science-observatory-tracks.json",
+    "sourceImages": [
+      "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003150.jpg",
+      "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0003450.jpg",
+      "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0004100.jpg"
+    ],
+    "actualDomeTrackIds": [
+      7119,
+      7126,
+      7127,
+      8437,
+      7159,
+      7165,
+      8632,
+      7168,
+      8439,
+      10293,
+      7479,
+      8794,
+      7497,
+      7502,
+      7503,
+      7504,
+      7505,
+      7506,
+      11151,
+      8637,
+      7508,
+      7509,
+      7511,
+      8639,
+      10292,
+      8789,
+      8041,
+      6836,
+      2378,
+      8334,
+      6531,
+      6663,
+      17098,
+      10687,
+      10190,
+      11246,
+      7121,
+      10808,
+      9365,
+      11330,
+      11331,
+      10812,
+      10187,
+      10799,
+      10534,
+      10097,
+      9242,
+      11398,
+      11400,
+      10479,
+      11401,
+      10978,
+      9366,
+      6425,
+      11545,
+      9531,
+      12343,
+      12344,
+      12635,
+      12912,
+      12638,
+      9905,
+      12911,
+      13701,
+      13160,
+      12428,
+      13256,
+      13255,
+      13257,
+      13156,
+      13157,
+      13328,
+      13253,
+      13254,
+      12507,
+      13330,
+      3994,
+      12586,
+      13460,
+      4617,
+      55,
+      4178
+    ],
+    "actualTowerTrackIds": [
+      7212,
+      8059,
+      8061,
+      8201,
+      8985,
+      9024,
+      11178,
+      10822,
+      9918,
+      9800,
+      11466,
+      9917,
+      10484,
+      12666,
+      13824,
+      13267,
+      68,
+      13465,
+      67
+    ]
+  },
+  "fits": {
+    "sphere": {
+      "parametersCenterXYZRadius": [
+        -4.15660686337707,
+        21.443620341244454,
+        103.69229333237107,
+        3.043791297863823
+      ],
+      "pointCount": 82,
+      "residualLocalMetres": {
+        "median": 0.05870052291864236,
+        "p90": 0.15791961327308435,
+        "maximum": 0.5320169983909544
+      },
+      "loss": "soft_l1; f_scale .1 local metres; mean track reprojection<=1.2px; track length>=3"
+    },
+    "tower": {
+      "centerFixedToDome": true,
+      "pointCount": 19,
+      "radiusMedian": 2.77556952363207,
+      "heightRange": [
+        15.7,
+        16.9
+      ]
+    },
+    "outerRingLowerRim": {
+      "parametersXZHeightRadius": [
+        -4.108130827127914,
+        103.691298441125,
+        17.967832991337303,
+        3.881491656956191
+      ],
+      "residualLocalMetres": {
+        "median": 0.14562054998894025,
+        "p90": 0.4093973660904007,
+        "maximum": 0.8094259168257474
+      },
+      "manualPixels": {
+        "126": [
+          [
+            605,
+            318
+          ],
+          [
+            616,
+            346
+          ],
+          [
+            647,
+            369
+          ],
+          [
+            685,
+            376
+          ],
+          [
+            727,
+            365
+          ],
+          [
+            750,
+            343
+          ]
+        ],
+        "138": [
+          [
+            637,
+            339
+          ],
+          [
+            639,
+            367
+          ],
+          [
+            668,
+            395
+          ],
+          [
+            710,
+            407
+          ],
+          [
+            756,
+            404
+          ],
+          [
+            788,
+            381
+          ],
+          [
+            797,
+            354
+          ]
+        ],
+        "164": [
+          [
+            529,
+            281
+          ],
+          [
+            536,
+            305
+          ],
+          [
+            565,
+            327
+          ],
+          [
+            609,
+            335
+          ],
+          [
+            655,
+            331
+          ],
+          [
+            693,
+            314
+          ],
+          [
+            706,
+            287
+          ]
+        ]
+      },
+      "failureScope": "Manual silhouette clicks include uncertain circular edge heights; radial max error retained. Use as broad rim estimate, not precision sweep."
+    },
+    "domeLowerSkirt": {
+      "trackCount": 30,
+      "heightMedian": 20.51020260796841,
+      "heightRange": [
+        19.9,
+        20.65
+      ]
+    },
+    "leaveReferenceOut": [
+      {
+        "excludedReferenceSeconds": 126,
+        "trainingPoints": 50,
+        "sphere": [
+          -4.150413715899712,
+          21.458755523315222,
+          103.68849894607338,
+          3.03895574614316
+        ],
+        "centerDifferenceLocalMetres": 0.007263087707880322,
+        "radiusDifferenceLocalMetres": 0.004835551720662856,
+        "residual": {
+          "median": 0.06055526871720285,
+          "p90": 0.18923074820658006,
+          "maximum": 0.5264517824216597
+        },
+        "policy": "Excludes all IDs observed in held reference ROI; views still come from one jointly reconstructed sequence, not an external survey."
+      },
+      {
+        "excludedReferenceSeconds": 138,
+        "trainingPoints": 52,
+        "sphere": [
+          -4.151316168745071,
+          21.423316097196658,
+          103.71629125381115,
+          3.056893928502716
+        ],
+        "centerDifferenceLocalMetres": 0.024574207680687212,
+        "radiusDifferenceLocalMetres": 0.013102630638893054,
+        "residual": {
+          "median": 0.04487180712027916,
+          "p90": 0.15654154358269332,
+          "maximum": 0.5504115305979238
+        },
+        "policy": "Excludes all IDs observed in held reference ROI; views still come from one jointly reconstructed sequence, not an external survey."
+      },
+      {
+        "excludedReferenceSeconds": 164,
+        "trainingPoints": 42,
+        "sphere": [
+          -3.981067206933217,
+          21.3860050401155,
+          103.6735170269777,
+          3.186411860084176
+        ],
+        "centerDifferenceLocalMetres": 0.17654098852292263,
+        "radiusDifferenceLocalMetres": 0.1426205622203529,
+        "residual": {
+          "median": 0.06312578057300433,
+          "p90": 0.14114187197667066,
+          "maximum": 0.3490973071928325
+        },
+        "policy": "Excludes all IDs observed in held reference ROI; views still come from one jointly reconstructed sequence, not an external survey."
+      }
+    ]
+  },
+  "validation": {
+    "sameSequenceIndependentViews": [
+      {
+        "seconds": 120,
+        "image": "reference/spatial-layout/landmarks/science-observatory-projection-120s.jpg",
+        "usedForManualROIs": false,
+        "observatoryCenterInImage": true,
+        "scope": "Primitive surface projected without refitting this view; non-ROI views test camera/primitive consistency but may share SfM tracks."
+      },
+      {
+        "seconds": 126,
+        "image": "reference/spatial-layout/landmarks/science-observatory-projection-126s.jpg",
+        "usedForManualROIs": true,
+        "observatoryCenterInImage": true,
+        "scope": "Primitive surface projected without refitting this view; non-ROI views test camera/primitive consistency but may share SfM tracks."
+      },
+      {
+        "seconds": 138,
+        "image": "reference/spatial-layout/landmarks/science-observatory-projection-138s.jpg",
+        "usedForManualROIs": true,
+        "observatoryCenterInImage": true,
+        "scope": "Primitive surface projected without refitting this view; non-ROI views test camera/primitive consistency but may share SfM tracks."
+      },
+      {
+        "seconds": 146,
+        "image": "reference/spatial-layout/landmarks/science-observatory-projection-146s.jpg",
+        "usedForManualROIs": false,
+        "observatoryCenterInImage": false,
+        "scope": "Primitive surface projected without refitting this view; non-ROI views test camera/primitive consistency but may share SfM tracks."
+      },
+      {
+        "seconds": 164,
+        "image": "reference/spatial-layout/landmarks/science-observatory-projection-164s.jpg",
+        "usedForManualROIs": true,
+        "observatoryCenterInImage": true,
+        "scope": "Primitive surface projected without refitting this view; non-ROI views test camera/primitive consistency but may share SfM tracks."
+      }
+    ],
+    "sourceGeometryModified": false,
+    "newGroundFrameUsed": true,
+    "oldDisplayUprightUsed": false,
+    "geographicScaleCaveat": "Coordinates are campus-frame model estimates; scale prior approximately +/-15%, source clip self-calibration not independently surveyed."
+  },
+  "limitations": [
+    "Sparse radial ribs/shutter tracks are not uniformly distributed over the shell; robust fit cannot resolve every seam or rotating shutter structure.",
+    "Dome exterior includes a short cylindrical skirt and raised shutter arch; a simple hemisphere starting at the lowest shell rim is visibly too low.",
+    "Manual lower ring rim fit is approximate and retains ambiguity between top and underside; broad ring thickness estimate is not a measured structural section.",
+    "Points shared among selected views are deduplicated; leave-reference-out fits are stricter but still share the same global SfM camera network."
+  ]
+}

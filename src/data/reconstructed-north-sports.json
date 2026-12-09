@@ -1,0 +1,622 @@
+{
+  "schemaVersion": "north-sports-buildings-1.0",
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "actualLocalModel": "artifacts/local-sfm-v1/aerial-014/models/1",
+  "localToCampus": {
+    "scale": 4.701063553117102,
+    "rotation": [
+      [
+        0.716592430662823,
+        0.5218943095187198,
+        -0.4627327717038484
+      ],
+      [
+        0.024283088851113705,
+        -0.6816886910448066,
+        -0.7312392632356847
+      ],
+      [
+        -0.697069307825697,
+        0.512763940028545,
+        -0.5011661619600899
+      ]
+    ],
+    "translation": [
+      -45.44862443568604,
+      56.003828043498935,
+      14.080364019495757
+    ]
+  },
+  "sourceObservations": "reference/spatial-layout/north-sports-review/observations.json",
+  "objects": [
+    {
+      "id": "student-dining",
+      "name": "学生餐厅",
+      "type": "building",
+      "parts": [
+        {
+          "id": "dining-west-hall",
+          "name": "餐厅西段两层大厅",
+          "polygon": [
+            [
+              -119.677,
+              -54.101
+            ],
+            [
+              -99.573,
+              -54.101
+            ],
+            [
+              -99.573,
+              -44.694
+            ],
+            [
+              -119.677,
+              -44.694
+            ]
+          ],
+          "height": 9.5676,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "roofHeight": 9.567630901141044,
+          "frontParapetTopEstimate": 10.95,
+          "notesZh": "屋面低于前缘壁柱/高檐；大厅为两层高窗空间，不作三四层普通教室。"
+        },
+        {
+          "id": "dining-east-hall",
+          "name": "餐厅东段两层大厅",
+          "polygon": [
+            [
+              -99.573,
+              -54.101
+            ],
+            [
+              -77.182,
+              -54.101
+            ],
+            [
+              -77.182,
+              -44.694
+            ],
+            [
+              -99.573,
+              -44.694
+            ]
+          ],
+          "height": 10.9288,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "roofHeight": 10.928812468641652
+        },
+        {
+          "id": "dining-east-round-stair",
+          "name": "餐厅东端圆弧楼梯筒",
+          "polygon": [
+            [
+              -85.024,
+              -44.944
+            ],
+            [
+              -80.0914,
+              -44.944
+            ],
+            [
+              -80.0914,
+              -37.4472
+            ],
+            [
+              -80.2792,
+              -36.5034
+            ],
+            [
+              -80.8138,
+              -35.7033
+            ],
+            [
+              -81.6139,
+              -35.1687
+            ],
+            [
+              -82.5577,
+              -34.9809
+            ],
+            [
+              -83.5015,
+              -35.1687
+            ],
+            [
+              -84.3017,
+              -35.7033
+            ],
+            [
+              -84.8363,
+              -36.5034
+            ],
+            [
+              -85.024,
+              -37.4472
+            ]
+          ],
+          "height": 13.1781,
+          "baseY": 0,
+          "floors": 2,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "notesZh": "楼梯筒比主屋顶高，正面连续竖窗不能按分格数认定4层。"
+        },
+        {
+          "id": "dining-east-low-annex",
+          "name": "餐厅东端低附体",
+          "polygon": [
+            [
+              -80.682,
+              -37.786
+            ],
+            [
+              -76.451,
+              -37.786
+            ],
+            [
+              -76.451,
+              -34.914
+            ],
+            [
+              -80.682,
+              -34.914
+            ]
+          ],
+          "height": 3.6,
+          "baseY": 0,
+          "floors": 1,
+          "kind": "low-wing",
+          "evidence": [
+            "aerial:76",
+            "aerial:80",
+            "aerial:82",
+            "pano:bc4fb12b3d87ba04:f",
+            "pano:e00e6c91ece85ab5",
+            "pano:525d922b025a6f58"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "heightStatus": "photo-proportion-and-nearby-local-points-estimate",
+          "notesZh": "小附体可见面，不扩成绕餐厅通路；不能堵北操场围网入口。"
+        }
+      ],
+      "renderByDefault": true,
+      "evidence": [
+        "aerial:76",
+        "aerial:80",
+        "aerial:82",
+        "pano:bc4fb12b3d87ba04:f",
+        "pano:e00e6c91ece85ab5",
+        "pano:525d922b025a6f58"
+      ],
+      "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+      "identity": {
+        "status": "directly-readable-sign",
+        "sceneId": "bc4fb12b3d87ba04",
+        "face": "f",
+        "text": "学生餐厅"
+      },
+      "notesZh": [
+        "餐厅由至少两层高窗大厅、较高东端圆弧楼梯筒及低附体组成，不能以外接矩形统一高程。",
+        "原屋面边/退台与画框截断保留；背墙按可见平屋面与用户方正先验解释，不含校外住宅高层。"
+      ]
+    },
+    {
+      "id": "north-sports-white-building",
+      "name": "操场北侧白楼（用途待核）",
+      "type": "building",
+      "parts": [
+        {
+          "id": "north-white-main",
+          "name": "操场北侧白楼（用途待核）",
+          "polygon": [
+            [
+              -147.874521736,
+              -53.634589515
+            ],
+            [
+              -123.169321837,
+              -53.634589515
+            ],
+            [
+              -123.169318264,
+              -45.151960485
+            ],
+            [
+              -147.874518298,
+              -45.151970484
+            ]
+          ],
+          "height": 11.2,
+          "baseY": 0,
+          "floors": 3,
+          "kind": "high-wing",
+          "evidence": [
+            "aerial:82",
+            "user:north-sports-white-school-building"
+          ],
+          "reliability": "真实局部三维屋面点及注册相机轮廓约束；方正墙脚、背侧和窗/檐口截面含估计，整体尺度约±15%",
+          "heightStatus": "estimated-no-roof-point-fit",
+          "renderByDefault": true,
+          "wallFitSource": "reference/spatial-layout/north-sports-review/observations.json:whiteFrontWallFit",
+          "roofHeightEstimate": 11.2,
+          "notesZh": "前墙线由实际局部三维立面点独立拟合，前后墙保持平行、两侧正交；北侧后墙与11.2m楼高仍估计。旧北端铺地有窗点误投地问题，不据此缩白楼。"
+        }
+      ],
+      "renderByDefault": true,
+      "identityStatus": "school-confirmed-function-unknown",
+      "campusOwnership": "user-confirmed-school-building",
+      "evidence": [
+        "aerial:82",
+        "user:north-sports-white-school-building"
+      ],
+      "reliability": "用户确认属于学校、三排窗可见；实际三维墙面拟合，后屋缘及高程为估计",
+      "notesZh": [
+        "用户2026-10-28回复：也属于学校，具体做什么不知道。仅建已圈定白楼，不将后方住宅高层纳入校园。"
+      ],
+      "canonicalAxisAlignment": {
+        "schemaVersion": 1,
+        "entityId": "north-sports-white-building",
+        "sourceFile": "src/data/reconstructed-north-sports.json",
+        "snapshotFile": "artifacts/arterial-straightening/buildings/before-reconstructed-north-sports.json",
+        "anchorPartId": "north-white-main",
+        "pivotXZ": [
+          -135.52192,
+          -49.393275
+        ],
+        "rotationDegreesXZ": -0.7715445781552773,
+        "rotationRadiansXZ": -0.013465993214720307,
+        "threeObjectRotationYEquivalentDegrees": 0.7715445781552773,
+        "matrixXZHomogeneous": [
+          [
+            0.9999093348834309,
+            0.013465586246978906,
+            0.6528222938587831
+          ],
+          [
+            -0.013465586246978906,
+            0.9999093348834309,
+            -1.8293603491517842
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrixDeterminant": 1.0,
+        "beforeGeometry": {
+          "parts": [
+            {
+              "id": "north-white-main",
+              "polygon": [
+                [
+                  -147.81629,
+                  -53.80054
+                ],
+                [
+                  -123.11333,
+                  -53.46787
+                ],
+                [
+                  -123.22755,
+                  -44.98601
+                ],
+                [
+                  -147.93051,
+                  -45.31869
+                ]
+              ],
+              "baseY": 0,
+              "height": 11.2,
+              "floors": 3
+            }
+          ],
+          "courtyards": []
+        },
+        "afterGeometry": {
+          "parts": [
+            {
+              "id": "north-white-main",
+              "polygon": [
+                [
+                  -147.874521736,
+                  -53.634589515
+                ],
+                [
+                  -123.169321837,
+                  -53.634589515
+                ],
+                [
+                  -123.169318264,
+                  -45.151960485
+                ],
+                [
+                  -147.874518298,
+                  -45.151970484
+                ]
+              ],
+              "baseY": 0,
+              "height": 11.2,
+              "floors": 3
+            }
+          ],
+          "courtyards": []
+        },
+        "validation": {
+          "maximumXZMatrixResidualMetres": 0.0,
+          "maximumPartEdgeLengthChangeMetres": 8.287912578452961e-10,
+          "maximumHeightChangeMetres": 0.0,
+          "semanticPartIdsPreserved": true
+        },
+        "interpretationZh": "按用户确认的方正楼体与笔直主路关系，对解释性楼体作整组刚性转正；保留平面旋转中心、尺寸、层数和高度。原像点、实际轨迹、扫描与SfM坐标不改，这不是新增测绘或相机标定。",
+        "sourceMeasurementsChanged": false,
+        "applyObject3DRotationAgain": false
+      }
+    }
+  ],
+  "features": [],
+  "facades": [
+    {
+      "partId": "dining-west-hall",
+      "edgeIndex": 2,
+      "endpoints": [
+        [
+          -99.573,
+          -44.694
+        ],
+        [
+          -119.677,
+          -44.694
+        ]
+      ],
+      "orientation": "south / +Z / sports-facing",
+      "windowRows": 2,
+      "windowBayCount": 5,
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourceSeconds": 82,
+      "sourceFrontTopEndpoints": [
+        [
+          328,
+          94
+        ],
+        [
+          534,
+          141
+        ]
+      ],
+      "sourceFrontBaseEndpoints": [
+        [
+          337,
+          174
+        ],
+        [
+          539,
+          274
+        ]
+      ],
+      "windowHeightRangesEstimate": [
+        [
+          1.4,
+          4.1
+        ],
+        [
+          5.8,
+          8.6
+        ]
+      ],
+      "pilasters": "white/pale projecting strips at bay boundaries; taller than actual recessed roof",
+      "notesZh": "两排大窗、约5个可辨开间；受透视与遮挡，列数不当作精确柱网。"
+    },
+    {
+      "partId": "dining-east-hall",
+      "edgeIndex": 2,
+      "endpoints": [
+        [
+          -77.182,
+          -44.694
+        ],
+        [
+          -99.573,
+          -44.694
+        ]
+      ],
+      "orientation": "south / +Z / sports-facing",
+      "windowRows": 2,
+      "windowBayCount": 3,
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourceSeconds": 82,
+      "sourceFrontTopEndpoints": [
+        [
+          540,
+          150
+        ],
+        [
+          669,
+          204
+        ]
+      ],
+      "sourceFrontBaseEndpoints": [
+        [
+          548,
+          281
+        ],
+        [
+          661,
+          345
+        ]
+      ],
+      "windowHeightRangesEstimate": [
+        [
+          1.4,
+          4.8
+        ],
+        [
+          6.4,
+          9.4
+        ]
+      ],
+      "notesZh": "靠圆筒一端约三组大窗及独立窄端窗，背侧不按镜像复制。"
+    },
+    {
+      "partId": "dining-east-round-stair",
+      "surface": "southern-round-front",
+      "windowRows": null,
+      "windowBayCount": 1,
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourceSeconds": 82,
+      "sourceVerticalWindowEndpoints": [
+        [
+          681,
+          285
+        ],
+        [
+          676,
+          375
+        ]
+      ],
+      "notesZh": "一条竖向窄窗分格带；全景bc4/f弧墙“学生餐厅”字牌及右侧带小檐窗口可补。"
+    },
+    {
+      "partId": "north-white-main",
+      "edgeIndex": 2,
+      "endpoints": [
+        [
+          -123.169318264,
+          -45.151960485
+        ],
+        [
+          -147.874518298,
+          -45.151970484
+        ]
+      ],
+      "windowRows": 3,
+      "windowBayCount": 6,
+      "windowHeightRangesEstimate": [
+        [
+          0.8,
+          2.5
+        ],
+        [
+          4.1,
+          5.9
+        ],
+        [
+          7.6,
+          9.3
+        ]
+      ],
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourceSeconds": 82,
+      "sourceFrontTopEndpoints": [
+        [
+          67,
+          27
+        ],
+        [
+          280,
+          75
+        ]
+      ],
+      "sourceFrontBaseEndpoints": [
+        [
+          94,
+          137
+        ],
+        [
+          313,
+          180
+        ]
+      ],
+      "entryCanopy": "small green shed over central double-door and three/four visible front steps",
+      "notesZh": "三排窗由放大原图直接确认；用户已确认归学校，用途仍未知；前墙采用实际局部三维立面线。"
+    }
+  ],
+  "userConfirmations": [
+    {
+      "id": "user:north-sports-white-school-building",
+      "date": "2026-10-28",
+      "replyZh": "也属于，具体是干什么的不知道",
+      "appliesTo": "north-sports-white-building",
+      "establishes": "school-ownership-only-not-function-or-dimensions"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "north-white-function",
+      "notesZh": "用户确认白楼归校，但用途未知；不阻止已见楼体建模。"
+    },
+    {
+      "id": "dining-back-and-west-connection",
+      "notesZh": "背侧街墙与餐厅后附体不全可见；不据形体接近断言楼内互通。"
+    }
+  ],
+  "limitationsZh": [
+    "高度来自真实aerial014局部点经独立Sim3到校园；留出中位0.139m/P95约0.795m不代表绝对米制精度，最大离群保留。",
+    "整体校园尺度仍约±15%；墙脚由屋缘向下解释，檐口退距、后侧和正交规整含近似。",
+    "西内屋面与较高女儿墙分开记录；小附体与白楼无独立合格屋面拟合，明确为估计。白楼前墙有真实三维立面点，但不能据此声称屋顶实测。",
+    "全景用于身份、门窗、瓷砖、通行语义，未把未通过的全景pose当三维测量。"
+  ]
+}

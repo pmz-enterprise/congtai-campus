@@ -1,0 +1,767 @@
+{
+  "schemaVersion": "garden-access-1.0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceObservations": "reference/spatial-layout/garden-access/observations.json",
+  "status": "source-constrained-interpreted-access-not-survey",
+  "features": [
+    {
+      "id": "garden-a-lizhi-wall-walk",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园励志墙脚窄步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -29.304,
+          7.165
+        ],
+        [
+          -46.174,
+          6.903
+        ],
+        [
+          -46.196,
+          8.303
+        ],
+        [
+          -29.325,
+          8.565
+        ]
+      ],
+      "polyline": [
+        [
+          -29.3144,
+          7.8652
+        ],
+        [
+          -46.1851,
+          7.6026
+        ]
+      ],
+      "width": 1.4,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "visible-centerline-estimated-width",
+      "inferred": false,
+      "controlIds": [
+        "a-wall-foot-visible-line"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 0.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "68秒原图墙脚参考线，细小读点起伏用一条直线规整；1.4m宽是保守通行带估计，不是量得路缘。",
+      "garden": "A"
+    },
+    {
+      "id": "garden-a-platform-side-link",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园台缘与墙脚间曲径",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -42.5,
+          7.8
+        ],
+        [
+          -42.5,
+          10.532
+        ],
+        [
+          -42.306,
+          12.671
+        ],
+        [
+          -42.706,
+          14.976
+        ],
+        [
+          -42.496,
+          16.973
+        ],
+        [
+          -41.104,
+          16.827
+        ],
+        [
+          -41.294,
+          15.024
+        ],
+        [
+          -40.894,
+          12.729
+        ],
+        [
+          -41.1,
+          10.468
+        ],
+        [
+          -41.1,
+          7.8
+        ]
+      ],
+      "polyline": [
+        [
+          -41.8,
+          7.8
+        ],
+        [
+          -41.8,
+          10.5
+        ],
+        [
+          -41.6,
+          12.7
+        ],
+        [
+          -42.0,
+          15.0
+        ],
+        [
+          -41.8,
+          16.9
+        ]
+      ],
+      "width": 1.4,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "a-wall-foot-visible-line",
+        "garden-a-platform-visible-rim"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "全景确认六边砖在台缘/种植岛间弯行；北端接墙脚带，南端接既有可见台缘。树下转点为近似，不跨已记录绿篱边。",
+      "garden": "A"
+    },
+    {
+      "id": "garden-a-lab-side-entry",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园场边巷侧白柱入口",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -61.1,
+          20.8
+        ],
+        [
+          -57.198,
+          20.8
+        ],
+        [
+          -54.098,
+          20.0
+        ],
+        [
+          -52.0,
+          20.0
+        ],
+        [
+          -52.0,
+          18.4
+        ],
+        [
+          -54.302,
+          18.4
+        ],
+        [
+          -57.402,
+          19.2
+        ],
+        [
+          -61.1,
+          19.2
+        ]
+      ],
+      "polyline": [
+        [
+          -61.1,
+          20.0
+        ],
+        [
+          -57.3,
+          20.0
+        ],
+        [
+          -54.2,
+          19.2
+        ],
+        [
+          -52.0,
+          19.2
+        ]
+      ],
+      "width": 1.6,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "a-visible-garden-walk",
+        "sports-lab-east-continuous-access"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "114秒从停车巷旁白柱廊连续入园，68秒同侧可见圆梯/场边长楼与铺地。连接只补窄带；柱间开口和树下短段约略放置，不铺整片车道前场。",
+      "garden": "A"
+    },
+    {
+      "id": "garden-a-shiben-side-walk",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园师本墙旁与木廊通行带",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -51.0,
+          19.75
+        ],
+        [
+          -52.906,
+          19.75
+        ],
+        [
+          -54.931,
+          22.854
+        ],
+        [
+          -52.351,
+          25.95
+        ],
+        [
+          -45.0,
+          25.95
+        ],
+        [
+          -15.0,
+          25.95
+        ],
+        [
+          -15.0,
+          24.45
+        ],
+        [
+          -45.0,
+          24.45
+        ],
+        [
+          -51.649,
+          24.45
+        ],
+        [
+          -53.069,
+          22.746
+        ],
+        [
+          -52.094,
+          21.25
+        ],
+        [
+          -51.0,
+          21.25
+        ]
+      ],
+      "polyline": [
+        [
+          -51.0,
+          20.5
+        ],
+        [
+          -52.5,
+          20.5
+        ],
+        [
+          -54.0,
+          22.8
+        ],
+        [
+          -52.0,
+          25.2
+        ],
+        [
+          -45.0,
+          25.2
+        ],
+        [
+          -15.0,
+          25.2
+        ]
+      ],
+      "width": 1.5,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "a-visible-garden-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "68秒树冠下的墙旁通道与木廊出口，结合120至145连续走镜/全景补齐；西端绕既有绿篱已露边线外侧，保留庭园中央种植岛。临墙范围为近似通行子集。",
+      "garden": "A"
+    },
+    {
+      "id": "garden-a-main-axis-entry",
+      "entityId": "garden-lizhi-shiben",
+      "name": "A庭园木廊至主轴步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -15.0,
+          26.2
+        ],
+        [
+          -9.8,
+          26.2
+        ],
+        [
+          -9.8,
+          24.2
+        ],
+        [
+          -15.0,
+          24.2
+        ]
+      ],
+      "polyline": [
+        [
+          -15.0,
+          25.2
+        ],
+        [
+          -9.8,
+          25.2
+        ]
+      ],
+      "width": 2.0,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:68",
+        "immersive:114",
+        "immersive:120",
+        "immersive:138",
+        "immersive:145",
+        "pano:15f56832827668b7"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "garden-a-shiben-side-walk",
+        "main-axis-west-sidewalk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.8,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "138至145从木廊走出至主路砖带。只接西侧人行砖带，不跨沥青车道；树下起点和2m宽度为合理补齐。",
+      "garden": "A"
+    },
+    {
+      "id": "garden-b-chaoyue-wall-walk",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园超越墙旁六边砖步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          13.0,
+          25.9
+        ],
+        [
+          45.0,
+          25.9
+        ],
+        [
+          45.0,
+          24.1
+        ],
+        [
+          13.0,
+          24.1
+        ]
+      ],
+      "polyline": [
+        [
+          13.0,
+          25.0
+        ],
+        [
+          45.0,
+          25.0
+        ]
+      ],
+      "width": 1.8,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "b-visible-statue-paving",
+        "b-statue-foot-check"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "4712全景沿爬山虎墙可见连续六边砖与两侧花栏，327至374在同园行走。路大体直，离墙保留种植带，未把绿篱铺掉；位置由50/54园区与像台锚约束、边界含约2m估计。",
+      "garden": "B"
+    },
+    {
+      "id": "garden-b-main-axis-entry",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园主轴侧入口",
+      "kind": "walkway",
+      "polygon": [
+        [
+          2.5,
+          26.0
+        ],
+        [
+          13.0,
+          26.0
+        ],
+        [
+          13.0,
+          24.0
+        ],
+        [
+          2.5,
+          24.0
+        ]
+      ],
+      "polyline": [
+        [
+          2.5,
+          25.0
+        ],
+        [
+          13.0,
+          25.0
+        ]
+      ],
+      "width": 2.0,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-connection",
+      "inferred": true,
+      "controlIds": [
+        "garden-b-chaoyue-wall-walk",
+        "main-axis-east-sidewalk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "374至388出园回主轴，木廊、花栏与主路砖带对应。只补入口通行子集，2m宽度和树挡折点为估计；不接两馆后侧或东巷。",
+      "garden": "B"
+    },
+    {
+      "id": "garden-b-statue-paving-link",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园墙旁至像前铺地通路",
+      "kind": "walkway",
+      "polygon": [
+        [
+          34.061,
+          24.738
+        ],
+        [
+          33.405,
+          22.582
+        ],
+        [
+          33.498,
+          20.068
+        ],
+        [
+          33.894,
+          16.602
+        ],
+        [
+          32.106,
+          16.398
+        ],
+        [
+          31.702,
+          19.932
+        ],
+        [
+          31.595,
+          22.818
+        ],
+        [
+          32.339,
+          25.262
+        ]
+      ],
+      "polyline": [
+        [
+          33.2,
+          25.0
+        ],
+        [
+          32.5,
+          22.7
+        ],
+        [
+          32.6,
+          20.0
+        ],
+        [
+          33.0,
+          16.5
+        ]
+      ],
+      "width": 1.8,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "b-visible-statue-paving",
+        "garden-b-chaoyue-wall-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.0,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "从可见像前铺地南缘接全景圆棚旁硬地/六边砖通路。绕行折点为近似，圆棚顶不当路面控制，不复制整圆平台或整园铺地。",
+      "garden": "B"
+    },
+    {
+      "id": "garden-b-colonnade-side-inner-walk",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "B庭园柱廊侧内步道",
+      "kind": "walkway",
+      "polygon": [
+        [
+          45.385,
+          25.701
+        ],
+        [
+          48.9,
+          23.774
+        ],
+        [
+          48.9,
+          19.0
+        ],
+        [
+          47.3,
+          19.0
+        ],
+        [
+          47.3,
+          22.826
+        ],
+        [
+          44.615,
+          24.299
+        ]
+      ],
+      "polyline": [
+        [
+          45.0,
+          25.0
+        ],
+        [
+          48.1,
+          23.3
+        ],
+        [
+          48.1,
+          19.0
+        ]
+      ],
+      "width": 1.6,
+      "surfaceY": 0.074,
+      "materialRole": "paving",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:327",
+        "immersive:343",
+        "immersive:355",
+        "immersive:374",
+        "pano:4712c49ee900a84f"
+      ],
+      "reliability": "可见通行关系和注册相机约束；遮挡内线位、路宽为规整估计",
+      "status": "interpreted-occluded-path",
+      "inferred": true,
+      "controlIds": [
+        "garden-b-chaoyue-wall-walk"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 2.2,
+      "sourceAnnotations": "reference/spatial-layout/garden-access/observations.json",
+      "notesZh": "327秒白柱廊旁确有入园硬地，54秒该侧为低廊屋顶遮挡。只保留庭园内部窄带并在19m处收口，不把低廊顶投为地面，也不接东侧外巷。绿门未定米制位置，不能据此穿门。",
+      "garden": "B"
+    }
+  ],
+  "objects": [],
+  "existingFeatureReferences": [
+    "garden-a-east-visible-walk",
+    "garden-a-platform-visible-rim",
+    "garden-b-statue-forecourt-visible-paving"
+  ],
+  "connectionEndpoints": [
+    {
+      "id": "a-west-lab-road",
+      "featureId": "garden-a-lab-side-entry",
+      "targetFeatureId": "sports-lab-east-continuous-access",
+      "point": [
+        -61.1,
+        20.0
+      ],
+      "status": "topology-supported-position-approximate"
+    },
+    {
+      "id": "a-east-axis-paving",
+      "featureId": "garden-a-main-axis-entry",
+      "targetFeatureId": "main-axis-west-sidewalk",
+      "point": [
+        -9.8,
+        25.2
+      ],
+      "status": "continuous-video-supported-position-approximate"
+    },
+    {
+      "id": "b-west-axis-paving",
+      "featureId": "garden-b-main-axis-entry",
+      "targetFeatureId": "main-axis-east-sidewalk",
+      "point": [
+        2.5,
+        25.0
+      ],
+      "status": "continuous-video-supported-position-approximate"
+    },
+    {
+      "id": "b-internal-colonnade-end",
+      "featureId": "garden-b-colonnade-side-inner-walk",
+      "point": [
+        48.1,
+        19.0
+      ],
+      "status": "internal-only-no-external-outlet"
+    }
+  ],
+  "barriers": [
+    {
+      "id": "garden-b-green-gate-no-through-link",
+      "status": "barrier-retained-world-location-unmeasured",
+      "evidence": [
+        "immersive:343",
+        "pano:4712c49ee900a84f"
+      ],
+      "forbiddenConnection": [
+        "garden-boxue-chaoyue",
+        "boxue-east-service-lane"
+      ],
+      "notesZh": "全景/343秒窄路尽端绿门未穿。仅知存在封闭/受控尽端，不伪造其米制落点；本批没有任何B庭园至博学东外巷边。"
+    },
+    {
+      "id": "gallery-and-pergola-roofs-not-ground",
+      "status": "excluded-ground-control",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "aerial:68"
+      ],
+      "notesZh": "50/54蓝白低廊、68木廊和V棚均是高处屋顶/梁，未作为零高铺地控制。"
+    }
+  ],
+  "limitationsZh": [
+    "校园尺度沿用航拍地面框架，整体约±15%；入口和树下路宽/转点另有约1–2.2m解释误差。",
+    "实露像点反投、近地平面高度假设与合理补接分开留档；九条窄带不等于实测全部路缘。",
+    "全景用于确认六边砖、花栏、种植岛、白柱和门墙身份；全景并未取得全站可靠校园相机，不用其跳转顺序测距。",
+    "B尽端绿门与已知种植区保留；没有庭园至博学东巷的无条件边，也没有跨楼屋面道路。"
+  ]
+}

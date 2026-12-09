@@ -1,0 +1,5506 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceAnnotations": "reference/spatial-layout/landmark-roof-annotations.json",
+  "features": [
+    {
+      "id": "science-main",
+      "entityId": "science",
+      "name": "科学馆主楼",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "high-wing",
+      "surface": "roof",
+      "rectify": "rectangle",
+      "observedFloors": 4,
+      "evidence": [
+        "aerial:118",
+        "aerial:126",
+        "aerial:138",
+        "aerial:164",
+        "visit:497",
+        "user:library-science-connector-c-right"
+      ],
+      "notes": "Three-storey long bar with roof observatory. The observatory and north entry are separate parts, not a tall solid block. This polygon excludes the stepped east extension and the west roof-light wing.",
+      "notesZh": "圆顶主楼为四层。先前按被门厅遮挡的正面数成三层，现由无遮挡窗列与明确标2005的独立旧片交叉纠正；向东另有三层与二层退台，分别建模。屋面包络与墙脚仍有估算。",
+      "floors": 4,
+      "polygon": [
+        [
+          21.05325,
+          118.502
+        ],
+        [
+          -27.374,
+          118.502
+        ],
+        [
+          -27.374,
+          100.88
+        ],
+        [
+          21.05325,
+          100.88
+        ]
+      ],
+      "height": 15.906,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          22.892,
+          118.409
+        ],
+        [
+          -20.742,
+          118.571
+        ],
+        [
+          -27.384,
+          101.791
+        ],
+        [
+          22.076,
+          100.883
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          4828,
+          2739,
+          4003,
+          4007,
+          2183,
+          4010,
+          5425,
+          2737,
+          2738,
+          3047,
+          2202,
+          2205,
+          130,
+          131,
+          3447,
+          3448,
+          2226,
+          375
+        ],
+        "trackCount": 18,
+        "retainedTrackIds": [
+          4828,
+          2739,
+          4003,
+          4007,
+          2183,
+          5425,
+          3047,
+          2202,
+          2205,
+          130,
+          131,
+          3447,
+          3448,
+          2226,
+          375
+        ],
+        "heightMedianBeforeTrim": 15.905631560455895,
+        "heightMAD": 0.2903962670804745,
+        "heightP10P90": [
+          15.392340440306516,
+          16.70154328857554
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+      "layoutInterpretationZh": "按用户确认的恒宽连续降层和航拍窗跨，主楼/三层/低段共用前后墙；分层分界在相邻窗跨中线，四层及15.906米屋高保持，原tracedPolygon/heightFit不改。",
+      "buildingAssembly": "science-one-building-east-descending-storeys",
+      "solidRegions": [
+        {
+          "id": "science-main-upper-roof-remnant",
+          "polygon": [
+            [
+              21.05325,
+              100.88
+            ],
+            [
+              -27.374,
+              100.88
+            ],
+            [
+              -27.374,
+              118.502
+            ],
+            [
+              21.05325,
+              118.502
+            ],
+            [
+              21.05325,
+              115.8
+            ],
+            [
+              15.8,
+              115.8
+            ],
+            [
+              15.8,
+              109.2
+            ],
+            [
+              21.05325,
+              109.2
+            ]
+          ],
+          "height": 15.906,
+          "baseY": 0
+        },
+        {
+          "id": "science-main-rear-lowered-roof",
+          "polygon": [
+            [
+              15.8,
+              109.2
+            ],
+            [
+              21.05325,
+              109.2
+            ],
+            [
+              21.05325,
+              115.8
+            ],
+            [
+              15.8,
+              115.8
+            ]
+          ],
+          "height": 12.5,
+          "baseY": 0
+        }
+      ],
+      "roofLowerings": [
+        {
+          "id": "science-main-rear-pocket",
+          "polygon": [
+            [
+              15.8,
+              109.2
+            ],
+            [
+              21.05325,
+              109.2
+            ],
+            [
+              21.05325,
+              115.8
+            ],
+            [
+              15.8,
+              115.8
+            ]
+          ],
+          "roofY": 12.5,
+          "upperRoofY": 15.906,
+          "opensToward": "east-adjacent-lower-tier",
+          "evidenceStatus": "three-view floor track 11233: Y12.476; nominal display roof12.50, footprint interpreted",
+          "scopeZh": "只降低后半部小片屋顶，完整楼脚/正面/窗列/共同进深不变。高低区域互斥，不在原高实顶上叠贴片。",
+          "sourceReview": "reference/spatial-layout/science-rear-roof-review/roof-region-proposal.json"
+        }
+      ]
+    },
+    {
+      "id": "science-entry",
+      "entityId": "science",
+      "name": "科学馆北侧玻璃门厅",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "entrance",
+      "surface": "roof",
+      "rectify": "none",
+      "observedFloors": 1,
+      "evidence": [
+        "aerial:118",
+        "aerial:138",
+        "immersive:188"
+      ],
+      "notes": "Lower projecting entrance roof with rounded front. Ground columns/entry openness are estimated and displayed separately from the main bar.",
+      "notesZh": "矩形主厅宽20.5m、约20.75m长，两前角有各3.5m直肩，中间仅13.5m宽短弧凸出。中轴与主路X=-2.519一致，屋高仍5.971m。源描边与实际轨迹保留，规整坐标为用户与多源影像支持的解释。",
+      "polygon": [
+        [
+          7.731,
+          99.0
+        ],
+        [
+          -12.769,
+          99.0
+        ],
+        [
+          -12.769,
+          78.25
+        ],
+        [
+          -9.269,
+          78.25
+        ],
+        [
+          -9.211253,
+          77.603895
+        ],
+        [
+          -9.038999,
+          76.968846
+        ],
+        [
+          -8.755187,
+          76.355717
+        ],
+        [
+          -8.364671,
+          75.775
+        ],
+        [
+          -7.874135,
+          75.236631
+        ],
+        [
+          -7.291971,
+          74.749821
+        ],
+        [
+          -6.62814,
+          74.322901
+        ],
+        [
+          -5.894,
+          73.963174
+        ],
+        [
+          -5.102113,
+          73.676796
+        ],
+        [
+          -4.266029,
+          73.468667
+        ],
+        [
+          -3.400052,
+          73.342348
+        ],
+        [
+          -2.519,
+          73.3
+        ],
+        [
+          -1.637948,
+          73.342348
+        ],
+        [
+          -0.771971,
+          73.468667
+        ],
+        [
+          0.064113,
+          73.676796
+        ],
+        [
+          0.856,
+          73.963174
+        ],
+        [
+          1.59014,
+          74.322901
+        ],
+        [
+          2.253971,
+          74.749821
+        ],
+        [
+          2.836135,
+          75.236631
+        ],
+        [
+          3.326671,
+          75.775
+        ],
+        [
+          3.717187,
+          76.355717
+        ],
+        [
+          4.000999,
+          76.968846
+        ],
+        [
+          4.173253,
+          77.603895
+        ],
+        [
+          4.231,
+          78.25
+        ],
+        [
+          7.731,
+          78.25
+        ]
+      ],
+      "height": 5.971,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          6.777,
+          99.163
+        ],
+        [
+          -14.627,
+          98.892
+        ],
+        [
+          -13.82,
+          79.982
+        ],
+        [
+          -11.741,
+          76.038
+        ],
+        [
+          -7.769,
+          74.003
+        ],
+        [
+          -2.519,
+          73.739
+        ],
+        [
+          1.191,
+          75.237
+        ],
+        [
+          4.691,
+          78.597
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          2818,
+          2453,
+          2455,
+          2456,
+          17817,
+          642,
+          647,
+          2828,
+          4326,
+          1046,
+          1340,
+          232,
+          237,
+          477,
+          2020
+        ],
+        "trackCount": 15,
+        "retainedTrackIds": [
+          2453,
+          2455,
+          2456,
+          17817,
+          647,
+          1046,
+          1340,
+          237,
+          477,
+          2020
+        ],
+        "heightMedianBeforeTrim": 6.0587518428739955,
+        "heightMAD": 0.11051895426930969,
+        "heightP10P90": [
+          5.864801985017661,
+          6.440393229755527
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+      "reviewedFeatureSource": "reference/spatial-layout/science-foyer-review/assembly-proposal.json",
+      "interpretationGeometry": "rectangle-two-shoulders-short-front-arc",
+      "axisX": -2.519
+    },
+    {
+      "id": "science-rooflight-wing",
+      "entityId": "science",
+      "name": "科学馆西侧采光顶翼",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "low-wing",
+      "surface": "roof",
+      "rectify": "rectangle",
+      "evidence": [
+        "aerial:118",
+        "aerial:120",
+        "aerial:138"
+      ],
+      "notes": "Distinct connected wing with three roof lights. Tall nearby metal-roof volume is excluded; it is not a filled courtyard. Roof lights remain an architectural detail pending measured heights.",
+      "notesZh": "带三个采光顶的西翼，与主楼接墙。按真实前后女儿墙重新标方向，撤回最初约6度的误描边；投地轮廓仍有檐口偏移，采光顶高度待细化。",
+      "floors": 4,
+      "observedFloors": 4,
+      "polygon": [
+        [
+          -27.386,
+          116.849
+        ],
+        [
+          -56.692,
+          115.494
+        ],
+        [
+          -55.191,
+          83.029
+        ],
+        [
+          -25.885,
+          84.384
+        ]
+      ],
+      "height": 16.776,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          -27.386,
+          116.849
+        ],
+        [
+          -55.07,
+          115.569
+        ],
+        [
+          -55.226,
+          83.777
+        ],
+        [
+          -27.124,
+          84.327
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          3740,
+          2082,
+          2083,
+          2772,
+          2773,
+          2085,
+          567,
+          2103,
+          140,
+          2141,
+          2142,
+          386
+        ],
+        "trackCount": 12,
+        "retainedTrackIds": [
+          3740,
+          2082,
+          2083,
+          2772,
+          2773,
+          567,
+          2103,
+          140,
+          2142,
+          386
+        ],
+        "heightMedianBeforeTrim": 16.775962097837155,
+        "heightMAD": 0.2662880275110524,
+        "heightP10P90": [
+          16.4952019215048,
+          17.28930887349533
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured"
+    },
+    {
+      "id": "fieldside-long-building",
+      "entityId": "lab",
+      "name": "场边长楼（实验楼组）",
+      "image": "aerial_f0002250.jpg",
+      "seconds": 90,
+      "kind": "high-wing",
+      "surface": "roof",
+      "outlineSections": [
+        {
+          "image": "aerial_f0002050.jpg",
+          "pixels": [
+            [
+              791,
+              351
+            ],
+            [
+              924,
+              389
+            ]
+          ]
+        },
+        {
+          "image": "aerial_f0002850.jpg",
+          "pixels": [
+            [
+              1002,
+              287
+            ],
+            [
+              1035,
+              275
+            ]
+          ]
+        }
+      ],
+      "rectify": "rectangle",
+      "observedFloors": 4,
+      "evidence": [
+        "aerial:82",
+        "aerial:88",
+        "aerial:90",
+        "aerial:114"
+      ],
+      "notes": "场边南北向独立长楼，朝校园面可见约四层，弃旧草图两层估计。屋面局部有分段/圆阶楼梯，先用真实两端屋缘建立总体窄条，台阶和北/南端附体不与邻楼融合。励志低廊与它平行，不能仅按图中重叠声称已连接。两端分帧标注，实际地面墙角与檐口偏差待核。",
+      "notesZh": "按真实立面轨迹收回旧错误东界，保持南北端点、屋面高度和四层名义层数；东西墙方正规整为平行直墙。南段超出墙点范围部分为用户允许的同楼解释性延拓。看台南侧仅窄带底层开洞，上层和屋面保留。",
+      "polygon": [
+        [
+          -73.85,
+          -30.568
+        ],
+        [
+          -65.25,
+          -30.568
+        ],
+        [
+          -65.25,
+          88.554
+        ],
+        [
+          -73.85,
+          88.554
+        ]
+      ],
+      "height": 10.745,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          -73.859,
+          -30.557
+        ],
+        [
+          -65.48,
+          -30.573
+        ],
+        [
+          -62.538,
+          84.238
+        ],
+        [
+          -69.083,
+          88.556
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          22774,
+          22775,
+          23442,
+          22935,
+          22936,
+          22854,
+          22856,
+          22773,
+          22249,
+          1173,
+          1172,
+          22263,
+          24474,
+          22278,
+          22922,
+          22852,
+          21462,
+          22331,
+          21469,
+          22333,
+          21280,
+          22348,
+          23827,
+          21495,
+          21496,
+          22354,
+          22992,
+          22355,
+          21500,
+          22356,
+          22395,
+          23030,
+          21662,
+          23034,
+          21666,
+          23033,
+          21499,
+          21761,
+          21766,
+          21667,
+          21923
+        ],
+        "trackCount": 41,
+        "retainedTrackIds": [
+          22774,
+          22775,
+          23442,
+          22935,
+          22936,
+          22854,
+          22856,
+          22773,
+          1173,
+          1172,
+          22263,
+          24474,
+          22278,
+          22922,
+          21462,
+          22331,
+          21469,
+          22333,
+          21280,
+          22348,
+          23827,
+          21495,
+          21496,
+          22992,
+          22355,
+          21500,
+          22356,
+          22395,
+          23030,
+          21662,
+          23034,
+          21666,
+          23033,
+          21499,
+          21761,
+          21766,
+          21667,
+          21923
+        ],
+        "heightMedianBeforeTrim": 10.756697648716937,
+        "heightMAD": 0.12368147634749249,
+        "heightP10P90": [
+          10.611569113830697,
+          11.017451767421697
+        ]
+      },
+      "reliability": "多视图墙点支持北/中段实际宽度；南端沿同楼正交延拓；穿楼通洞用户定位、截面估计",
+      "openings": [
+        {
+          "id": "lab-ground-through-passage",
+          "axisEdgeIndex": 1,
+          "fractionRange": [
+            0.6998581626814862,
+            0.7289181324337589
+          ],
+          "clearHeight": 3.0
+        }
+      ]
+    },
+    {
+      "id": "north-metal-hall",
+      "entityId": "science-north-hall",
+      "name": "科学馆北侧大跨屋面体量（用途待核）",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "hall",
+      "surface": "roof",
+      "rectify": "rectangle",
+      "evidence": [
+        "aerial:114",
+        "aerial:118",
+        "aerial:120",
+        "aerial:138"
+      ],
+      "notes": "原片科学馆北侧大型浅蓝金属屋面，主体明确且与更北方师本平屋顶分开。此阶段保留独立实体，不按近似屋面重叠融合科学馆。高度为坡屋面采样中位，檐口/屋脊有真实高度差，白模近似平顶且不声称层数/用途或接墙关系。",
+      "notesZh": "科学馆北侧可见的大跨浅蓝金属屋顶，保留为独立体量，与北侧师本楼分开。用途、接墙关系及坡屋面高度尚待核查，当前白模采用屋面观测中位高度。",
+      "polygon": [
+        [
+          -17.479,
+          85.366
+        ],
+        [
+          -57.615,
+          84.822
+        ],
+        [
+          -57.276,
+          59.81
+        ],
+        [
+          -17.14,
+          60.354
+        ]
+      ],
+      "height": 12.163,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          -20.529,
+          85.324
+        ],
+        [
+          -57.615,
+          84.822
+        ],
+        [
+          -55.345,
+          60.049
+        ],
+        [
+          -17.14,
+          60.354
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          3797,
+          1556,
+          231,
+          453
+        ],
+        "trackCount": 4,
+        "retainedTrackIds": [
+          3797,
+          1556,
+          231,
+          453
+        ],
+        "heightMedianBeforeTrim": 12.162835933614527,
+        "heightMAD": 1.5804536237550941,
+        "heightP10P90": [
+          10.326276916230363,
+          14.867455201887624
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured"
+    },
+    {
+      "id": "library-front-long-wing",
+      "entityId": "library",
+      "name": "图书馆带窗前直翼",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "curved-building",
+      "rectify": "none",
+      "notesZh": "前长翼与西端弧厅同一屋面层；单独追踪此可见部分，不以整栋单层外轮廓覆盖后返翼。玻璃朝向保持用户确认。 118秒旧首点[132,365]位于真实左屋缘外；按连续可见屋缘[214,284]→[92,434]修为[147,365]。内分界仅为同一实体的分件线，不宣称外墙。 此分件只含带窗直翼；弧厅、内横翼、树侧返翼、楼梯筒与格架长墙分别建模，禁止把同屋高解释为无凹折的一整盒。",
+      "polygon": [
+        [
+          58.3,
+          72.8
+        ],
+        [
+          29.2,
+          72.8
+        ],
+        [
+          29.2,
+          58.13
+        ],
+        [
+          58.3,
+          58.13
+        ]
+      ],
+      "height": 11.784,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          58.483,
+          74.302
+        ],
+        [
+          30.237,
+          71.309
+        ],
+        [
+          15.871,
+          71.347
+        ],
+        [
+          15.9,
+          68.153
+        ],
+        [
+          17.056,
+          64.4
+        ],
+        [
+          18.876,
+          61.486
+        ],
+        [
+          21.465,
+          59.321
+        ],
+        [
+          24.609,
+          58.469
+        ],
+        [
+          28.173,
+          58.044
+        ],
+        [
+          58.146,
+          58.208
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          89,
+          346,
+          411,
+          679,
+          1350,
+          1564,
+          2492,
+          2850,
+          19925
+        ],
+        "trackCount": 9,
+        "retainedTrackIds": [
+          89,
+          346,
+          411,
+          679,
+          1350,
+          2492,
+          2850,
+          19925
+        ],
+        "heightMedianBeforeTrim": 11.755220051780476,
+        "heightMAD": 0.07259960168447321,
+        "heightP10P90": [
+          11.511648215154686,
+          11.954774262936066
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+      "seamCoordination": {
+        "insertedSharedVertex": [
+          44.268,
+          72.796
+        ],
+        "policyZh": "在原可见前长翼内部件分界线上插入返翼公共点，不移动前长翼其余可见曲面/屋缘，不旋转整馆。"
+      },
+      "role": "primary",
+      "floors": 3,
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:118",
+        "aerial:138",
+        "aerial:142",
+        "immersive:205",
+        "immersive:275"
+      ],
+      "floorCountStatusZh": "名义三层为旧外观判读，局部后侧可见窗行可能四层，层数待确认；高度11.784m来自实际屋面轨迹，不按层数拉伸。",
+      "sourceRoofTrace": {
+        "id": "library-front-long-wing-check",
+        "entityId": "library",
+        "name": "图书馆弧厅及前长翼复核",
+        "image": "aerial_f0002950.jpg",
+        "seconds": 118,
+        "kind": "curved-building",
+        "fitPolygons": [
+          [
+            [
+              141,
+              406
+            ],
+            [
+              313,
+              410
+            ],
+            [
+              314,
+              423
+            ],
+            [
+              126,
+              420
+            ]
+          ],
+          [
+            [
+              382,
+              387
+            ],
+            [
+              438,
+              387
+            ],
+            [
+              425,
+              405
+            ],
+            [
+              384,
+              414
+            ]
+          ]
+        ],
+        "outlinePixels": [
+          [
+            147,
+            365
+          ],
+          [
+            356,
+            377
+          ],
+          [
+            467,
+            377
+          ],
+          [
+            463,
+            390
+          ],
+          [
+            449,
+            406
+          ],
+          [
+            430,
+            419
+          ],
+          [
+            405,
+            429
+          ],
+          [
+            377,
+            433
+          ],
+          [
+            346,
+            435
+          ],
+          [
+            92,
+            434
+          ]
+        ],
+        "rectify": "none",
+        "notesZh": "前长翼与西端弧厅同一屋面层；单独追踪此可见部分，不以整栋单层外轮廓覆盖后返翼。玻璃朝向保持用户确认。 118秒旧首点[132,365]位于真实左屋缘外；按连续可见屋缘[214,284]→[92,434]修为[147,365]。内分界仅为同一实体的分件线，不宣称外墙。"
+      },
+      "notes": "前长翼与西端弧厅同一屋面层；单独追踪此可见部分，不以整栋单层外轮廓覆盖后返翼。玻璃朝向保持用户确认。 118秒旧首点[132,365]位于真实左屋缘外；按连续可见屋缘[214,284]→[92,434]修为[147,365]。内分界仅为同一实体的分件线，不宣称外墙。 此分件只含带窗直翼；弧厅、内横翼、树侧返翼、楼梯筒与格架长墙分别建模，禁止把同屋高解释为无凹折的一整盒。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-curved-entrance",
+      "entityId": "library",
+      "name": "图书馆弧形入口端",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "curved-building",
+      "rectify": "none",
+      "notesZh": "146/154秒可见的弧形入口端，和直翼同约11.8m屋面，共边分件不是室外断缝；玻璃方位保持原实景/用户确认。",
+      "polygon": [
+        [
+          29.2,
+          72.8
+        ],
+        [
+          15.871,
+          72.8
+        ],
+        [
+          15.9,
+          68.153
+        ],
+        [
+          17.056,
+          64.4
+        ],
+        [
+          18.876,
+          61.486
+        ],
+        [
+          21.465,
+          59.321
+        ],
+        [
+          24.609,
+          58.469
+        ],
+        [
+          29.2,
+          58.13
+        ]
+      ],
+      "height": 11.784,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          58.483,
+          74.302
+        ],
+        [
+          30.237,
+          71.309
+        ],
+        [
+          15.871,
+          71.347
+        ],
+        [
+          15.9,
+          68.153
+        ],
+        [
+          17.056,
+          64.4
+        ],
+        [
+          18.876,
+          61.486
+        ],
+        [
+          21.465,
+          59.321
+        ],
+        [
+          24.609,
+          58.469
+        ],
+        [
+          28.173,
+          58.044
+        ],
+        [
+          58.146,
+          58.208
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          89,
+          346,
+          411,
+          679,
+          1350,
+          1564,
+          2492,
+          2850,
+          19925
+        ],
+        "trackCount": 9,
+        "retainedTrackIds": [
+          89,
+          346,
+          411,
+          679,
+          1350,
+          2492,
+          2850,
+          19925
+        ],
+        "heightMedianBeforeTrim": 11.755220051780476,
+        "heightMAD": 0.07259960168447321,
+        "heightP10P90": [
+          11.511648215154686,
+          11.954774262936066
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+      "seamCoordination": {
+        "insertedSharedVertex": [
+          44.268,
+          72.796
+        ],
+        "policyZh": "在原可见前长翼内部件分界线上插入返翼公共点，不移动前长翼其余可见曲面/屋缘，不旋转整馆。"
+      },
+      "role": "primary",
+      "floors": 3,
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:118",
+        "aerial:138",
+        "aerial:142",
+        "immersive:205",
+        "immersive:275"
+      ],
+      "floorCountStatusZh": "名义三层为旧外观判读，局部后侧可见窗行可能四层，层数待确认；高度11.784m来自实际屋面轨迹，不按层数拉伸。",
+      "sourceRoofTrace": null,
+      "notes": "146/154秒可见的弧形入口端，和直翼同约11.8m屋面，共边分件不是室外断缝；玻璃方位保持原实景/用户确认。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-rear-return",
+      "entityId": "library",
+      "name": "图书馆窄后返翼",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "high-wing",
+      "rectify": "none",
+      "notesZh": "118旧宽返翼四角被138真实露天前场反证，已废弃。新窄返翼外侧采用118连续可见真屋缘，前场侧采用138白墙真实轨迹竖平面，树挡后端角由两平面延拓相交估计；不宣称该角直接可见。低屋面约11.85m，屋顶木格架梁约14–15m另属屋上结构，不把梁高当屋面。C左属于图书馆后翼的用户记忆支持归属，未证明它与C右科学馆端翼室内连通。",
+      "previousHeightFitRejected": {
+        "medianWithTwoViewPoint": 12.593,
+        "medianAfterTrack3Filter": 13.055,
+        "reason": "Old second ROI lay on/near raised roof pergola, mixed branches and wood beams; do not use as roof level."
+      },
+      "role": "primary",
+      "includeInGeometry": true,
+      "polygon": [
+        [
+          58.3,
+          98.4
+        ],
+        [
+          45.0,
+          98.4
+        ],
+        [
+          45.0,
+          72.8
+        ],
+        [
+          58.3,
+          72.8
+        ]
+      ],
+      "height": 11.851,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          58.544,
+          98.614
+        ],
+        [
+          49.918,
+          98.305
+        ],
+        [
+          48.941,
+          90.643
+        ],
+        [
+          50.311,
+          83.312
+        ],
+        [
+          57.955,
+          81.553
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          152,
+          224,
+          475,
+          602,
+          1022,
+          5556
+        ],
+        "trackCount": 6,
+        "retainedTrackIds": [
+          152,
+          224,
+          475,
+          602,
+          1022
+        ],
+        "heightMedianBeforeTrim": 11.868130125734702,
+        "heightMAD": 0.1403025039612089,
+        "heightP10P90": [
+          11.727827621773493,
+          12.629345717339238
+        ]
+      },
+      "reliability": "中：屋面高程与白墙平面有真实轨迹；外角含树挡延拓，檐口/墙脚偏差和层数未精测。",
+      "reconstructionMethod": "visible outer eave + independently fitted vertical wall plane + shared interior seam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:118",
+        "aerial:138",
+        "aerial:140",
+        "aerial:142"
+      ],
+      "wallFit": {
+        "sourceImage": "aerial_f0003450.jpg",
+        "sourcePixels": [
+          [
+            [
+              521,
+              138
+            ],
+            [
+              546,
+              138
+            ],
+            [
+              546,
+              170
+            ],
+            [
+              521,
+              170
+            ]
+          ],
+          [
+            [
+              550,
+              145
+            ],
+            [
+              605,
+              145
+            ],
+            [
+              605,
+              168
+            ],
+            [
+              550,
+              168
+            ]
+          ],
+          [
+            [
+              527,
+              102
+            ],
+            [
+              543,
+              102
+            ],
+            [
+              545,
+              136
+            ],
+            [
+              527,
+              136
+            ]
+          ]
+        ],
+        "modelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "normalXZ": [
+          0.9983627133296225,
+          -0.05720046007782141
+        ],
+        "pointXZ": [
+          44.97721657277937,
+          85.17430539047213
+        ],
+        "directionXZ": [
+          0.05720046007782141,
+          0.9983627133296225
+        ],
+        "fitTrackCount": 25,
+        "inlierTrackCount": 23,
+        "medianAbsResidualMetres": 0.05510305212777801,
+        "p90AbsResidualMetres": 0.2398293366531806,
+        "observedZRange": [
+          82.01018450902886,
+          89.49364151261561
+        ],
+        "notesZh": "138秒前场侧白墙/窗口真实稀疏轨迹拟合竖直平面，不借用旧屋缘。墙面只在已观测区确定，向树挡端点延拓属估计。"
+      },
+      "construction": {
+        "outerBackPixel": [
+          214,
+          284
+        ],
+        "backEavePixels": [
+          [
+            214,
+            284
+          ],
+          [
+            268,
+            285
+          ]
+        ],
+        "sourceImage": "aerial_f0002950.jpg",
+        "outerFrontSharedVertex": [
+          58.483,
+          74.302
+        ],
+        "innerFrontAndBack": "intersection with observed vertical wall plane",
+        "cornerPolicy": "tree_occluded_wall_plane_extrapolation"
+      },
+      "floorCountStatusZh": "后翼局部墙面疑有四排窗（研究者独立复核140秒），精确层数未决；不以名义层数更改实际屋面高程。",
+      "sourceRoofTrace": {
+        "id": "library-rear-return-roof-check",
+        "entityId": "library",
+        "name": "图书馆后返翼屋顶",
+        "image": "aerial_f0002950.jpg",
+        "seconds": 118,
+        "kind": "high-wing",
+        "fitPolygons": [
+          [
+            [
+              200,
+              298
+            ],
+            [
+              233,
+              300
+            ],
+            [
+              231,
+              314
+            ],
+            [
+              195,
+              314
+            ]
+          ],
+          [
+            [
+              178,
+              320
+            ],
+            [
+              211,
+              322
+            ],
+            [
+              200,
+              337
+            ],
+            [
+              168,
+              337
+            ]
+          ]
+        ],
+        "outlinePixels": [
+          [
+            214,
+            284
+          ],
+          [
+            270,
+            285
+          ],
+          [
+            260,
+            308
+          ],
+          [
+            233,
+            332
+          ],
+          [
+            173,
+            338
+          ]
+        ],
+        "rectify": "none",
+        "notesZh": "后返翼一部分可见屋面与格架；右侧内转角/远端在树下，完整四角仍是近似。实体接墙到科学馆尚不能由此确认。 废弃先前12.593/13.055混木格架点的高度，改用无遮挡左边屋面小块，格架自身不计入屋顶高程。 旧完整四角已因138可见露天地面冲突被拒绝。本条只提供实际无遮挡屋面高程；完整返翼由独立竖墙轨迹和真外屋缘重构。",
+        "previousHeightFitRejected": {
+          "medianWithTwoViewPoint": 12.593,
+          "medianAfterTrack3Filter": 13.055,
+          "reason": "Old second ROI lay on/near raised roof pergola, mixed branches and wood beams; do not use as roof level."
+        },
+        "role": "check-only",
+        "includeInGeometry": false
+      },
+      "notes": "118旧宽返翼四角被138真实露天前场反证，已废弃。新窄返翼外侧采用118连续可见真屋缘，前场侧采用138白墙真实轨迹竖平面，树挡后端角由两平面延拓相交估计；不宣称该角直接可见。低屋面约11.85m，屋顶木格架梁约14–15m另属屋上结构，不把梁高当屋面。C左属于图书馆后翼的用户记忆支持归属，未证明它与C右科学馆端翼室内连通。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-inner-cross-wing",
+      "entityId": "library",
+      "name": "图书馆树侧内横翼",
+      "image": "aerial_f0002950.jpg",
+      "seconds": 118,
+      "kind": "high-wing",
+      "rectify": "none",
+      "notesZh": "此前漏掉木格架长墙下方的主体横翼。118/40/42/154秒显示长白墙及带窗侧面；以其上沿垂直反投的长条脚迹延续至11.85m屋面，再作为完整下方楼段。横翼局部在树后，轮廓为可见接墙和最新用户分段记忆支持的体量估计；保留与窄返翼的内凹关系，不把后方树冠填满。",
+      "previousHeightFitRejected": {
+        "medianWithTwoViewPoint": 12.593,
+        "medianAfterTrack3Filter": 13.055,
+        "reason": "Old second ROI lay on/near raised roof pergola, mixed branches and wood beams; do not use as roof level."
+      },
+      "role": "primary",
+      "includeInGeometry": true,
+      "polygon": [
+        [
+          45.0,
+          72.8
+        ],
+        [
+          30.0,
+          72.8
+        ],
+        [
+          30.0,
+          76.4
+        ],
+        [
+          45.0,
+          76.4
+        ]
+      ],
+      "height": 11.851,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          58.544,
+          98.614
+        ],
+        [
+          49.918,
+          98.305
+        ],
+        [
+          48.941,
+          90.643
+        ],
+        [
+          50.311,
+          83.312
+        ],
+        [
+          57.955,
+          81.553
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          152,
+          224,
+          475,
+          602,
+          1022,
+          5556
+        ],
+        "trackCount": 6,
+        "retainedTrackIds": [
+          152,
+          224,
+          475,
+          602,
+          1022
+        ],
+        "heightMedianBeforeTrim": 11.868130125734702,
+        "heightMAD": 0.1403025039612089,
+        "heightP10P90": [
+          11.727827621773493,
+          12.629345717339238
+        ]
+      },
+      "reliability": "中：上沿位置与低屋面有真实轨迹，下方楼段外缘含竖直延续估计。",
+      "reconstructionMethod": "upper long-wall vertical footprint continued to observed roof level",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:42",
+        "aerial:118",
+        "aerial:154",
+        "user:2026-10-26"
+      ],
+      "floorCountStatusZh": "后翼局部墙面疑有四排窗（研究者独立复核140秒），精确层数未决；不以名义层数更改实际屋面高程。",
+      "sourceRoofTrace": {
+        "image": "aerial_f0002950.jpg",
+        "topPixels": [
+          [
+            181,
+            352
+          ],
+          [
+            357,
+            358
+          ],
+          [
+            357,
+            340
+          ],
+          [
+            181,
+            343
+          ]
+        ],
+        "topY": 14.8
+      },
+      "notes": "此前漏掉木格架长墙下方的主体横翼。118/40/42/154秒显示长白墙及带窗侧面；以其上沿垂直反投的长条脚迹延续至11.85m屋面，再作为完整下方楼段。横翼局部在树后，轮廓为可见接墙和最新用户分段记忆支持的体量估计；保留与窄返翼的内凹关系，不把后方树冠填满。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-stair-tower",
+      "entityId": "library",
+      "name": "图书馆凸出楼梯筒",
+      "role": "primary",
+      "polygon": [
+        [
+          30.5,
+          64.65
+        ],
+        [
+          27.5,
+          64.65
+        ],
+        [
+          27.5,
+          58.13
+        ],
+        [
+          30.5,
+          58.13
+        ]
+      ],
+      "height": 14.8,
+      "baseY": 0,
+      "kind": "stair-tower",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "146/154秒弧厅与直翼交界可见独立凸出楼梯筒，顶部高出主体。外包络按118高位轮廓垂直延续；底部圆角/壁厚未精测，此处为分件白模估计，不做室内楼梯。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "146/154秒弧厅与直翼交界可见独立凸出楼梯筒，顶部高出主体。外包络按118高位轮廓垂直延续；底部圆角/壁厚未精测，此处为分件白模估计，不做室内楼梯。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-wall-1",
+      "entityId": "library",
+      "name": "图书馆格架长墙",
+      "role": "primary",
+      "polygon": [
+        [
+          53.102538,
+          72.625167
+        ],
+        [
+          30.017206,
+          72.712745
+        ],
+        [
+          29.982723,
+          72.887789
+        ],
+        [
+          52.898077,
+          72.973813
+        ]
+      ],
+      "height": 2.949,
+      "baseY": 11.851,
+      "kind": "roof-wall",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-wall-2",
+      "entityId": "library",
+      "name": "图书馆格架端墙",
+      "role": "primary",
+      "polygon": [
+        [
+          29.94198,
+          72.826898
+        ],
+        [
+          29.943877,
+          76.415896
+        ],
+        [
+          30.056419,
+          76.384021
+        ],
+        [
+          30.057697,
+          72.773804
+        ]
+      ],
+      "height": 2.949,
+      "baseY": 11.851,
+      "kind": "roof-wall",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-wall-3",
+      "entityId": "library",
+      "name": "图书馆格架端墙",
+      "role": "primary",
+      "polygon": [
+        [
+          53.23902,
+          76.346836
+        ],
+        [
+          53.240754,
+          72.726113
+        ],
+        [
+          52.76188,
+          72.873092
+        ],
+        [
+          52.765541,
+          76.452668
+        ]
+      ],
+      "height": 2.949,
+      "baseY": 11.851,
+      "kind": "roof-wall",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "木格架下可见白墙及端墙，独立薄墙，顶部保持开放；墙厚0.22m估计，不填整片实心屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-01",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          51.980139,
+          72.838888
+        ],
+        [
+          51.97007,
+          76.427567
+        ],
+        [
+          52.215883,
+          76.371858
+        ],
+        [
+          52.232001,
+          72.761178
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-02",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          49.505069,
+          72.836536
+        ],
+        [
+          49.462825,
+          76.426005
+        ],
+        [
+          49.682214,
+          76.374847
+        ],
+        [
+          49.73042,
+          72.764446
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-03",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          47.288132,
+          72.832955
+        ],
+        [
+          47.224252,
+          76.423377
+        ],
+        [
+          47.420778,
+          76.377565
+        ],
+        [
+          47.488859,
+          72.767374
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-04",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          45.287062,
+          72.831125
+        ],
+        [
+          45.21007,
+          76.420966
+        ],
+        [
+          45.387662,
+          76.378737
+        ],
+        [
+          45.467354,
+          72.770099
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-05",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          43.474023,
+          72.828214
+        ],
+        [
+          43.390209,
+          76.419992
+        ],
+        [
+          43.550282,
+          76.380961
+        ],
+        [
+          43.637606,
+          72.772485
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-06",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          41.82403,
+          72.826684
+        ],
+        [
+          41.736382,
+          76.417958
+        ],
+        [
+          41.881346,
+          76.381826
+        ],
+        [
+          41.972795,
+          72.773453
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-07",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          40.314285,
+          72.825358
+        ],
+        [
+          40.228212,
+          76.417201
+        ],
+        [
+          40.36007,
+          76.383719
+        ],
+        [
+          40.450824,
+          72.775489
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-08",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          38.929925,
+          72.822972
+        ],
+        [
+          38.846009,
+          76.415454
+        ],
+        [
+          38.967382,
+          76.384433
+        ],
+        [
+          39.054419,
+          72.777358
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-09",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          37.653539,
+          72.821897
+        ],
+        [
+          37.575801,
+          76.414859
+        ],
+        [
+          37.687052,
+          76.386067
+        ],
+        [
+          37.768033,
+          72.778086
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-10",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          36.47493,
+          72.820839
+        ],
+        [
+          36.404218,
+          76.413375
+        ],
+        [
+          36.506538,
+          76.386635
+        ],
+        [
+          36.580302,
+          72.779713
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-11",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          35.381722,
+          72.819921
+        ],
+        [
+          35.318975,
+          76.412866
+        ],
+        [
+          35.41413,
+          76.388064
+        ],
+        [
+          35.479769,
+          72.781221
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-12",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          34.366407,
+          72.819007
+        ],
+        [
+          34.312494,
+          76.412428
+        ],
+        [
+          34.400749,
+          76.388519
+        ],
+        [
+          34.457384,
+          72.781674
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-13",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          33.419595,
+          72.818214
+        ],
+        [
+          33.376032,
+          76.411183
+        ],
+        [
+          33.457915,
+          76.388942
+        ],
+        [
+          33.504026,
+          72.783071
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-14",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          32.535843,
+          72.817417
+        ],
+        [
+          32.501567,
+          76.410799
+        ],
+        [
+          32.578342,
+          76.390149
+        ],
+        [
+          32.61457,
+          72.783433
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-15",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          31.708029,
+          72.815871
+        ],
+        [
+          31.684452,
+          76.410471
+        ],
+        [
+          31.755614,
+          76.390462
+        ],
+        [
+          31.781873,
+          72.784628
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-16",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          30.931816,
+          72.815196
+        ],
+        [
+          30.918825,
+          76.409405
+        ],
+        [
+          30.985319,
+          76.390784
+        ],
+        [
+          31.000414,
+          72.784973
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "library-roof-frame-beam-17",
+      "entityId": "library",
+      "name": "图书馆屋顶木格架横梁",
+      "role": "primary",
+      "polygon": [
+        [
+          30.201625,
+          72.814612
+        ],
+        [
+          30.199706,
+          76.409139
+        ],
+        [
+          30.262094,
+          76.391086
+        ],
+        [
+          30.266381,
+          72.78605
+        ]
+      ],
+      "height": 0.15,
+      "baseY": 14.8,
+      "kind": "roof-beam",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "evidence": [
+        "aerial:40",
+        "aerial:118",
+        "aerial:154"
+      ],
+      "notesZh": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reliability": "照片参照与局部实际轨迹支持；构件壁厚/梁距为估计。",
+      "sourceRoofTrace": null,
+      "notes": "40/118/154秒可见开放格架。横梁宽0.12m、厚0.15m和均匀间距为估计；不生成封闭屋盖。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+    },
+    {
+      "id": "science-east-stepped-three-storey",
+      "entityId": "science",
+      "name": "科学馆东侧三层连续退台",
+      "kind": "stepped-wing",
+      "role": "continuous-east-height-step",
+      "baseY": 0,
+      "height": 12.5,
+      "floors": 3,
+      "polygon": [
+        [
+          34.93525,
+          118.502
+        ],
+        [
+          21.05325,
+          118.502
+        ],
+        [
+          21.05325,
+          100.88
+        ],
+        [
+          34.93525,
+          100.88
+        ]
+      ],
+      "evidence": [
+        "aerial:126",
+        "aerial:138",
+        "aerial:164",
+        "user:2026-10-26",
+        "visit:497"
+      ],
+      "sourcePartIds": [
+        "science-east-step-near",
+        "science-east-step-back",
+        "science-east-step-back-main-continuation",
+        "science-east-step-near-main-continuation"
+      ],
+      "sourceRoofHeightRange": [
+        12.376,
+        12.615
+      ],
+      "sourceArchive": "reference/spatial-layout/science-rear-roof-review/before-reconstructed-landmarks.json",
+      "buildingAssembly": "science-one-building-east-descending-storeys",
+      "reliability": "用户确认同一栋楼向东降层；三层存在有窗行旁证，统一12.50米为旧两组屋高之间的解释值。",
+      "notesZh": "同一栋科学馆东侧三层段；按航拍124前后四个窗跨定展开，前后墙与主楼/低段共线，仅层数降低。旧near/back和补缝轮廓来自屋面遮挡截止边，不再当楼脚；源观察和高度拟合存档。",
+      "solidRegions": [
+        {
+          "id": "science-east-stepped-three-storey-upper-roof-remnant",
+          "polygon": [
+            [
+              34.93525,
+              100.88
+            ],
+            [
+              21.05325,
+              100.88
+            ],
+            [
+              21.05325,
+              118.502
+            ],
+            [
+              34.93525,
+              118.502
+            ],
+            [
+              34.93525,
+              115.8
+            ],
+            [
+              29.6,
+              115.8
+            ],
+            [
+              29.6,
+              109.2
+            ],
+            [
+              34.93525,
+              109.2
+            ]
+          ],
+          "height": 12.5,
+          "baseY": 0
+        },
+        {
+          "id": "science-east-stepped-three-storey-rear-lowered-roof",
+          "polygon": [
+            [
+              29.6,
+              109.2
+            ],
+            [
+              34.93525,
+              109.2
+            ],
+            [
+              34.93525,
+              115.8
+            ],
+            [
+              29.6,
+              115.8
+            ]
+          ],
+          "height": 7.981,
+          "baseY": 0
+        }
+      ],
+      "roofLowerings": [
+        {
+          "id": "science-east-stepped-three-storey-rear-pocket",
+          "polygon": [
+            [
+              29.6,
+              109.2
+            ],
+            [
+              34.93525,
+              109.2
+            ],
+            [
+              34.93525,
+              115.8
+            ],
+            [
+              29.6,
+              115.8
+            ]
+          ],
+          "roofY": 7.981,
+          "upperRoofY": 12.5,
+          "opensToward": "east-adjacent-lower-tier",
+          "evidenceStatus": "visible pocket and user-confirmed topology; nominal neighbour-low-roof level, not triangulated",
+          "scopeZh": "只降低后半部小片屋顶，完整楼脚/正面/窗列/共同进深不变。高低区域互斥，不在原高实顶上叠贴片。",
+          "sourceReview": "reference/spatial-layout/science-rear-roof-review/roof-region-proposal.json"
+        }
+      ]
+    },
+    {
+      "id": "science-east-two-floor-tip",
+      "entityId": "science",
+      "name": "科学馆东端低退台主体",
+      "role": "primary",
+      "image": "aerial_f0003150.jpg",
+      "seconds": 126,
+      "kind": "stepped-wing",
+      "rectify": "none",
+      "notesZh": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 低屋面原可见截止线不作为建筑外界；按同馆连续退台关系延至三层back墙面，消除两种高度投同像素造成的假断缝。延拓部分有明确估计元数据。 与科学馆三层端翼共墙，属于同馆连续降层；东北角小连接分件从本低屋面拆出，外侧保留缺角，不额外叠楼。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+      "evidence": [
+        "aerial:126",
+        "aerial:138",
+        "visit:497"
+      ],
+      "floorEvidence": {
+        "archive": 2,
+        "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+      },
+      "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡",
+      "polygon": [
+        [
+          41.87625,
+          118.502
+        ],
+        [
+          34.93525,
+          118.502
+        ],
+        [
+          34.93525,
+          100.88
+        ],
+        [
+          41.87625,
+          100.88
+        ]
+      ],
+      "height": 7.981,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          45.235,
+          107.525
+        ],
+        [
+          43.859,
+          105.942
+        ],
+        [
+          43.222,
+          101.741
+        ],
+        [
+          42.27,
+          98.564
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          6278,
+          7463,
+          8425,
+          8769
+        ],
+        "trackCount": 4,
+        "retainedTrackIds": [
+          6278,
+          8425,
+          8769
+        ],
+        "heightMedianBeforeTrim": 7.955948247058615,
+        "heightMAD": 0.028369483910005044,
+        "heightP10P90": [
+          7.5913207871625215,
+          7.9854453089201956
+        ]
+      },
+      "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "observedVisibleRoofPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          45.235,
+          107.525
+        ],
+        [
+          43.859,
+          105.942
+        ],
+        [
+          43.222,
+          101.741
+        ],
+        [
+          42.27,
+          98.564
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "occlusionContinuation": {
+        "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+        "sourceCutoffPixels": [
+          [
+            164,
+            220
+          ],
+          [
+            158,
+            233
+          ],
+          [
+            115,
+            259
+          ],
+          [
+            84,
+            282
+          ]
+        ],
+        "sourceImage": "aerial_f0003150.jpg",
+        "destinationPart": "science-east-step-back",
+        "destinationEdgeIndices": [
+          1,
+          0
+        ],
+        "sharedWallCampusXZ": [
+          [
+            34.348,
+            108.298
+          ],
+          [
+            34.581,
+            97.708
+          ]
+        ],
+        "observedVisibleAreaSquareMetres": 59.678242500000124,
+        "completedAreaSquareMetres": 152.56217349999952,
+        "addedOccludedAreaSquareMetres": 92.8839309999994,
+        "notesZh": "126秒低翼可见截止边与三层上翼檐口几乎同一图像线，分别按8m/12m投影会虚造7.7m平面缝。该线是上层墙遮挡下屋面的截止，不是低翼真实外墙。仅将该边延至已观测三层实体东侧墙面，保留原始低面trace及遮挡部分。延拓属于同馆连续退台的解释性几何，遮挡区屋面纹理/真实墙脚与室内路线均未测得。"
+      },
+      "preAssemblyPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          34.348,
+          108.298
+        ],
+        [
+          34.581,
+          97.708
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "floorCountStatusZh": "当前屋面7.981m有跨镜头真实轨迹；2023立面树挡，窗行层数不锁定。历史2005两层、用户当前候选三层记忆分别保留，不按层数抬高。",
+      "buildingAssembly": "science-one-building-east-descending-storeys",
+      "sourceRoofTrace": {
+        "id": "science-east-two-floor-tip",
+        "entityId": "science",
+        "name": "科学馆东端两层低翼可见屋面",
+        "role": "primary",
+        "image": "aerial_f0003150.jpg",
+        "seconds": 126,
+        "kind": "stepped-wing",
+        "floors": 2,
+        "fitPolygons": [
+          [
+            [
+              85,
+              214
+            ],
+            [
+              142,
+              214
+            ],
+            [
+              143,
+              234
+            ],
+            [
+              85,
+              235
+            ]
+          ]
+        ],
+        "outlinePixels": [
+          [
+            65,
+            212
+          ],
+          [
+            142,
+            211
+          ],
+          [
+            164,
+            220
+          ],
+          [
+            158,
+            233
+          ],
+          [
+            115,
+            259
+          ],
+          [
+            84,
+            282
+          ],
+          [
+            50,
+            274
+          ]
+        ],
+        "rectify": "none",
+        "notesZh": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。",
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "visit:497"
+        ],
+        "floorEvidence": {
+          "archive": 2,
+          "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+        },
+        "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡"
+      },
+      "notes": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 低屋面原可见截止线不作为建筑外界；按同馆连续退台关系延至三层back墙面，消除两种高度投同像素造成的假断缝。延拓部分有明确估计元数据。 与科学馆三层端翼共墙，属于同馆连续降层；东北角小连接分件从本低屋面拆出，外侧保留缺角，不额外叠楼。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。",
+      "floors": 2,
+      "layoutInterpretationZh": "保留7.981米低屋面和两层形态，按可见两窗跨及用户恒宽确认接到同一前后墙；旧10米深的屋面可见patch不当楼脚，树挡末端仍属解释。"
+    },
+    {
+      "id": "library-science-corner-link",
+      "entityId": "science",
+      "name": "科学馆—图书馆外角切缺连接楼",
+      "role": "primary",
+      "image": "aerial_f0003150.jpg",
+      "seconds": 126,
+      "kind": "connector",
+      "rectify": "none",
+      "notesZh": "根据用户最新整体记忆与40/42/138屋面近邻关系，将低退台靠图书馆后翼的小块单独分件。与图书馆后翼在后缘相接，外侧x48..53、z104..107保留矩形缺角；角点/切缺尺寸为树挡下的用户拓扑支持估计，非直接测绘。该小块沿用已观测低屋面高程7.981m，不宣称室内联通，不叠加独立整栋。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+      "evidence": [
+        "aerial:40",
+        "aerial:42",
+        "aerial:138",
+        "user:2026-10-26"
+      ],
+      "floorEvidence": {
+        "archive": 2,
+        "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+      },
+      "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡",
+      "polygon": [
+        [
+          41.87625,
+          98.4
+        ],
+        [
+          53.06,
+          98.4
+        ],
+        [
+          53.06,
+          104.164
+        ],
+        [
+          48.0,
+          104.164
+        ],
+        [
+          48.0,
+          107.7
+        ],
+        [
+          41.87625,
+          107.7
+        ]
+      ],
+      "height": 7.981,
+      "baseY": 0,
+      "tracedPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          45.235,
+          107.525
+        ],
+        [
+          43.859,
+          105.942
+        ],
+        [
+          43.222,
+          101.741
+        ],
+        [
+          42.27,
+          98.564
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "heightFit": {
+        "trackIds": [
+          6278,
+          7463,
+          8425,
+          8769
+        ],
+        "trackCount": 4,
+        "retainedTrackIds": [
+          6278,
+          8425,
+          8769
+        ],
+        "heightMedianBeforeTrim": 7.955948247058615,
+        "heightMAD": 0.028369483910005044,
+        "heightP10P90": [
+          7.5913207871625215,
+          7.9854453089201956
+        ]
+      },
+      "reliability": "低至中：小块归属/外缺角由用户文字和影像近邻支持，精确接墙截面被树挡。",
+      "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+      "observedVisibleRoofPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          45.235,
+          107.525
+        ],
+        [
+          43.859,
+          105.942
+        ],
+        [
+          43.222,
+          101.741
+        ],
+        [
+          42.27,
+          98.564
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "occlusionContinuation": {
+        "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+        "sourceCutoffPixels": [
+          [
+            164,
+            220
+          ],
+          [
+            158,
+            233
+          ],
+          [
+            115,
+            259
+          ],
+          [
+            84,
+            282
+          ]
+        ],
+        "sourceImage": "aerial_f0003150.jpg",
+        "destinationPart": "science-east-step-back",
+        "destinationEdgeIndices": [
+          1,
+          0
+        ],
+        "sharedWallCampusXZ": [
+          [
+            34.348,
+            108.298
+          ],
+          [
+            34.581,
+            97.708
+          ]
+        ],
+        "observedVisibleAreaSquareMetres": 59.678242500000124,
+        "completedAreaSquareMetres": 152.56217349999952,
+        "addedOccludedAreaSquareMetres": 92.8839309999994,
+        "notesZh": "126秒低翼可见截止边与三层上翼檐口几乎同一图像线，分别按8m/12m投影会虚造7.7m平面缝。该线是上层墙遮挡下屋面的截止，不是低翼真实外墙。仅将该边延至已观测三层实体东侧墙面，保留原始低面trace及遮挡部分。延拓属于同馆连续退台的解释性几何，遮挡区屋面纹理/真实墙脚与室内路线均未测得。"
+      },
+      "preAssemblyPolygon": [
+        [
+          53.06,
+          104.164
+        ],
+        [
+          47.997,
+          107.546
+        ],
+        [
+          34.348,
+          108.298
+        ],
+        [
+          34.581,
+          97.708
+        ],
+        [
+          45.342,
+          97.919
+        ]
+      ],
+      "floorCountStatusZh": "当前屋面7.981m有跨镜头真实轨迹；2023立面树挡，窗行层数不锁定。历史2005两层、用户当前候选三层记忆分别保留，不按层数抬高。",
+      "assemblyMethod": "split existing observed low-roof continuation into main wing and notched corner link",
+      "buildingAssembly": "science-library-notched-outer-joint",
+      "sourceRoofTrace": null,
+      "notes": "根据用户最新整体记忆与40/42/138屋面近邻关系，将低退台靠图书馆后翼的小块单独分件。与图书馆后翼在后缘相接，外侧x48..53、z104..107保留矩形缺角；角点/切缺尺寸为树挡下的用户拓扑支持估计，非直接测绘。该小块沿用已观测低屋面高程7.981m，不宣称室内联通，不叠加独立整栋。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+      "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "regularizationSource": "src/data/structure-regularization.json",
+      "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。",
+      "layoutInterpretationZh": "L形连接体西边随窗跨核定的低段端墙接合；东南外角切缺继续保留，屋面7.981米沿用实点支持值，树遮层数及室内联通不由此确定。",
+      "outerNotchXZ": [
+        [
+          48.0,
+          104.164
+        ],
+        [
+          53.06,
+          104.164
+        ],
+        [
+          53.06,
+          107.7
+        ],
+        [
+          48.0,
+          107.7
+        ]
+      ]
+    },
+    {
+      "id": "science-entry-roof-connection",
+      "entityId": "science",
+      "name": "科学馆门厅接主楼（低接缝估计）",
+      "fromPart": "science-entry",
+      "fromEdge": [
+        0,
+        1
+      ],
+      "toPart": "science-main",
+      "toEdge": [
+        3,
+        2
+      ],
+      "kind": "entrance-gallery",
+      "evidence": [
+        "aerial:126",
+        "aerial:138",
+        "aerial:164"
+      ],
+      "notesZh": "同前厅矩形后边直接接主楼北墙；低接缝仍单独开放廊板/边柱，不扩成主楼或穿行巷。前厅本轮规整后接缝随同宽度更新，主楼/退台足迹不动。",
+      "polygon": [
+        [
+          7.731,
+          99.0
+        ],
+        [
+          -12.769,
+          99.0
+        ],
+        [
+          -12.769,
+          100.88
+        ],
+        [
+          7.731,
+          100.88
+        ]
+      ],
+      "height": 5.971,
+      "baseY": 0,
+      "floors": 1,
+      "levels": [
+        0,
+        5.971
+      ],
+      "supportEdges": [
+        1,
+        3
+      ],
+      "supportSpacing": 4,
+      "reliability": "原片确认接墙；低屋面接缝尺寸与柱位为解释性估计",
+      "derivedFrom": [
+        "science-entry",
+        "science-main"
+      ],
+      "sourcePolicy": "Separate interpreted low connection; source roof polygons remain unchanged"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "library-science-tree-obscured-contact",
+      "status": "approximate_assembled_contact",
+      "reasonZh": "按用户最新整体结构说明与原片组装两馆相邻楼翼，并保留小连接段外侧缺角。树挡下的角点、接墙截面和切缺尺寸仍为估计；室内是否通行未核实。",
+      "campusPolygon": [
+        [
+          42,
+          92
+        ],
+        [
+          58,
+          92
+        ],
+        [
+          58,
+          102
+        ],
+        [
+          42,
+          102
+        ]
+      ],
+      "evidence": [
+        "aerial:138",
+        "aerial:140",
+        "aerial:142",
+        "user:2026-10-26"
+      ],
+      "nameZh": "两馆后侧连接角部"
+    },
+    {
+      "id": "library-rear-corner-and-floor-count",
+      "status": "partly_estimated",
+      "reasonZh": "后返翼前场侧平面可由实际轨迹定位，但树下后端角为平面延拓估计；局部窗行数可能四层，尚未清楚逐排复数。保留实际屋面高程11.85m，不按名义层数拉高。"
+    },
+    {
+      "id": "science-east-two-floor-occluded-perimeter",
+      "status": "partly_estimated",
+      "reasonZh": "末端屋面约8米，由跨视角真实轨迹支持；2005档案可数两层，当前层数尚未逐排核实。遮挡截止线已按同馆连续楼翼延至上层墙面，精确墙脚与低段外缘仍含估计。",
+      "nameZh": "科学馆末端退台边界"
+    }
+  ],
+  "reviewedFeatureSets": [
+    {
+      "path": "reference/spatial-layout/library-science-review/geometry-parts.json",
+      "partIds": [
+        "library-front-long-wing",
+        "library-curved-entrance",
+        "library-rear-return",
+        "library-inner-cross-wing",
+        "library-stair-tower",
+        "library-roof-frame-wall-1",
+        "library-roof-frame-wall-2",
+        "library-roof-frame-wall-3",
+        "library-roof-frame-beam-01",
+        "library-roof-frame-beam-02",
+        "library-roof-frame-beam-03",
+        "library-roof-frame-beam-04",
+        "library-roof-frame-beam-05",
+        "library-roof-frame-beam-06",
+        "library-roof-frame-beam-07",
+        "library-roof-frame-beam-08",
+        "library-roof-frame-beam-09",
+        "library-roof-frame-beam-10",
+        "library-roof-frame-beam-11",
+        "library-roof-frame-beam-12",
+        "library-roof-frame-beam-13",
+        "library-roof-frame-beam-14",
+        "library-roof-frame-beam-15",
+        "library-roof-frame-beam-16",
+        "library-roof-frame-beam-17",
+        "science-east-step-near",
+        "science-east-step-back",
+        "science-east-two-floor-tip",
+        "library-science-corner-link",
+        "science-east-step-back-main-continuation",
+        "science-east-step-near-main-continuation"
+      ],
+      "replacedIds": [
+        "library-body"
+      ],
+      "replacedGeometry": [
+        {
+          "id": "library-body",
+          "entityId": "library",
+          "name": "图书馆长翼与弧形前厅",
+          "image": "aerial_f0002950.jpg",
+          "seconds": 118,
+          "kind": "curved-building",
+          "surface": "roof",
+          "rectify": "none",
+          "observedFloors": 3,
+          "evidence": [
+            "aerial:118",
+            "aerial:146",
+            "aerial:152",
+            "immersive:208",
+            "user:library-entry-foyer"
+          ],
+          "notes": "One connected building with an east long wing and west curved end. White model preserves the traced curved outline; the user-corrected glass side must not be changed by rotating the building. Main outline is approximate where trees or upper roof caps obscure edges.",
+          "notesZh": "同一栋楼包含东向长翼和西端弧形前厅。用户已确认主片蓝玻璃入口及后期收费大厅属于此楼。保留弧线，不为修改玻璃位置旋转整楼；檐口和树下边缘仍有估算。",
+          "polygon": [
+            [
+              58.174,
+              97.917
+            ],
+            [
+              35.041,
+              93.951
+            ],
+            [
+              29.972,
+              71.225
+            ],
+            [
+              15.905,
+              71.513
+            ],
+            [
+              15.934,
+              68.315
+            ],
+            [
+              17.092,
+              64.556
+            ],
+            [
+              18.914,
+              61.638
+            ],
+            [
+              21.506,
+              59.469
+            ],
+            [
+              24.656,
+              58.617
+            ],
+            [
+              28.224,
+              58.19
+            ],
+            [
+              58.242,
+              58.355
+            ],
+            [
+              60.55,
+              74.467
+            ]
+          ],
+          "height": 11.684,
+          "baseY": 0,
+          "tracedPolygon": [
+            [
+              58.174,
+              97.917
+            ],
+            [
+              35.041,
+              93.951
+            ],
+            [
+              29.972,
+              71.225
+            ],
+            [
+              15.905,
+              71.513
+            ],
+            [
+              15.934,
+              68.315
+            ],
+            [
+              17.092,
+              64.556
+            ],
+            [
+              18.914,
+              61.638
+            ],
+            [
+              21.506,
+              59.469
+            ],
+            [
+              24.656,
+              58.617
+            ],
+            [
+              28.224,
+              58.19
+            ],
+            [
+              58.242,
+              58.355
+            ],
+            [
+              60.55,
+              74.467
+            ]
+          ],
+          "heightFit": {
+            "trackIds": [
+              679,
+              19217,
+              685,
+              2856,
+              2857,
+              5431,
+              2850,
+              2492,
+              89,
+              1350,
+              346,
+              19925,
+              1564,
+              411,
+              2059
+            ],
+            "trackCount": 15,
+            "retainedTrackIds": [
+              679,
+              685,
+              2856,
+              2857,
+              2850,
+              2492,
+              89,
+              1350,
+              346,
+              19925,
+              1564,
+              411
+            ],
+            "heightMedianBeforeTrim": 11.684472154939186,
+            "heightMAD": 0.1328761326201544,
+            "heightP10P90": [
+              11.431752600825995,
+              12.551817979275933
+            ]
+          },
+          "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured"
+        }
+      ],
+      "reasonZh": "以分层、多视角与用户整体拓扑共同核对的完整楼翼替换旧单平面图书馆包络，并补全同一科学馆连续退台；原始可见轮廓与遮挡处解释性延拓分别保留。",
+      "limitations": []
+    }
+  ],
+  "entityNotes": {
+    "library": [
+      "主体分为弧形入口端、带窗直翼、树侧内横翼和窄后返翼，保留各段的凹折。",
+      "补上此前漏建的格架下方内横翼；后翼从旧宽块收回，窗侧墙面与露天前场共同约束其位置。",
+      "楼梯筒、屋上薄墙和开放格架分别建出；蓝白屋面主要同高，没有按阴影凭空降层。",
+      "树挡端角、墙厚与梁距仍是近似；立面玻璃尚未细化，整栋方位保持原确认。"
+    ],
+    "science": [
+      "四层主横楼、西采光翼、低门厅与东端高低退台属于同一座科学馆，按连续楼体组装。",
+      "修复高低屋面共用遮挡边时产生的假断缝；两馆后翼之间保留小连接角部和外侧缺口，门前露天场地留空。",
+      "末端高度取实际屋面轨迹，当前层数与树挡接缝仍待核对；内部联通未建模。"
+    ]
+  },
+  "relationships": [],
+  "preservedOpenSpaces": [
+    {
+      "id": "library-science-visible-forecourt",
+      "name": "图书馆与科学馆之间可见露天前场",
+      "image": "aerial_f0003450.jpg",
+      "seconds": 138,
+      "pixels": [
+        [
+          465,
+          240
+        ],
+        [
+          590,
+          225
+        ],
+        [
+          601,
+          306
+        ],
+        [
+          500,
+          334
+        ],
+        [
+          424,
+          355
+        ],
+        [
+          433,
+          280
+        ]
+      ],
+      "evidence": [
+        "aerial:138",
+        "aerial:142",
+        "immersive:201",
+        "immersive:205"
+      ],
+      "notesZh": "仅取可辨露天硬地区域，边界不是完整前场足迹。原片可见硬地及车辆，建筑实心轮廓不能覆盖此处；不能因树挡处连接假说将整个两馆间缺口填实。",
+      "polygon": [
+        [
+          33.1,
+          79.293
+        ],
+        [
+          38.028,
+          89.799
+        ],
+        [
+          25.046,
+          93.122
+        ],
+        [
+          19.651,
+          85.995
+        ],
+        [
+          15.899,
+          81.027
+        ],
+        [
+          26.172,
+          78.505
+        ]
+      ],
+      "height": 0,
+      "sourcePolicy": "Visible outdoor ground excludes solid full-height building mass. This does not measure the complete courtyard perimeter."
+    }
+  ],
+  "groundFeatures": [
+    {
+      "id": "aerial-coarse-068000-right-walk-visible",
+      "kind": "walkway",
+      "name": "励志—师本庭园：coarse同帧相机可投影的68.0s帧",
+      "polygon": [
+        [
+          -46.319,
+          22.61
+        ],
+        [
+          -50.211,
+          21.742
+        ],
+        [
+          -51.202,
+          20.926
+        ],
+        [
+          -53.086,
+          18.81
+        ],
+        [
+          -50.31,
+          19.166
+        ],
+        [
+          -48.008,
+          19.966
+        ],
+        [
+          -45.896,
+          19.487
+        ],
+        [
+          -44.0,
+          17.482
+        ],
+        [
+          -42.568,
+          16.399
+        ],
+        [
+          -41.643,
+          16.321
+        ],
+        [
+          -43.338,
+          18.318
+        ],
+        [
+          -45.032,
+          20.571
+        ]
+      ],
+      "sourceImage": "aerial_f0001700.jpg",
+      "sourcePixels": [
+        [
+          728,
+          247
+        ],
+        [
+          805,
+          224
+        ],
+        [
+          831,
+          228
+        ],
+        [
+          887,
+          245
+        ],
+        [
+          835,
+          266
+        ],
+        [
+          786,
+          275
+        ],
+        [
+          754,
+          304
+        ],
+        [
+          742,
+          358
+        ],
+        [
+          728,
+          392
+        ],
+        [
+          712,
+          403
+        ],
+        [
+          721,
+          350
+        ],
+        [
+          727,
+          294
+        ]
+      ],
+      "evidence": [
+        "aerial:68"
+      ],
+      "notes": "从圆形外楼梯下方转向三角结构右侧的一段可见花砖路；只画露出的路面，不闭合树下整圈。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-034000-avenue-visible-south-patch",
+      "kind": "road",
+      "name": "coarse同帧：树下中轴仅标露出路面的小片段",
+      "polygon": [
+        [
+          -1.316,
+          -15.953
+        ],
+        [
+          -6.615,
+          -16.308
+        ],
+        [
+          -7.976,
+          -21.259
+        ],
+        [
+          -9.186,
+          -23.941
+        ],
+        [
+          -5.765,
+          -25.577
+        ],
+        [
+          -1.012,
+          -21.446
+        ]
+      ],
+      "sourceImage": "aerial_f0000850.jpg",
+      "sourcePixels": [
+        [
+          607,
+          462
+        ],
+        [
+          651,
+          464
+        ],
+        [
+          663,
+          492
+        ],
+        [
+          674,
+          508
+        ],
+        [
+          644,
+          518
+        ],
+        [
+          603,
+          493
+        ]
+      ],
+      "evidence": [
+        "aerial:34"
+      ],
+      "notes": "裸枝之间露出的主路面局部；这不是整条路宽边界，不补向南/北被树挡住的部分。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-034000-avenue-visible-middle-patch",
+      "kind": "road",
+      "name": "coarse同帧：树下中轴仅标露出路面的小片段",
+      "polygon": [
+        [
+          -1.951,
+          18.232
+        ],
+        [
+          -6.856,
+          20.213
+        ],
+        [
+          -7.917,
+          9.749
+        ],
+        [
+          -5.522,
+          -0.054
+        ],
+        [
+          -1.91,
+          0.39
+        ]
+      ],
+      "sourceImage": "aerial_f0000850.jpg",
+      "sourcePixels": [
+        [
+          618,
+          311
+        ],
+        [
+          651,
+          304
+        ],
+        [
+          659,
+          343
+        ],
+        [
+          642,
+          384
+        ],
+        [
+          615,
+          382
+        ]
+      ],
+      "evidence": [
+        "aerial:34"
+      ],
+      "notes": "中段枝间可辨的路面片段；两个片段之间存在树冠遮挡，不能由此补连续矩形路面。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-152000-library-front-apron-visible",
+      "kind": "walkway",
+      "name": "coarse同帧：图书馆弧门前场与邻侧硬地",
+      "polygon": [
+        [
+          15.51,
+          59.205
+        ],
+        [
+          13.423,
+          68.758
+        ],
+        [
+          11.037,
+          74.211
+        ],
+        [
+          7.484,
+          75.974
+        ],
+        [
+          7.79,
+          66.454
+        ],
+        [
+          5.535,
+          62.543
+        ],
+        [
+          8.198,
+          59.11
+        ],
+        [
+          11.509,
+          59.224
+        ]
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          722,
+          566
+        ],
+        [
+          902,
+          490
+        ],
+        [
+          1015,
+          466
+        ],
+        [
+          1100,
+          495
+        ],
+        [
+          965,
+          599
+        ],
+        [
+          947,
+          690
+        ],
+        [
+          840,
+          690
+        ],
+        [
+          785,
+          630
+        ]
+      ],
+      "evidence": [
+        "aerial:152"
+      ],
+      "notes": "图书馆弧形入口台阶外的可见铺地，避开掌树花坛和前景浓密枝条；只按露出面圈选，不指全前场外边界。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-152000-library-side-junction-visible",
+      "kind": "walkway",
+      "name": "coarse同帧：图书馆弧门前场与邻侧硬地",
+      "polygon": [
+        [
+          23.834,
+          48.735
+        ],
+        [
+          23.378,
+          50.776
+        ],
+        [
+          20.522,
+          52.744
+        ],
+        [
+          16.716,
+          56.235
+        ],
+        [
+          14.735,
+          55.297
+        ],
+        [
+          16.418,
+          52.074
+        ],
+        [
+          18.277,
+          48.0
+        ]
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          421,
+          563
+        ],
+        [
+          466,
+          546
+        ],
+        [
+          538,
+          566
+        ],
+        [
+          653,
+          583
+        ],
+        [
+          665,
+          627
+        ],
+        [
+          580,
+          641
+        ],
+        [
+          473,
+          664
+        ]
+      ],
+      "evidence": [
+        "aerial:152"
+      ],
+      "notes": "停靠巴士前方与馆前场衔接的露出铺砖；不把车身/树影作为地面控制点。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-152000-library-service-lane-visible",
+      "kind": "road",
+      "name": "coarse同帧：图书馆弧门前场与邻侧硬地",
+      "polygon": [
+        [
+          45.127,
+          48.547
+        ],
+        [
+          44.994,
+          49.534
+        ],
+        [
+          38.899,
+          49.526
+        ],
+        [
+          34.717,
+          49.536
+        ],
+        [
+          31.848,
+          49.513
+        ],
+        [
+          31.551,
+          48.67
+        ],
+        [
+          35.7,
+          48.373
+        ],
+        [
+          40.306,
+          48.423
+        ]
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          226,
+          306
+        ],
+        [
+          244,
+          300
+        ],
+        [
+          291,
+          362
+        ],
+        [
+          327,
+          409
+        ],
+        [
+          353,
+          444
+        ],
+        [
+          340,
+          456
+        ],
+        [
+          297,
+          408
+        ],
+        [
+          260,
+          356
+        ]
+      ],
+      "evidence": [
+        "aerial:152"
+      ],
+      "notes": "图书馆长翼与左侧屋面之间的侧巷，只圈汽车、巴士左侧露出的窄路面；不填车辆遮挡区。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    },
+    {
+      "id": "aerial-coarse-152000-library-front-planter",
+      "kind": "garden",
+      "name": "coarse同帧：图书馆弧门前场与邻侧硬地",
+      "polygon": [
+        [
+          23.6,
+          54.553
+        ],
+        [
+          22.157,
+          56.511
+        ],
+        [
+          20.05,
+          57.197
+        ],
+        [
+          18.031,
+          59.172
+        ],
+        [
+          16.155,
+          59.655
+        ],
+        [
+          17.339,
+          56.678
+        ],
+        [
+          19.741,
+          55.03
+        ]
+      ],
+      "sourceImage": "aerial_f0003800.jpg",
+      "sourcePixels": [
+        [
+          533,
+          501
+        ],
+        [
+          585,
+          500
+        ],
+        [
+          624,
+          522
+        ],
+        [
+          685,
+          529
+        ],
+        [
+          720,
+          551
+        ],
+        [
+          652,
+          568
+        ],
+        [
+          590,
+          551
+        ]
+      ],
+      "evidence": [
+        "aerial:152"
+      ],
+      "notes": "图书馆入口左前方低矮花坛/种植岛的可见临铺地边；掌树遮挡处为近似描边。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0.35
+    },
+    {
+      "id": "aerial-coarse-082000-fieldside-lane-sunlit-patch",
+      "kind": "road",
+      "name": "coarse同帧：操场长楼外侧巷道仅标未遮挡地面",
+      "polygon": [
+        [
+          -75.166,
+          -50.363
+        ],
+        [
+          -73.017,
+          -53.227
+        ],
+        [
+          -71.187,
+          -52.048
+        ],
+        [
+          -71.101,
+          -48.345
+        ],
+        [
+          -71.194,
+          -43.078
+        ],
+        [
+          -73.587,
+          -41.941
+        ],
+        [
+          -74.593,
+          -43.451
+        ]
+      ],
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourcePixels": [
+        [
+          835,
+          284
+        ],
+        [
+          869,
+          270
+        ],
+        [
+          887,
+          284
+        ],
+        [
+          877,
+          312
+        ],
+        [
+          859,
+          354
+        ],
+        [
+          825,
+          355
+        ],
+        [
+          818,
+          339
+        ]
+      ],
+      "evidence": [
+        "aerial:82"
+      ],
+      "notes": "贴场长楼与右侧浅色楼之间的日照路面局部，能辨近侧墙脚；不越过树冠补宽。",
+      "reliability": "可见路面边界投至地面，遮挡处未补齐；坐标含估计",
+      "height": 0
+    }
+  ],
+  "unresolvedGroundFeatures": [
+    {
+      "id": "aerial-coarse-082000-fieldside-lane-shadow-patch",
+      "kind": "uncertain-ground-patch",
+      "name": "coarse同帧：操场长楼外侧巷道仅标未遮挡地面",
+      "polygon": [
+        [
+          -64.412,
+          -29.022
+        ],
+        [
+          -59.987,
+          -30.046
+        ],
+        [
+          -59.589,
+          -28.93
+        ],
+        [
+          -64.299,
+          -27.675
+        ]
+      ],
+      "sourceImage": "aerial_f0002050.jpg",
+      "sourcePixels": [
+        [
+          904,
+          519
+        ],
+        [
+          974,
+          529
+        ],
+        [
+          977,
+          544
+        ],
+        [
+          901,
+          535
+        ]
+      ],
+      "evidence": [
+        "aerial:82"
+      ],
+      "notes": "树荫下仅有这一小段灰色铺地纹理露出；更南侧暗区未确定地面边界，不画整条矩形巷道。 该片暂只作证据虚线，不作为已定位道路实体。原像素与完整投影均保留，未裁边强行贴合。",
+      "reliability": "投影与场边楼檐口包络冲突约2平方米，墙脚/抬高步道待复核",
+      "height": 0
+    }
+  ],
+  "scienceFoyerGeometry": {
+    "schemaVersion": 1,
+    "axisX": -2.519,
+    "body": {
+      "leftX": -12.769,
+      "rightX": 7.731,
+      "frontZ": 78.25,
+      "rearZ": 99.0,
+      "width": 20.5,
+      "rectangularMainPolygon": [
+        [
+          7.731,
+          99.0
+        ],
+        [
+          -12.769,
+          99.0
+        ],
+        [
+          -12.769,
+          78.25
+        ],
+        [
+          7.731,
+          78.25
+        ]
+      ]
+    },
+    "frontArc": {
+      "centerXZ": [
+        -2.519,
+        78.25
+      ],
+      "radiusX": 6.75,
+      "depthZ": 4.95,
+      "startIndex": 3,
+      "endIndex": 27,
+      "segmentCount": 24,
+      "tipXZ": [
+        -2.519,
+        73.3
+      ],
+      "shape": "short-half-ellipse",
+      "width": 13.5
+    },
+    "straightShoulders": {
+      "widthEach": 3.5,
+      "edgeIndices": [
+        2,
+        27
+      ]
+    },
+    "straightSideEdgeIndices": [
+      1,
+      28
+    ],
+    "skylight": {
+      "leftX": -6.219,
+      "rightX": 1.181,
+      "frontZ": 80.8,
+      "rearZ": 97.5
+    },
+    "frontColumns": {
+      "x": [
+        -6.769,
+        1.7309999999999999
+      ],
+      "z": 74.85,
+      "radius": 0.32,
+      "topY": 4.5
+    },
+    "mainCurtainWall": {
+      "centerX": -2.519,
+      "width": 5.2,
+      "bottomY": 3.55,
+      "topY": 12.35
+    },
+    "observatoryDisplayCenterX": -2.519,
+    "observatoryMeasuredCenterXZ": [
+      -4.15660686337707,
+      103.69229333237107
+    ],
+    "observatoryPolicyZh": "仅解释性primitive视觉轴向主路对齐；源science-observatory.json、实际点云、测量值和原z/y均保留。",
+    "sourcePolicyZh": "用户明确前厅矩形主体/两侧直肩/只有最前端短拱；138航拍与门厅全景支持，尺寸为解释性规整，不强调到旧相机误差为零。",
+    "evidence": [
+      "aerial:118",
+      "aerial:138",
+      "immersive:164",
+      "immersive:190",
+      "pano:f9e5567f855fab44",
+      "pano:46d527f0fd082167"
+    ],
+    "sourceFrame": "src/data/reconstructed-frame.json:transform.rawToCampus",
+    "sourceTransform": {
+      "scale": 18.41995882061883,
+      "rotation": [
+        [
+          -0.992714794277515,
+          0.013409325310528958,
+          0.11973941380041783
+        ],
+        [
+          -0.07043092346217145,
+          -0.870900499746988,
+          -0.4863864765397081
+        ],
+        [
+          0.09775900082763239,
+          -0.49127640848626425,
+          0.8655002416071416
+        ]
+      ],
+      "translation": [
+        -25.47296714301101,
+        54.295715444208795,
+        37.16260738902933
+      ]
+    },
+    "applyScript": "scripts/apply-science-foyer-layout.py",
+    "mainBodyAndSteppedWingsUnchanged": true
+  },
+  "scienceFacadeLayout": {
+    "schemaVersion": 1,
+    "axisX": -2.519,
+    "sourceCurtainX": [
+      -6.29,
+      -1.09
+    ],
+    "sourceOrdinaryColumnsX": [
+      18.147,
+      14.873,
+      11.391,
+      8.029,
+      4.556,
+      1.088,
+      -9.225,
+      -12.686,
+      -16.185,
+      -19.728,
+      -23.212,
+      -26.523
+    ],
+    "ordinaryWindowDisplayOffsetX": 1.1709999999999998,
+    "displayOrdinaryColumnsX": [
+      19.318,
+      16.044,
+      12.562,
+      9.2,
+      5.727,
+      2.259,
+      -8.054,
+      -11.515,
+      -15.014,
+      -18.557,
+      -22.041,
+      -25.352
+    ],
+    "sourceWallEdgeXZ": [
+      [
+        -27.387,
+        101.066
+      ],
+      [
+        22.827,
+        100.88
+      ]
+    ],
+    "sourceObservationFile": "src/data/panorama-detail-observations.json",
+    "observationPixelsAndYUnchanged": true,
+    "bayPitchMetres": 3.4705,
+    "commonDepthXZ": {
+      "frontZ": 100.88,
+      "backZ": 118.502,
+      "depth": 17.622
+    },
+    "heightBreaksX": [
+      21.05325,
+      34.93525,
+      41.87625
+    ],
+    "steppedWindows": [
+      {
+        "partId": "science-east-stepped-three-storey",
+        "columnCentersX": [
+          22.7885,
+          26.259,
+          29.7295,
+          33.2
+        ],
+        "rowCentersY": [
+          1.92,
+          5.12,
+          8.65
+        ],
+        "source": "aerial 118/124/126: four continuous bays, three aligned rows",
+        "columnCount": 4,
+        "storeys": 3
+      },
+      {
+        "partId": "science-east-two-floor-tip",
+        "columnCentersX": [
+          36.6705,
+          40.141
+        ],
+        "rowCentersY": [
+          1.92,
+          5.12
+        ],
+        "source": "aerial 118/124/126 partly occluded; two visible bays agree with visit497 archival footage",
+        "columnCount": 2,
+        "storeys": 2,
+        "qualificationZh": "树挡末端和背面未逐窗复原；只建可见两列，精确端墙与窗距为整栋节奏约束下的解释。"
+      }
+    ],
+    "policyZh": "中央幕墙与12列普通窗作为同一立面节奏共同移到主路展示轴；源窗列/像点/Y保持，修复只移动幕墙导致的相邻窗挤压。"
+  },
+  "scienceContinuityCorrection": {
+    "schemaVersion": 3,
+    "date": "2026-10-28",
+    "authorizationZh": "用户确认恒宽逐级减层与窗跨，并指出从北门看为正面的主楼/退台背侧各有一小片降低；两馆接角和正面保持。",
+    "originalFeatureOrder": [
+      "science-main",
+      "science-entry",
+      "science-rooflight-wing",
+      "fieldside-long-building",
+      "north-metal-hall",
+      "library-front-long-wing",
+      "library-curved-entrance",
+      "library-rear-return",
+      "library-inner-cross-wing",
+      "library-stair-tower",
+      "library-roof-frame-wall-1",
+      "library-roof-frame-wall-2",
+      "library-roof-frame-wall-3",
+      "library-roof-frame-beam-01",
+      "library-roof-frame-beam-02",
+      "library-roof-frame-beam-03",
+      "library-roof-frame-beam-04",
+      "library-roof-frame-beam-05",
+      "library-roof-frame-beam-06",
+      "library-roof-frame-beam-07",
+      "library-roof-frame-beam-08",
+      "library-roof-frame-beam-09",
+      "library-roof-frame-beam-10",
+      "library-roof-frame-beam-11",
+      "library-roof-frame-beam-12",
+      "library-roof-frame-beam-13",
+      "library-roof-frame-beam-14",
+      "library-roof-frame-beam-15",
+      "library-roof-frame-beam-16",
+      "library-roof-frame-beam-17",
+      "science-east-step-near",
+      "science-east-step-back",
+      "science-east-two-floor-tip",
+      "library-science-corner-link",
+      "science-east-step-back-main-continuation",
+      "science-east-step-near-main-continuation",
+      "science-entry-roof-connection"
+    ],
+    "beforeParts": {
+      "science-main": {
+        "id": "science-main",
+        "entityId": "science",
+        "name": "科学馆主楼",
+        "image": "aerial_f0002950.jpg",
+        "seconds": 118,
+        "kind": "high-wing",
+        "surface": "roof",
+        "rectify": "rectangle",
+        "observedFloors": 4,
+        "evidence": [
+          "aerial:118",
+          "aerial:126",
+          "aerial:138",
+          "aerial:164",
+          "visit:497",
+          "user:library-science-connector-c-right"
+        ],
+        "notes": "Three-storey long bar with roof observatory. The observatory and north entry are separate parts, not a tall solid block. This polygon excludes the stepped east extension and the west roof-light wing.",
+        "notesZh": "圆顶主楼为四层。先前按被门厅遮挡的正面数成三层，现由无遮挡窗列与明确标2005的独立旧片交叉纠正；向东另有三层与二层退台，分别建模。屋面包络与墙脚仍有估算。",
+        "floors": 4,
+        "polygon": [
+          [
+            22.892,
+            118.409
+          ],
+          [
+            -27.322,
+            118.595
+          ],
+          [
+            -27.387,
+            101.066
+          ],
+          [
+            22.827,
+            100.88
+          ]
+        ],
+        "height": 15.906,
+        "baseY": 0,
+        "tracedPolygon": [
+          [
+            22.892,
+            118.409
+          ],
+          [
+            -20.742,
+            118.571
+          ],
+          [
+            -27.384,
+            101.791
+          ],
+          [
+            22.076,
+            100.883
+          ]
+        ],
+        "heightFit": {
+          "trackIds": [
+            4828,
+            2739,
+            4003,
+            4007,
+            2183,
+            4010,
+            5425,
+            2737,
+            2738,
+            3047,
+            2202,
+            2205,
+            130,
+            131,
+            3447,
+            3448,
+            2226,
+            375
+          ],
+          "trackCount": 18,
+          "retainedTrackIds": [
+            4828,
+            2739,
+            4003,
+            4007,
+            2183,
+            5425,
+            3047,
+            2202,
+            2205,
+            130,
+            131,
+            3447,
+            3448,
+            2226,
+            375
+          ],
+          "heightMedianBeforeTrim": 15.905631560455895,
+          "heightMAD": 0.2903962670804745,
+          "heightP10P90": [
+            15.392340440306516,
+            16.70154328857554
+          ]
+        },
+        "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured"
+      },
+      "science-east-step-near": {
+        "id": "science-east-step-near",
+        "entityId": "science",
+        "name": "科学馆东端三层主体近段",
+        "image": "aerial_f0003150.jpg",
+        "seconds": 126,
+        "kind": "stepped-wing",
+        "rectify": "none",
+        "notesZh": "第二折台带高女儿墙，roof ROI避开竖向立面；轮廓分界是屋面层/转折语义，不预设独立墙缝。 细查后避开高主楼白墙/女儿墙与后方洞口，原窄ROI的13.179m仅3内点且混层，不作为可靠屋面高程。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "polygon": [
+          [
+            34.5,
+            106.7
+          ],
+          [
+            34.5,
+            115.0
+          ],
+          [
+            26.4,
+            115.0
+          ],
+          [
+            26.4,
+            106.7
+          ]
+        ],
+        "height": 12.376,
+        "baseY": 0,
+        "tracedPolygon": [
+          [
+            34.076,
+            106.654
+          ],
+          [
+            34.17,
+            112.139
+          ],
+          [
+            31.266,
+            115.336
+          ],
+          [
+            25.274,
+            114.687
+          ],
+          [
+            22.669,
+            109.105
+          ],
+          [
+            28.038,
+            106.713
+          ]
+        ],
+        "heightFit": {
+          "trackIds": [
+            5553,
+            7459,
+            7782,
+            7783,
+            7784,
+            9524,
+            11153
+          ],
+          "trackCount": 7,
+          "retainedTrackIds": [
+            5553,
+            7459,
+            7782,
+            7783,
+            7784,
+            9524,
+            11153
+          ],
+          "heightMedianBeforeTrim": 12.375575369378751,
+          "heightMAD": 0.03654763785657167,
+          "heightP10P90": [
+            12.313227089031036,
+            12.593380185265334
+          ]
+        },
+        "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+        "role": "primary",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "floors": 3,
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "visit:497"
+        ],
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceRoofTrace": {
+          "id": "science-east-step-middle-platform",
+          "entityId": "science",
+          "name": "科学馆东端第二折台屋面",
+          "image": "aerial_f0003150.jpg",
+          "seconds": 126,
+          "kind": "stepped-wing",
+          "fitPolygons": [
+            [
+              [
+                265,
+                213
+              ],
+              [
+                293,
+                203
+              ],
+              [
+                320,
+                215
+              ],
+              [
+                319,
+                231
+              ],
+              [
+                292,
+                229
+              ]
+            ],
+            [
+              [
+                323,
+                205
+              ],
+              [
+                350,
+                207
+              ],
+              [
+                350,
+                218
+              ],
+              [
+                329,
+                220
+              ]
+            ]
+          ],
+          "outlinePixels": [
+            [
+              237,
+              211
+            ],
+            [
+              295,
+              181
+            ],
+            [
+              354,
+              174
+            ],
+            [
+              407,
+              197
+            ],
+            [
+              379,
+              239
+            ],
+            [
+              297,
+              233
+            ]
+          ],
+          "rectify": "none",
+          "notesZh": "第二折台带高女儿墙，roof ROI避开竖向立面；轮廓分界是屋面层/转折语义，不预设独立墙缝。 细查后避开高主楼白墙/女儿墙与后方洞口，原窄ROI的13.179m仅3内点且混层，不作为可靠屋面高程。"
+        },
+        "notes": "第二折台带高女儿墙，roof ROI避开竖向立面；轮廓分界是屋面层/转折语义，不预设独立墙缝。 细查后避开高主楼白墙/女儿墙与后方洞口，原窄ROI的13.179m仅3内点且混层，不作为可靠屋面高程。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      },
+      "science-east-step-back": {
+        "id": "science-east-step-back",
+        "entityId": "science",
+        "name": "科学馆东端三层主体后段",
+        "image": "aerial_f0003450.jpg",
+        "seconds": 138,
+        "kind": "stepped-wing",
+        "rectify": "none",
+        "notesZh": "接近图书馆后返翼的科学馆端屋面，可见顶边与女儿墙；两者之间树遮处仍未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "polygon": [
+          [
+            34.5,
+            97.7
+          ],
+          [
+            34.5,
+            109.1
+          ],
+          [
+            26.4,
+            109.1
+          ],
+          [
+            26.4,
+            97.7
+          ]
+        ],
+        "height": 12.615,
+        "baseY": 0,
+        "tracedPolygon": [
+          [
+            34.581,
+            97.708
+          ],
+          [
+            34.348,
+            108.298
+          ],
+          [
+            27.249,
+            109.576
+          ],
+          [
+            26.235,
+            97.675
+          ]
+        ],
+        "heightFit": {
+          "trackIds": [
+            7465,
+            8013,
+            9768,
+            11074,
+            11217,
+            11385,
+            11537,
+            11538,
+            11566,
+            15736
+          ],
+          "trackCount": 10,
+          "retainedTrackIds": [
+            7465,
+            8013,
+            9768,
+            11074,
+            11217,
+            11385,
+            11537,
+            11538,
+            11566,
+            15736
+          ],
+          "heightMedianBeforeTrim": 12.615391950611972,
+          "heightMAD": 0.07512422667310759,
+          "heightP10P90": [
+            12.489770983169542,
+            12.689176836118861
+          ]
+        },
+        "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+        "role": "primary",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "floors": 3,
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "visit:497"
+        ],
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceRoofTrace": {
+          "id": "science-east-step-back-platform",
+          "entityId": "science",
+          "name": "科学馆东端靠后折台屋面",
+          "image": "aerial_f0003450.jpg",
+          "seconds": 138,
+          "kind": "stepped-wing",
+          "fitPolygons": [
+            [
+              [
+                692,
+                129
+              ],
+              [
+                755,
+                132
+              ],
+              [
+                751,
+                146
+              ],
+              [
+                684,
+                144
+              ]
+            ],
+            [
+              [
+                759,
+                138
+              ],
+              [
+                804,
+                141
+              ],
+              [
+                799,
+                155
+              ],
+              [
+                756,
+                150
+              ]
+            ]
+          ],
+          "outlinePixels": [
+            [
+              678,
+              120
+            ],
+            [
+              808,
+              133
+            ],
+            [
+              824,
+              174
+            ],
+            [
+              665,
+              165
+            ]
+          ],
+          "rectify": "none",
+          "notesZh": "接近图书馆后返翼的科学馆端屋面，可见顶边与女儿墙；两者之间树遮处仍未知。"
+        },
+        "notes": "接近图书馆后返翼的科学馆端屋面，可见顶边与女儿墙；两者之间树遮处仍未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      },
+      "science-east-step-back-main-continuation": {
+        "id": "science-east-step-back-main-continuation",
+        "entityId": "science",
+        "name": "科学馆三层后翼接主楼补全段",
+        "role": "primary",
+        "kind": "stepped-wing",
+        "polygon": [
+          [
+            22.84,
+            100.88
+          ],
+          [
+            26.4,
+            100.88
+          ],
+          [
+            26.4,
+            109.1
+          ],
+          [
+            22.84,
+            109.1
+          ]
+        ],
+        "height": 12.615,
+        "baseY": 0,
+        "floors": 3,
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "aerial:164",
+          "user:2026-10-26"
+        ],
+        "sourceRoofTrace": {
+          "id": "science-east-step-back-platform",
+          "entityId": "science",
+          "name": "科学馆东端靠后折台屋面",
+          "image": "aerial_f0003450.jpg",
+          "seconds": 138,
+          "kind": "stepped-wing",
+          "fitPolygons": [
+            [
+              [
+                692,
+                129
+              ],
+              [
+                755,
+                132
+              ],
+              [
+                751,
+                146
+              ],
+              [
+                684,
+                144
+              ]
+            ],
+            [
+              [
+                759,
+                138
+              ],
+              [
+                804,
+                141
+              ],
+              [
+                799,
+                155
+              ],
+              [
+                756,
+                150
+              ]
+            ]
+          ],
+          "outlinePixels": [
+            [
+              678,
+              120
+            ],
+            [
+              808,
+              133
+            ],
+            [
+              824,
+              174
+            ],
+            [
+              665,
+              165
+            ]
+          ],
+          "rectify": "none",
+          "notesZh": "接近图书馆后返翼的科学馆端屋面，可见顶边与女儿墙；两者之间树遮处仍未知。"
+        },
+        "sourcePart": "science-east-step-back",
+        "upperBodyWall": {
+          "partId": "science-main",
+          "edgeCampusXZ": [
+            [
+              22.827,
+              100.88
+            ],
+            [
+              22.892,
+              118.409
+            ]
+          ]
+        },
+        "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+        "notesZh": "四层主楼遮挡三层屋面形成可见截止线；分别按约16m/12m投同一轮廓会造成约3–4m平面假缝。本段只延续现有三层翼到已定位主楼东侧竖墙，不把它拆成邻近独立楼。保留原屋面trace和阶梯外边，北端不超出主楼前墙z100.88，南端止于已有三层近翼后角z115.336，不补满矩形外包络。接墙遮挡区为用户整体结构与可见连续立面支持的解释性补全，不代表直接可见屋面或室内通道测量。",
+        "notes": "同馆三层翼向四层主墙的遮挡延拓；原始描边保留，不生成室内。",
+        "reliability": "中：主楼墙及原三层屋面有来源定位，间带属遮挡下解释性接墙。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      },
+      "science-east-step-near-main-continuation": {
+        "id": "science-east-step-near-main-continuation",
+        "entityId": "science",
+        "name": "科学馆三层近翼接主楼补全段",
+        "role": "primary",
+        "kind": "stepped-wing",
+        "polygon": [
+          [
+            22.84,
+            109.1
+          ],
+          [
+            26.4,
+            109.1
+          ],
+          [
+            26.4,
+            115.0
+          ],
+          [
+            22.84,
+            115.0
+          ]
+        ],
+        "height": 12.376,
+        "baseY": 0,
+        "floors": 3,
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "aerial:164",
+          "user:2026-10-26"
+        ],
+        "sourceRoofTrace": {
+          "id": "science-east-step-middle-platform",
+          "entityId": "science",
+          "name": "科学馆东端第二折台屋面",
+          "image": "aerial_f0003150.jpg",
+          "seconds": 126,
+          "kind": "stepped-wing",
+          "fitPolygons": [
+            [
+              [
+                265,
+                213
+              ],
+              [
+                293,
+                203
+              ],
+              [
+                320,
+                215
+              ],
+              [
+                319,
+                231
+              ],
+              [
+                292,
+                229
+              ]
+            ],
+            [
+              [
+                323,
+                205
+              ],
+              [
+                350,
+                207
+              ],
+              [
+                350,
+                218
+              ],
+              [
+                329,
+                220
+              ]
+            ]
+          ],
+          "outlinePixels": [
+            [
+              237,
+              211
+            ],
+            [
+              295,
+              181
+            ],
+            [
+              354,
+              174
+            ],
+            [
+              407,
+              197
+            ],
+            [
+              379,
+              239
+            ],
+            [
+              297,
+              233
+            ]
+          ],
+          "rectify": "none",
+          "notesZh": "第二折台带高女儿墙，roof ROI避开竖向立面；轮廓分界是屋面层/转折语义，不预设独立墙缝。 细查后避开高主楼白墙/女儿墙与后方洞口，原窄ROI的13.179m仅3内点且混层，不作为可靠屋面高程。"
+        },
+        "sourcePart": "science-east-step-near",
+        "upperBodyWall": {
+          "partId": "science-main",
+          "edgeCampusXZ": [
+            [
+              22.827,
+              100.88
+            ],
+            [
+              22.892,
+              118.409
+            ]
+          ]
+        },
+        "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+        "notesZh": "四层主楼遮挡三层屋面形成可见截止线；分别按约16m/12m投同一轮廓会造成约3–4m平面假缝。本段只延续现有三层翼到已定位主楼东侧竖墙，不把它拆成邻近独立楼。保留原屋面trace和阶梯外边，北端不超出主楼前墙z100.88，南端止于已有三层近翼后角z115.336，不补满矩形外包络。接墙遮挡区为用户整体结构与可见连续立面支持的解释性补全，不代表直接可见屋面或室内通道测量。",
+        "notes": "同馆三层翼向四层主墙的遮挡延拓；原始描边保留，不生成室内。",
+        "reliability": "中：主楼墙及原三层屋面有来源定位，间带属遮挡下解释性接墙。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      },
+      "science-east-two-floor-tip": {
+        "id": "science-east-two-floor-tip",
+        "entityId": "science",
+        "name": "科学馆东端低退台主体",
+        "role": "primary",
+        "image": "aerial_f0003150.jpg",
+        "seconds": 126,
+        "kind": "stepped-wing",
+        "rectify": "none",
+        "notesZh": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 低屋面原可见截止线不作为建筑外界；按同馆连续退台关系延至三层back墙面，消除两种高度投同像素造成的假断缝。延拓部分有明确估计元数据。 与科学馆三层端翼共墙，属于同馆连续降层；东北角小连接分件从本低屋面拆出，外侧保留缺角，不额外叠楼。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "evidence": [
+          "aerial:126",
+          "aerial:138",
+          "visit:497"
+        ],
+        "floorEvidence": {
+          "archive": 2,
+          "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+        },
+        "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡",
+        "polygon": [
+          [
+            34.5,
+            97.7
+          ],
+          [
+            45.0,
+            97.7
+          ],
+          [
+            45.0,
+            98.4
+          ],
+          [
+            48.0,
+            98.4
+          ],
+          [
+            48.0,
+            107.7
+          ],
+          [
+            34.5,
+            107.7
+          ]
+        ],
+        "height": 7.981,
+        "baseY": 0,
+        "tracedPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            45.235,
+            107.525
+          ],
+          [
+            43.859,
+            105.942
+          ],
+          [
+            43.222,
+            101.741
+          ],
+          [
+            42.27,
+            98.564
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "heightFit": {
+          "trackIds": [
+            6278,
+            7463,
+            8425,
+            8769
+          ],
+          "trackCount": 4,
+          "retainedTrackIds": [
+            6278,
+            8425,
+            8769
+          ],
+          "heightMedianBeforeTrim": 7.955948247058615,
+          "heightMAD": 0.028369483910005044,
+          "heightP10P90": [
+            7.5913207871625215,
+            7.9854453089201956
+          ]
+        },
+        "reliability": "Approximate roof outline projected vertically; ground wall/eave offsets not measured",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "observedVisibleRoofPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            45.235,
+            107.525
+          ],
+          [
+            43.859,
+            105.942
+          ],
+          [
+            43.222,
+            101.741
+          ],
+          [
+            42.27,
+            98.564
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "occlusionContinuation": {
+          "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+          "sourceCutoffPixels": [
+            [
+              164,
+              220
+            ],
+            [
+              158,
+              233
+            ],
+            [
+              115,
+              259
+            ],
+            [
+              84,
+              282
+            ]
+          ],
+          "sourceImage": "aerial_f0003150.jpg",
+          "destinationPart": "science-east-step-back",
+          "destinationEdgeIndices": [
+            1,
+            0
+          ],
+          "sharedWallCampusXZ": [
+            [
+              34.348,
+              108.298
+            ],
+            [
+              34.581,
+              97.708
+            ]
+          ],
+          "observedVisibleAreaSquareMetres": 59.678242500000124,
+          "completedAreaSquareMetres": 152.56217349999952,
+          "addedOccludedAreaSquareMetres": 92.8839309999994,
+          "notesZh": "126秒低翼可见截止边与三层上翼檐口几乎同一图像线，分别按8m/12m投影会虚造7.7m平面缝。该线是上层墙遮挡下屋面的截止，不是低翼真实外墙。仅将该边延至已观测三层实体东侧墙面，保留原始低面trace及遮挡部分。延拓属于同馆连续退台的解释性几何，遮挡区屋面纹理/真实墙脚与室内路线均未测得。"
+        },
+        "preAssemblyPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            34.348,
+            108.298
+          ],
+          [
+            34.581,
+            97.708
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "floorCountStatusZh": "当前屋面7.981m有跨镜头真实轨迹；2023立面树挡，窗行层数不锁定。历史2005两层、用户当前候选三层记忆分别保留，不按层数抬高。",
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceRoofTrace": {
+          "id": "science-east-two-floor-tip",
+          "entityId": "science",
+          "name": "科学馆东端两层低翼可见屋面",
+          "role": "primary",
+          "image": "aerial_f0003150.jpg",
+          "seconds": 126,
+          "kind": "stepped-wing",
+          "floors": 2,
+          "fitPolygons": [
+            [
+              [
+                85,
+                214
+              ],
+              [
+                142,
+                214
+              ],
+              [
+                143,
+                234
+              ],
+              [
+                85,
+                235
+              ]
+            ]
+          ],
+          "outlinePixels": [
+            [
+              65,
+              212
+            ],
+            [
+              142,
+              211
+            ],
+            [
+              164,
+              220
+            ],
+            [
+              158,
+              233
+            ],
+            [
+              115,
+              259
+            ],
+            [
+              84,
+              282
+            ],
+            [
+              50,
+              274
+            ]
+          ],
+          "rectify": "none",
+          "notesZh": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。",
+          "evidence": [
+            "aerial:126",
+            "aerial:138",
+            "visit:497"
+          ],
+          "floorEvidence": {
+            "archive": 2,
+            "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+          },
+          "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡"
+        },
+        "notes": "126秒树下末端低屋面，选屋面实际轨迹而非后女儿墙顶/树枝；2005档案497秒可数最左两排窗，2023航拍存在相应低屋面。树挡左外角和前转角范围近似，部分点为可见屋面包络而非已测墙脚；不将三层12m覆盖此低段。内部是否可通往邻馆未知。 用户记忆仅支持C右候选三层连接楼及科学馆退台方向；主楼四层由164秒/2005档案数窗确认。室内联通为用户猜测，树挡接缝不补实墙。 低屋面原可见截止线不作为建筑外界；按同馆连续退台关系延至三层back墙面，消除两种高度投同像素造成的假断缝。延拓部分有明确估计元数据。 与科学馆三层端翼共墙，属于同馆连续降层；东北角小连接分件从本低屋面拆出，外侧保留缺角，不额外叠楼。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      },
+      "library-science-corner-link": {
+        "id": "library-science-corner-link",
+        "entityId": "science",
+        "name": "两馆后翼间小连接角部（估计）",
+        "role": "primary",
+        "image": "aerial_f0003150.jpg",
+        "seconds": 126,
+        "kind": "connector",
+        "rectify": "none",
+        "notesZh": "根据用户最新整体记忆与40/42/138屋面近邻关系，将低退台靠图书馆后翼的小块单独分件。与图书馆后翼在后缘相接，外侧x48..53、z104..107保留矩形缺角；角点/切缺尺寸为树挡下的用户拓扑支持估计，非直接测绘。该小块沿用已观测低屋面高程7.981m，不宣称室内联通，不叠加独立整栋。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "evidence": [
+          "aerial:40",
+          "aerial:42",
+          "aerial:138",
+          "user:2026-10-26"
+        ],
+        "floorEvidence": {
+          "archive": 2,
+          "currentAerial": "低屋面与三层台阶分离可见，正立面被树遮挡，不能逐排复数"
+        },
+        "confidence": "中低：低屋面高程有真实轨迹，外缘被树遮挡",
+        "polygon": [
+          [
+            48.0,
+            98.4
+          ],
+          [
+            53.06,
+            98.4
+          ],
+          [
+            53.06,
+            104.164
+          ],
+          [
+            48.0,
+            104.164
+          ]
+        ],
+        "height": 7.981,
+        "baseY": 0,
+        "tracedPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            45.235,
+            107.525
+          ],
+          [
+            43.859,
+            105.942
+          ],
+          [
+            43.222,
+            101.741
+          ],
+          [
+            42.27,
+            98.564
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "heightFit": {
+          "trackIds": [
+            6278,
+            7463,
+            8425,
+            8769
+          ],
+          "trackCount": 4,
+          "retainedTrackIds": [
+            6278,
+            8425,
+            8769
+          ],
+          "heightMedianBeforeTrim": 7.955948247058615,
+          "heightMAD": 0.028369483910005044,
+          "heightP10P90": [
+            7.5913207871625215,
+            7.9854453089201956
+          ]
+        },
+        "reliability": "低至中：小块归属/外缺角由用户文字和影像近邻支持，精确接墙截面被树挡。",
+        "sourceModelFrame": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+        "observedVisibleRoofPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            45.235,
+            107.525
+          ],
+          [
+            43.859,
+            105.942
+          ],
+          [
+            43.222,
+            101.741
+          ],
+          [
+            42.27,
+            98.564
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "occlusionContinuation": {
+          "classification": "interpreted_roof_continuation_to_observed_upper_body_wall",
+          "sourceCutoffPixels": [
+            [
+              164,
+              220
+            ],
+            [
+              158,
+              233
+            ],
+            [
+              115,
+              259
+            ],
+            [
+              84,
+              282
+            ]
+          ],
+          "sourceImage": "aerial_f0003150.jpg",
+          "destinationPart": "science-east-step-back",
+          "destinationEdgeIndices": [
+            1,
+            0
+          ],
+          "sharedWallCampusXZ": [
+            [
+              34.348,
+              108.298
+            ],
+            [
+              34.581,
+              97.708
+            ]
+          ],
+          "observedVisibleAreaSquareMetres": 59.678242500000124,
+          "completedAreaSquareMetres": 152.56217349999952,
+          "addedOccludedAreaSquareMetres": 92.8839309999994,
+          "notesZh": "126秒低翼可见截止边与三层上翼檐口几乎同一图像线，分别按8m/12m投影会虚造7.7m平面缝。该线是上层墙遮挡下屋面的截止，不是低翼真实外墙。仅将该边延至已观测三层实体东侧墙面，保留原始低面trace及遮挡部分。延拓属于同馆连续退台的解释性几何，遮挡区屋面纹理/真实墙脚与室内路线均未测得。"
+        },
+        "preAssemblyPolygon": [
+          [
+            53.06,
+            104.164
+          ],
+          [
+            47.997,
+            107.546
+          ],
+          [
+            34.348,
+            108.298
+          ],
+          [
+            34.581,
+            97.708
+          ],
+          [
+            45.342,
+            97.919
+          ]
+        ],
+        "floorCountStatusZh": "当前屋面7.981m有跨镜头真实轨迹；2023立面树挡，窗行层数不锁定。历史2005两层、用户当前候选三层记忆分别保留，不按层数抬高。",
+        "assemblyMethod": "split existing observed low-roof continuation into main wing and notched corner link",
+        "buildingAssembly": "science-continuous-east-stepped-wing",
+        "sourceRoofTrace": null,
+        "notes": "根据用户最新整体记忆与40/42/138屋面近邻关系，将低退台靠图书馆后翼的小块单独分件。与图书馆后翼在后缘相接，外侧x48..53、z104..107保留矩形缺角；角点/切缺尺寸为树挡下的用户拓扑支持估计，非直接测绘。该小块沿用已观测低屋面高程7.981m，不宣称室内联通，不叠加独立整栋。 此为科学馆完整端翼的分层构件，与主楼同栋，不另作邻近独立建筑。",
+        "reviewedFeatureSource": "reference/spatial-layout/library-science-review/geometry-parts.json",
+        "regularizationSource": "src/data/structure-regularization.json",
+        "regularizationPolicyZh": "用户方正先验：墙边平行/直角，保持分翼、退台和露天前场；原影像轮廓保留，不当作新的相机标定。"
+      }
+    },
+    "beforeFacade": null,
+    "afterPartDigests": {
+      "science-main": "9ee6552baa4b2a7b8b0903122d5ac2f35fbf8f1f8fdc2a6706605af65d6ea2d4",
+      "science-east-stepped-three-storey": "a0fd99c85e703f49e4003b33854112e875c1defc223d587d62ef58ed71c299b0",
+      "science-east-two-floor-tip": "8f33a6b201a171f02ac66a4f36b1b07af4c4ea02df80a3d8fd8987c0cbf0e891",
+      "library-science-corner-link": "10c1ed8ba023b3437dc207da9b076d704c80c52677066a5c5a73de40a4756848"
+    },
+    "afterFacadeDigest": "2d91c487f967ceeb12a68a899b80aa73111d38952f1659bf7d51868389e39152",
+    "actualScansAndSourceObservationsUnchanged": true,
+    "script": "scripts/apply-science-continuity.py"
+  }
+}

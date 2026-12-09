@@ -1,0 +1,809 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-26",
+  "scope": "用户提供本地航拍用于当前几何重建；不再限定2017年。季节与氛围以沉浸式视频为主。",
+  "sources": [
+    {
+      "id": "video-aerial-layout",
+      "file": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+      "durationSeconds": 194.154667,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 25,
+      "capturedAt": null,
+      "note": "2023来自文件标题，未独立校验实际拍摄日期。"
+    },
+    {
+      "id": "video-running-aerial",
+      "file": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+      "durationSeconds": 515.499625,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 24,
+      "capturedAt": null,
+      "note": "用于运动场和相邻楼群几何交叉检查，不覆盖主参考季节。"
+    }
+  ],
+  "coordinateReference": {
+    "pixelImage": "public/references/osm-wayback-2017-overview.jpg",
+    "size": [
+      768,
+      768
+    ],
+    "pixelAxes": "x向东，y向南",
+    "baseCaptureDate": "2016-01-26",
+    "estimatedMetersPerPixel": 0.9586165215886894,
+    "qualification": "该比例来自既有底图，屋顶透视与侧视存在误差；视频人工识别不是地面测绘。"
+  },
+  "buildingProfiles": [
+    {
+      "featureIds": [
+        "dorm-male",
+        "dorm-female"
+      ],
+      "name": "北门两侧公寓",
+      "mainFloors": 4,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        14,
+        15
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "浅白",
+        "浅米色"
+      ],
+      "roof": "平屋顶、深色窄檐口/通气带",
+      "details": [
+        "重复浅框窗",
+        "外挂机",
+        "北门外东侧斜屋顶派出所另算校外建筑"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 30,
+          "timestamp": "00:30",
+          "visibleFeature": "两侧公寓可数四排主要窗",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-030.jpg"
+        }
+      ],
+      "namingNote": "男女公寓名与左右对应沿用2023考点图，视频未直接读取楼名。"
+    },
+    {
+      "featureIds": [
+        "lizhi"
+      ],
+      "name": "励志楼",
+      "mainFloors": 4,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        14,
+        16
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "浅暖米色"
+      ],
+      "corridorColors": [
+        "青绿色"
+      ],
+      "roof": "U形主楼三翼平顶",
+      "details": [
+        "院内每层敞开走廊",
+        "青绿色栏杆与楼梯/雨棚",
+        "第四侧较细、较低的桥连边；准确标高未量"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 60,
+          "timestamp": "01:00",
+          "visibleFeature": "四层走廊与U形主要楼翼",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-060.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 74,
+          "timestamp": "01:14",
+          "visibleFeature": "桥连与高楼翼形成明显不同厚度",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-074.jpg"
+        },
+        {
+          "sourceId": "video-running-aerial",
+          "videoFile": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+          "timestampSeconds": 500,
+          "timestamp": "08:20",
+          "visibleFeature": "操场边U院交叉观察",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/running-aerial-500.jpg"
+        }
+      ]
+    },
+    {
+      "featureIds": [
+        "boxue"
+      ],
+      "name": "博学楼",
+      "mainFloors": 4,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        14,
+        16
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "浅米色"
+      ],
+      "corridorColors": [
+        "青绿色"
+      ],
+      "roof": "U形主楼三翼平顶",
+      "details": [
+        "四层敞开外廊",
+        "窄桥连边",
+        "屋顶管线与空调"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 50,
+          "timestamp": "00:50",
+          "visibleFeature": "四层主楼与院内绿色走廊",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-050.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 52,
+          "timestamp": "00:52",
+          "visibleFeature": "U形主翼和窄连接边",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-052.jpg"
+        }
+      ]
+    },
+    {
+      "featureIds": [
+        "shiben",
+        "chaoyue"
+      ],
+      "name": "师本楼、超越楼",
+      "mainFloors": 4,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        14,
+        16
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "灰褐",
+        "暖棕"
+      ],
+      "roof": "暗灰色平屋顶",
+      "details": [
+        "四排主要浅色窗框",
+        "外挂机",
+        "落叶藤蔓；暖季叶片依据主参考补充"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 170,
+          "timestamp": "02:50",
+          "visibleFeature": "两侧旧楼均可数四排主要窗",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/crop-old-four-floor.jpg"
+        }
+      ]
+    },
+    {
+      "featureIds": [
+        "lab"
+      ],
+      "name": "操场东侧长楼主体",
+      "mainFloors": 2,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        7.5,
+        9
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "奶油白",
+        "浅粉色竖柱"
+      ],
+      "roof": "分段低平屋顶",
+      "details": [
+        "中央两层高的主席台/舞台空洞",
+        "绿色栏杆",
+        "红色底台",
+        "局部接头和端部可能不同层数，勿统一推断全部附属体"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 110,
+          "timestamp": "01:50",
+          "visibleFeature": "两层主体与中央高开口",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/crop-stadium-east.jpg"
+        },
+        {
+          "sourceId": "video-running-aerial",
+          "videoFile": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+          "timestampSeconds": 180,
+          "timestamp": "03:00",
+          "visibleFeature": "中央台口、长立面两层交叉确认",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/running-aerial-180.jpg"
+        }
+      ]
+    },
+    {
+      "featureIds": [
+        "science"
+      ],
+      "name": "科学馆",
+      "mainFloors": 3,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        11,
+        13
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "米白瓷砖"
+      ],
+      "roof": "横楼平顶、天文圆顶短鼓座",
+      "details": [
+        "中央竖向蓝玻璃窗",
+        "北向突出的低入口亭",
+        "入口矩形深色顶与弧形前檐/双柱",
+        "不能将低入口亭做成三层同高"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 120,
+          "timestamp": "02:00",
+          "visibleFeature": "三层后横楼与低前亭同画面",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-120.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 130,
+          "timestamp": "02:10",
+          "visibleFeature": "观察圆顶和屋顶体量",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-130.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 160,
+          "timestamp": "02:40",
+          "visibleFeature": "三层窗列与门厅",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-160.jpg"
+        }
+      ]
+    },
+    {
+      "featureIds": [
+        "laboratory-annex"
+      ],
+      "name": "实验楼附属体量（蓝顶位置）",
+      "mainFloors": null,
+      "floorConfidence": "not-applicable",
+      "heightEstimateMeters": null,
+      "heightIsEstimate": true,
+      "wallColors": [
+        "浅白"
+      ],
+      "roof": "浅蓝/青灰色大跨屋顶；邻接另一屋面有多座绿色三角玻璃天窗",
+      "details": [
+        "高大厅与多天窗屋面分成不同体量",
+        "本轮视频不足以独立确认房间用途及各段层数"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 120,
+          "timestamp": "02:00",
+          "visibleFeature": "大跨蓝顶和后方三角玻璃天窗",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-120.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 130,
+          "timestamp": "02:10",
+          "visibleFeature": "不同高度及屋面材料",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-130.jpg"
+        }
+      ],
+      "namingNote": "用途名称来自此前校友记忆与示意，未由航拍招牌确认。"
+    },
+    {
+      "featureIds": [
+        "library"
+      ],
+      "name": "图书馆",
+      "mainFloors": 3,
+      "floorConfidence": "high",
+      "heightEstimateMeters": [
+        11,
+        14.3
+      ],
+      "heightIsEstimate": true,
+      "wallColors": [
+        "白色小瓷砖",
+        "深蓝玻璃",
+        "深色台阶"
+      ],
+      "roof": "平顶女儿墙、窄楼梯间高起",
+      "details": [
+        "三层直线长翼接弧形正面",
+        "金色竖排图书馆馆名",
+        "正看弧面时蓝玻璃在右半面",
+        "整栋楼朝向不随玻璃侧互换再旋转"
+      ],
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 145,
+          "timestamp": "02:25",
+          "visibleFeature": "弧形正面、玻璃与馆名",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-145.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 150,
+          "timestamp": "02:30",
+          "visibleFeature": "三层长翼、楼梯间与弧端",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-150.jpg"
+        }
+      ],
+      "frontDirection": "west",
+      "rearWingDirection": "east",
+      "recommendedRotationRadians": -1.5707963267948966
+    }
+  ],
+  "observations": [
+    {
+      "id": "aerial-library-location",
+      "featureIds": [
+        "library",
+        "science",
+        "main-axis"
+      ],
+      "observed": "图书馆在中轴东侧，科学馆在南端。曲面入口向中轴、长翼向公园方向延伸。",
+      "inference": "图书馆正面朝西，后翼向东，与校友左右位置更正相符。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 40,
+          "timestamp": "00:40",
+          "visibleFeature": "中轴与东侧图书馆同画面",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-040.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 44,
+          "timestamp": "00:44",
+          "visibleFeature": "南端楼群位置关系",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-044.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 120,
+          "timestamp": "02:00",
+          "visibleFeature": "科学馆、图书馆、蓝顶大厅同画面",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-120.jpg"
+        }
+      ],
+      "recommendedCorrection": "保留-PI/2朝向；扩展完整长翼，不将蓝顶大厅恢复叫图书馆。"
+    },
+    {
+      "id": "aerial-library-facade",
+      "featureIds": [
+        "library"
+      ],
+      "observed": "弧端左侧白墙与窄高楼梯间、右侧蓝玻璃、金色竖排馆名、深色多级台阶；三层长翼接在弧端后。",
+      "inference": "需要连续长翼和两侧不对称的弧形立面。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 145,
+          "timestamp": "02:25",
+          "visibleFeature": "可读馆名和玻璃侧",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-145.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 150,
+          "timestamp": "02:30",
+          "visibleFeature": "长翼与三层层数",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-150.jpg"
+        }
+      ],
+      "recommendedCorrection": "使用完整长翼，交换左右立面时不整体旋转、不镜像馆名。"
+    },
+    {
+      "id": "aerial-courtyard-form",
+      "featureIds": [
+        "lizhi",
+        "boxue"
+      ],
+      "observed": "四层U形主要楼翼、青绿色栏杆的敞开走廊、较细较低的桥连第四边。",
+      "inference": "满高四边实墙环会遮掉可见院落结构。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 50,
+          "timestamp": "00:50",
+          "visibleFeature": "东U院",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-050.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 74,
+          "timestamp": "01:14",
+          "visibleFeature": "西U院桥连",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-074.jpg"
+        }
+      ],
+      "recommendedCorrection": "四层且外廊通透，桥连单独建低薄体量。"
+    },
+    {
+      "id": "aerial-track-eight-lanes",
+      "featureIds": [
+        "athletics"
+      ],
+      "observed": "跑操终点线能够读到连续道次编号1–8；长边为直道，两端弯道。",
+      "inference": "八道标准体育场形状；画面不能单独确定400米全长。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-running-aerial",
+          "videoFile": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+          "timestampSeconds": 180,
+          "timestamp": "03:00",
+          "visibleFeature": "终点线道次1至8",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/crop-track-lanes.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 90,
+          "timestamp": "01:30",
+          "visibleFeature": "整个跑道与直道",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-090.jpg"
+        }
+      ],
+      "recommendedCorrection": "采用八道两直段半圆端形状，弃用纯椭圆；长度仍估算。"
+    },
+    {
+      "id": "aerial-infield-zones",
+      "featureIds": [
+        "athletics",
+        "field"
+      ],
+      "observed": "中心绿色足球矩形有白色中圈、禁区与球门；端部另有绿色/红色多块球场及篮球架。",
+      "inference": "足球草皮不占满整个跑道内圈。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 90,
+          "timestamp": "01:30",
+          "visibleFeature": "内圈功能分区",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-090.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 100,
+          "timestamp": "01:40",
+          "visibleFeature": "端部场地与球架",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-100.jpg"
+        },
+        {
+          "sourceId": "video-running-aerial",
+          "videoFile": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+          "timestampSeconds": 180,
+          "timestamp": "03:00",
+          "visibleFeature": "跑操与中央足球场",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/running-aerial-180.jpg"
+        }
+      ],
+      "recommendedCorrection": "端部保留独立球场区，划线和设施按可见帧补足；不凭此锁定单块数量与尺寸。"
+    },
+    {
+      "id": "aerial-low-lab-stage",
+      "featureIds": [
+        "lab"
+      ],
+      "observed": "操场东侧长楼主体两层，奶油墙配粉色竖柱，中间有高敞开舞台/主席台。",
+      "inference": "旧16米整条实体挤出过高。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 110,
+          "timestamp": "01:50",
+          "visibleFeature": "主体与舞台",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-110.jpg"
+        },
+        {
+          "sourceId": "video-running-aerial",
+          "videoFile": "reference/video/【航拍】邯郸一中丛台校区（致远中学）某次跑操实拍   看简介.mp4",
+          "timestampSeconds": 180,
+          "timestamp": "03:00",
+          "visibleFeature": "台口及两层长立面",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/running-aerial-180.jpg"
+        }
+      ],
+      "recommendedCorrection": "降低主体至约7.5–9米估算值，留中央开口；端部另核。"
+    },
+    {
+      "id": "aerial-science-low-entry",
+      "featureIds": [
+        "science",
+        "science-dome",
+        "laboratory-annex"
+      ],
+      "observed": "三层后横楼、中央天文圆顶与低入口亭；西侧另有蓝顶大厅及绿色三角玻璃天窗。",
+      "inference": "必须拆分三层主楼、低入口亭、高大厅和天窗屋顶。",
+      "inferenceConfidence": "high",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 120,
+          "timestamp": "02:00",
+          "visibleFeature": "所有南端体量同画面",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-120.jpg"
+        },
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 160,
+          "timestamp": "02:40",
+          "visibleFeature": "门厅与后楼差高",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-160.jpg"
+        }
+      ],
+      "recommendedCorrection": "主楼约11–13米估算，入口单独低体量；蓝顶附属部分不套同一层数。"
+    },
+    {
+      "id": "aerial-science-dome-anchor-correction",
+      "featureIds": [
+        "science",
+        "science-dome"
+      ],
+      "observed": "航拍02:00显示天文圆顶在南侧三层横楼屋顶；旧[495,387]落在北端低弧形门厅。底图南横楼圆形鼓座约[502,406]。",
+      "inference": "旧science-dome将门亭当作圆顶；用其安放整栋馆会导致主楼向北漂。",
+      "inferenceConfidence": "high-for-misidentification-medium-for-pixel-center",
+      "evidence": [
+        {
+          "sourceId": "video-aerial-layout",
+          "videoFile": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+          "timestampSeconds": 120,
+          "timestamp": "02:00",
+          "visibleFeature": "前低门亭、后三层横楼和天文圆顶分离可见",
+          "confidence": "high",
+          "artifact": "artifacts/video-aerial/birdview-2023-120.jpg"
+        },
+        {
+          "sourceId": "esri-wayback-2017",
+          "visibleFeature": "南横楼屋顶圆形鼓座与旧门亭的像素关系",
+          "confidence": "medium",
+          "artifact": "artifacts/video-aerial/satellite-dome-candidates.jpg"
+        }
+      ],
+      "recommendedCorrection": "science主楼落南横楼；圆顶约[502,406]、北门亭弧檐约[499,385]，不再用旧[495,387]作为圆顶。",
+      "qualification": "像素是屋顶投影且分辨率有限，约±4–5px；不是地面精确锚点，也不能借此宣称整馆尺寸实测。"
+    }
+  ],
+  "placementRecommendations": [
+    {
+      "featureId": "library",
+      "sourceIds": [
+        "video-aerial-layout",
+        "alumni-memory-2017"
+      ],
+      "frontDirection": "west",
+      "rearWingDirection": "east",
+      "rotationRadians": -1.5707963267948966,
+      "envelopePixels": [
+        [
+          525,
+          357
+        ],
+        [
+          582,
+          364
+        ],
+        [
+          578,
+          395
+        ],
+        [
+          521,
+          388
+        ]
+      ],
+      "centerPixels": [
+        551.5,
+        376
+      ],
+      "approximateLocalCenterMeters": [
+        103.3,
+        33.5
+      ],
+      "approximateEnvelopeMeters": [
+        55,
+        30
+      ],
+      "isMeasured": false,
+      "confidence": "medium",
+      "reason": "弧面西端约固定在中轴东侧前场边，完整长翼向东展开。该四边形是摆放包络，不是实心建筑足迹。",
+      "qualification": "尺寸和具体落点由航拍比例与既有底图人工估算；不应称卫星自动提取或SfM米制测量。"
+    },
+    {
+      "featureId": "science-dome",
+      "sourceIds": [
+        "video-aerial-layout",
+        "esri-wayback-2017"
+      ],
+      "previousIncorrectPointPixels": [
+        495,
+        387
+      ],
+      "recommendedRoofProjectedPointPixels": [
+        502,
+        406
+      ],
+      "uncertaintyPixels": 5,
+      "porticoFrontArcApproximatePixels": [
+        499,
+        385
+      ],
+      "southMainBlockApproximateRoofBoundsPixels": [
+        [
+          442,
+          399
+        ],
+        [
+          544,
+          423
+        ]
+      ],
+      "isMeasured": false,
+      "confidence": "medium",
+      "reason": "旧位置对应低门厅。圆顶属于南三层横楼，避免完整科学馆被北移。",
+      "qualification": "圆顶与鼓座在侧视影像中有高度投影偏移；包络和点位均为人工图像估算。"
+    }
+  ],
+  "sfm": {
+    "video": "reference/video/鸟瞰邯郸市第一中学（2023年）航拍.mp4",
+    "shotRangeSeconds": [
+      145,
+      154.9
+    ],
+    "keyframes": 100,
+    "imageSize": [
+      960,
+      540
+    ],
+    "method": "CPU SIFT, shared SIMPLE_RADIAL self calibration, sequential matching, incremental mapping",
+    "threads": 4,
+    "mask": "watermark x0:300,y0:70 and lower pavement y420:540 excluded; approximate manual ROIs, not segmentation",
+    "absoluteScaleKnown": false,
+    "coordinateSystem": "COLMAP arbitrary world frame and scale; not georeferenced, not metric",
+    "models": [
+      {
+        "id": 0,
+        "registeredImages": 2,
+        "points3D": 992,
+        "meanReprojectionErrorPixels": 0.124229896695564
+      },
+      {
+        "id": 1,
+        "registeredImages": 100,
+        "points3D": 7076,
+        "meanReprojectionErrorPixels": 0.41976063339966735
+      }
+    ],
+    "status": "partial_uncalibrated_sparse_reconstruction",
+    "selectedModel": 1,
+    "registeredKeyframes": 100,
+    "registeredFraction": 1.0,
+    "points3D": 7076,
+    "meanTrackLength": 26.970180893159977,
+    "reprojectionPixelsMean": 0.4197606333996656,
+    "reprojectionPixelsMedian": 0.29454568873947895,
+    "reprojectionPixelsP95": 1.186477143767709,
+    "elapsedSeconds": 45.71850848197937,
+    "sourceId": "video-aerial-layout",
+    "reproductionScript": "scripts/reconstruct-video-sfm.py",
+    "originalRunScript": "artifacts/video-aerial/sfm/run_sfm.py",
+    "log": "artifacts/video-aerial/sfm/run.log",
+    "ply": "artifacts/video-aerial/sfm/sparse.ply",
+    "cameras": "artifacts/video-aerial/sfm/cameras.json",
+    "preview": "artifacts/video-aerial/sfm/preview.png",
+    "keyframesManifest": "artifacts/video-aerial/sfm/keyframes.json",
+    "georeferenced": false,
+    "metricRegistrationAttempt": "未拟合：视频与2016卫星图之间不足4个以上可靠、同名且无遮挡的屋顶角点；不硬做相似变换。",
+    "limitations": [
+      "自标定、单条短弧镜头，点云只覆盖可见部分",
+      "低重投影误差只量化内部特征一致性，不能证明整体尺寸正确",
+      "不得把任意尺度坐标当成米或校园局部坐标",
+      "55×30米图书馆包络是航拍/底图比例估算，不来自SfM米制量测"
+    ]
+  },
+  "contactSheets": [
+    "artifacts/video-aerial/birdview-2023-contact-labeled.jpg",
+    "artifacts/video-aerial/running-aerial-contact-labeled.jpg",
+    "artifacts/video-aerial/library-contact.jpg"
+  ],
+  "notes": [
+    "未修改任何src或map-layout JSON；位置建议供实现者审核采用。",
+    "楼名主要交叉使用2023考点示意图，视频直接识别馆名仅对图书馆可靠。",
+    "普通楼层和低桥的高度均由层数估算，未做摄影测量定标。"
+  ]
+}

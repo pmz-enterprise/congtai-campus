@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>局部实景重建 · 重返一中</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./src/detail-viewer.css" />
+</head>
+<body>
+  <main class="detail-app">
+    <aside class="detail-sidebar">
+      <a class="home" href="./structure.html">重返一中 ／ 全校结构 ↗</a>
+      <p class="kicker">视频多视图 · 局部实景</p>
+      <h1>局部实景重建</h1>
+      <p class="intro">从局部重建的实际表面出发，<br />与原帧和全景共同核对。</p>
+      <label class="field" for="detail-dataset">查看区域</label>
+      <select id="detail-dataset"></select>
+      <p class="frame" id="detail-frame"></p>
+      <div class="representations" aria-label="重建表示">
+        <button id="detail-mesh" aria-pressed="true">实际表面</button>
+        <button id="detail-points" aria-pressed="false">实际点云</button>
+      </div>
+      <label class="check"><input id="detail-context" type="checkbox" />叠加结构模型核对</label>
+      <label class="check" id="detail-candidate-control" hidden><input id="detail-candidate" type="checkbox" />查看轮廓约束的圆棚候选</label>
+      <div id="detail-panorama-controls" hidden>
+        <button id="detail-pose" class="pose">进入全景拍摄点</button>
+        <label class="field" for="detail-mix">表面与全景对照</label>
+        <input id="detail-mix" type="range" min="0" max="1" step="0.01" value="1" />
+        <p class="range-caption"><span>原全景</span><span>实际表面</span></p>
+      </div>
+      <button id="detail-source-camera" class="pose" hidden>从原视频拍摄点查看</button>
+      <div class="actions"><button id="detail-reset">回到整体</button><a id="detail-download" download>下载实际表面 ↓</a></div>
+      <a class="project-download" href="./models/handan-no1-congtai-detailed.blend" download>下载局部实景 Blender 工程 ↓</a>
+      <p class="detail-stats" id="detail-stats"></p>
+      <details open><summary>这一处的依据</summary><div id="detail-evidence"></div></details>
+      <details><summary>仍然看不清的部分</summary><div id="detail-limits"></div></details>
+      <p class="footer">缺口保留为未观测。表面颜色来自原视频，拍摄季节可能与目标季节不同。</p>
+    </aside>
+    <section class="detail-stage" id="detail-viewport" aria-label="局部实景三维重建，可旋转缩放">
+      <div class="view-heading"><span id="detail-title"></span><span id="detail-status">正在加载…</span></div>
+      <p class="detail-error" id="detail-error" hidden></p>
+      <p class="gesture">拖动旋转 · 滚轮缩放 · 右键平移</p>
+    </section>
+  </main>
+  <script type="module" src="./src/detail-viewer.js"></script>
+</body>
+</html>

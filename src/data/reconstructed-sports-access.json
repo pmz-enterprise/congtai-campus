@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceObservations": "reference/spatial-layout/sports-access-review/observations.json",
+  "sourceCameras": "reference/spatial-layout/sports-access-review/source-cameras.json",
+  "features": [
+    {
+      "id": "sports-lab-east-continuous-access",
+      "name": "场边长楼东侧通行巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          -29.022
+        ],
+        [
+          -64.95,
+          36.176
+        ],
+        [
+          -60.95,
+          36.176
+        ],
+        [
+          -60.95,
+          -29.022
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "aerial:88",
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c"
+      ],
+      "sourceControlIds": [
+        "lane-north-west",
+        "lane-north-east-visible",
+        "lane-west-90-0",
+        "lane-west-90-1",
+        "lane-west-90-2",
+        "lane-west-90-3",
+        "lane-west-90-4",
+        "lane-west-90-5"
+      ],
+      "notesZh": "同一排长楼与低廊之间连续沥青巷。82/90原像点和独立88复核保留；按用户方正/直路要求，以真实墙点x模态和北口可见约4.4m宽度规整成4m平行直带。阴影/测量散差不做波浪路缘，树遮/桥下由全景连续性解释；须同时收回旧错误楼体东界。",
+      "reliability": "多源证明连续通行，位置依注册相机与可见地面控制；阴影/檐遮边界和近地平面含估计",
+      "widthEstimate": 4.0,
+      "widthPolicyZh": "北口实露宽约4.4m，结合全景车辆/步行带取4m方正规整街带；隐藏路缘不是精测。",
+      "requiresBuildingReview": true
+    },
+    {
+      "id": "sports-fieldside-visible-paving-strip",
+      "name": "场边长楼临跑道步行带",
+      "kind": "walkway",
+      "seconds": 108,
+      "sourcePixels": [
+        [
+          20,
+          359
+        ],
+        [
+          250,
+          362
+        ],
+        [
+          490,
+          365
+        ],
+        [
+          700,
+          361
+        ],
+        [
+          950,
+          359
+        ],
+        [
+          1120,
+          356
+        ],
+        [
+          1120,
+          370
+        ],
+        [
+          950,
+          372
+        ],
+        [
+          700,
+          375
+        ],
+        [
+          490,
+          377
+        ],
+        [
+          250,
+          374
+        ],
+        [
+          20,
+          372
+        ]
+      ],
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "pano:05f1d996e63ae5bc",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "notesZh": "只取外墙/看台前与红跑道之间实际可见的浅色砖步行内带；未把看台上层平台投Y0，也未把整个跑道当车路。",
+      "reliability": "108秒可见近地铺装，110秒与足球场全景同一外墙脚位置复核；局部台阶/地面高差仍含估计",
+      "sourceImage": "aerial_f0002700.jpg",
+      "polygon": [
+        [
+          -73.923,
+          -1.535
+        ],
+        [
+          -74.414,
+          16.712
+        ],
+        [
+          -74.912,
+          35.919
+        ],
+        [
+          -74.442,
+          52.884
+        ],
+        [
+          -74.257,
+          73.424
+        ],
+        [
+          -73.899,
+          87.641
+        ],
+        [
+          -75.833,
+          86.843
+        ],
+        [
+          -76.037,
+          72.936
+        ],
+        [
+          -76.339,
+          52.747
+        ],
+        [
+          -76.517,
+          36.072
+        ],
+        [
+          -76.023,
+          17.169
+        ],
+        [
+          -75.665,
+          -0.731
+        ]
+      ],
+      "surfaceY": 0.07,
+      "groundY": 0,
+      "groundHeightSensitivity": {
+        "-0.25": [
+          [
+            -73.577,
+            -1.779
+          ],
+          [
+            -74.071,
+            16.562
+          ],
+          [
+            -74.571,
+            35.868
+          ],
+          [
+            -74.099,
+            52.921
+          ],
+          [
+            -73.913,
+            73.568
+          ],
+          [
+            -73.553,
+            87.858
+          ],
+          [
+            -75.498,
+            87.055
+          ],
+          [
+            -75.703,
+            73.077
+          ],
+          [
+            -76.006,
+            52.783
+          ],
+          [
+            -76.185,
+            36.022
+          ],
+          [
+            -75.688,
+            17.021
+          ],
+          [
+            -75.328,
+            -0.971
+          ]
+        ],
+        "0.25": [
+          [
+            -74.269,
+            -1.291
+          ],
+          [
+            -74.757,
+            16.862
+          ],
+          [
+            -75.252,
+            35.969
+          ],
+          [
+            -74.785,
+            52.847
+          ],
+          [
+            -74.601,
+            73.281
+          ],
+          [
+            -74.245,
+            87.424
+          ],
+          [
+            -76.169,
+            86.63
+          ],
+          [
+            -76.372,
+            72.795
+          ],
+          [
+            -76.672,
+            52.71
+          ],
+          [
+            -76.85,
+            36.121
+          ],
+          [
+            -76.357,
+            17.316
+          ],
+          [
+            -76.002,
+            -0.491
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sports-north-gate-visible-approach",
+      "name": "操场北端围网入口可见前场",
+      "kind": "road",
+      "seconds": 82,
+      "sourcePixels": [
+        [
+          835,
+          284
+        ],
+        [
+          869,
+          270
+        ],
+        [
+          887,
+          284
+        ],
+        [
+          877,
+          312
+        ],
+        [
+          859,
+          354
+        ],
+        [
+          825,
+          355
+        ],
+        [
+          818,
+          339
+        ]
+      ],
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "aerial:80",
+        "immersive:535",
+        "immersive:540",
+        "immersive:550"
+      ],
+      "notesZh": "北端围网入口旁实露硬地，535–560秒地面路线证明这个北端入口；它不是46dc全景的穿楼通道。旧82同片控制保留并替换，不重复叠面。",
+      "reliability": "可见地面片段；连向餐厅岔口的树遮段由独立路网负责，不强补此处完整边界",
+      "sourceImage": "aerial_f0002050.jpg",
+      "polygon": [
+        [
+          -75.166,
+          -50.363
+        ],
+        [
+          -73.017,
+          -53.227
+        ],
+        [
+          -71.187,
+          -52.048
+        ],
+        [
+          -71.101,
+          -48.345
+        ],
+        [
+          -71.194,
+          -43.078
+        ],
+        [
+          -73.587,
+          -41.941
+        ],
+        [
+          -74.593,
+          -43.451
+        ]
+      ],
+      "surfaceY": 0.07,
+      "groundY": 0,
+      "groundHeightSensitivity": {
+        "-0.25": [
+          [
+            -75.215,
+            -50.654
+          ],
+          [
+            -73.056,
+            -53.531
+          ],
+          [
+            -71.218,
+            -52.347
+          ],
+          [
+            -71.131,
+            -48.627
+          ],
+          [
+            -71.225,
+            -43.337
+          ],
+          [
+            -73.629,
+            -42.194
+          ],
+          [
+            -74.64,
+            -43.711
+          ]
+        ],
+        "0.25": [
+          [
+            -75.117,
+            -50.072
+          ],
+          [
+            -72.978,
+            -52.922
+          ],
+          [
+            -71.156,
+            -51.749
+          ],
+          [
+            -71.07,
+            -48.063
+          ],
+          [
+            -71.163,
+            -42.819
+          ],
+          [
+            -73.546,
+            -41.687
+          ],
+          [
+            -74.547,
+            -43.19
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sports-lab-east-passage-approach",
+      "name": "场边东巷至看台南侧通道的连接",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          36.17610641000734
+        ],
+        [
+          -60.95,
+          36.17610641000734
+        ],
+        [
+          -60.95,
+          57.26218577177423
+        ],
+        [
+          -64.95,
+          57.26218577177423
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c",
+        "pano:46dc8f20348b6ac3",
+        "user:2026-10-27:lab-passage-south-of-grandstand"
+      ],
+      "notesZh": "从实见窄巷端点直线延到用户确认的看台南邻穿楼通道，树/屋檐遮挡下连续路面由两侧全景和同一lab墙证明；与北段共享4m平行边，属于明确解释段，不称全段路缘实测。",
+      "reliability": "连续通行关系明确，遮挡段边界含估计",
+      "geometryPolicy": "source-constrained-occluded-continuation",
+      "requiresBuildingReview": true
+    },
+    {
+      "id": "sports-lab-south-grandstand-through-floor",
+      "name": "看台南侧穿楼通道地坪",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -74.444,
+          52.801
+        ],
+        [
+          -64.95,
+          52.801
+        ],
+        [
+          -64.95,
+          56.262
+        ],
+        [
+          -74.412,
+          56.262
+        ]
+      ],
+      "surfaceY": 0.075,
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "pano:46dc8f20348b6ac3",
+        "user:2026-10-27:lab-passage-south-of-grandstand"
+      ],
+      "notesZh": "用户确认在看台南侧；108秒只以南邻窄带估计平面门宽，砖地净空由全景直接看到。地坪两端补到场侧步行带内边和东侧直路边，约0.5m/0.3m肩带为解释性连接，洞口仍仅限楼体内的窄条。必须与lab显式底层opening共同集成，不能只把铺地画入实墙。",
+      "openingWithinBuildingPolygon": [
+        [
+          -73.85,
+          52.801
+        ],
+        [
+          -65.25,
+          52.801
+        ],
+        [
+          -65.25,
+          56.262
+        ],
+        [
+          -73.85,
+          56.262
+        ]
+      ],
+      "approachShouldersAreEstimated": true,
+      "reliability": "用户定位同馆分节与影像宽度估计；通洞存在为高可信，精确截面含估计",
+      "requiresOpening": "lab-ground-through-passage"
+    },
+    {
+      "id": "sports-north-gate-male-dorm-west-connector",
+      "name": "男宿西南角至北操场门的短街",
+      "kind": "road",
+      "polygon": [
+        [
+          -74.8,
+          -47.0
+        ],
+        [
+          -71.0,
+          -47.0
+        ],
+        [
+          -71.0,
+          -38.8
+        ],
+        [
+          -63.7,
+          -38.8
+        ],
+        [
+          -63.7,
+          -35.2
+        ],
+        [
+          -74.8,
+          -35.2
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "immersive:535",
+        "immersive:540",
+        "immersive:565",
+        "pano:bc4fb12b3d87ba04",
+        "route:continuous-main-450-535"
+      ],
+      "notesZh": "保留82秒原入口硬地不挪；连续地面走镜证明同一路线绕男宿西端再转其南侧。L形仅为两可见端之间树/楼檐遮挡处的保守街带，路缘非逐点实测，不穿宿舍。",
+      "reliability": "连续路线多源确认，局部路缘为解释性估计",
+      "geometryPolicy": "explicit-L-connection-between-visible-route-anchors"
+    },
+    {
+      "id": "sports-shiben-south-main-axis-crossroad",
+      "name": "师本南侧至蓝顶厅北侧横路",
+      "kind": "road",
+      "polygon": [
+        [
+          -60.95,
+          49.0
+        ],
+        [
+          -6.269,
+          49.0
+        ],
+        [
+          -6.269,
+          53.0
+        ],
+        [
+          -60.95,
+          53.0
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "widthEstimate": 4.0,
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "sourceObservations": [
+        {
+          "seconds": 110,
+          "sourceImage": "aerial_f0002750.jpg",
+          "sourcePixels": [
+            [
+              612,
+              80
+            ],
+            [
+              670,
+              80
+            ],
+            [
+              680,
+              130
+            ],
+            [
+              691,
+              180
+            ],
+            [
+              698,
+              235
+            ],
+            [
+              618,
+              235
+            ],
+            [
+              622,
+              180
+            ],
+            [
+              619,
+              130
+            ]
+          ],
+          "campusXZ": [
+            [
+              1.1779985216859927,
+              46.66165654658058
+            ],
+            [
+              1.2232067844622634,
+              54.35035422804154
+            ],
+            [
+              -15.193805371375376,
+              54.69291415348583
+            ],
+            [
+              -28.66671081938513,
+              55.08250006762287
+            ],
+            [
+              -40.94247456574625,
+              54.93113139877052
+            ],
+            [
+              -40.9014904423327,
+              47.01304111098525
+            ],
+            [
+              -28.65149692383484,
+              47.575998703208924
+            ],
+            [
+              -15.204790780291077,
+              47.402406694408505
+            ]
+          ],
+          "role": "primary-visible-ground-band",
+          "noteZh": "师本南侧与蓝顶厅北侧之间真实露天地面，110可见行人；不将厅屋面或红雨檐投Y0。",
+          "groundHeightSensitivity": {
+            "-0.25": [
+              [
+                1.846,
+                46.665
+              ],
+              [
+                1.892,
+                54.393
+              ],
+              [
+                -14.609,
+                54.737
+              ],
+              [
+                -28.151,
+                55.129
+              ],
+              [
+                -40.49,
+                54.976
+              ],
+              [
+                -40.449,
+                47.018
+              ],
+              [
+                -28.136,
+                47.584
+              ],
+              [
+                -14.62,
+                47.409
+              ]
+            ],
+            "0.25": [
+              [
+                0.51,
+                46.659
+              ],
+              [
+                0.555,
+                54.308
+              ],
+              [
+                -15.778,
+                54.649
+              ],
+              [
+                -29.182,
+                55.036
+              ],
+              [
+                -41.395,
+                54.886
+              ],
+              [
+                -41.354,
+                47.008
+              ],
+              [
+                -29.167,
+                47.568
+              ],
+              [
+                -15.789,
+                47.396
+              ]
+            ]
+          }
+        },
+        {
+          "seconds": 108,
+          "sourceImage": "aerial_f0002700.jpg",
+          "sourcePixels": [
+            [
+              615,
+              80
+            ],
+            [
+              672,
+              80
+            ],
+            [
+              686,
+              130
+            ],
+            [
+              619,
+              130
+            ]
+          ],
+          "campusXZ": [
+            [
+              -11.87647801109648,
+              46.25048441245996
+            ],
+            [
+              -11.771184139846298,
+              53.7340134145053
+            ],
+            [
+              -27.98566449202852,
+              54.584894124471546
+            ],
+            [
+              -28.05819511792737,
+              46.651126448403595
+            ]
+          ],
+          "role": "independent-view-envelope-check",
+          "noteZh": "师本南侧与蓝顶厅北侧之间真实露天地面，110可见行人；不将厅屋面或红雨檐投Y0。",
+          "groundHeightSensitivity": {
+            "-0.25": [
+              [
+                -11.21,
+                46.253
+              ],
+              [
+                -11.104,
+                53.776
+              ],
+              [
+                -27.402,
+                54.631
+              ],
+              [
+                -27.475,
+                46.656
+              ]
+            ],
+            "0.25": [
+              [
+                -12.543,
+                46.248
+              ],
+              [
+                -12.438,
+                53.692
+              ],
+              [
+                -28.569,
+                54.539
+              ],
+              [
+                -28.641,
+                46.646
+              ]
+            ]
+          }
+        }
+      ],
+      "notesZh": "108/110侧视可见师本南侧与蓝顶厅北侧之间的灰色/粉色硬地及行人；源地面带投地Z约46..55，X约+1..-41。取Z49..53的4m直通行内带接主轴；西端约20m被lab屋面/檐遮，按同一街带与用户直路/合理补全授权延到lab东巷。保留师本和大厅两侧余地，不把15m楼间空隙全铺满。 2026-10-28靠主大道端延到新直车道共边，保留Z49–53路牙开口。",
+      "reliability": "东西连通方向及露天地面多视图明确；宽度和西端遮挡延拓含解释",
+      "geometryPolicy": "straight-4m-inner-access-band-with-explicit-west-occlusion-completion",
+      "mainAxisInterfaceZh": "横路止于主轴西车道边附近X=-7；集成时主轴西侧路缘在Z49..53留支路口。"
+    },
+    {
+      "id": "sports-lab-east-south-continuation",
+      "name": "看台南侧通道以南的场边东巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          57.26218577177423
+        ],
+        [
+          -60.95,
+          57.26218577177423
+        ],
+        [
+          -60.95,
+          88.554
+        ],
+        [
+          -64.95,
+          88.554
+        ]
+      ],
+      "surfaceY": 0.065,
+      "materialRole": "carriageway",
+      "widthEstimate": 4.0,
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "aerial:118",
+        "pano:46dc8f20348b6ac3"
+      ],
+      "notesZh": "蓝顶厅西侧红雨檐/入口与场边长楼之间保留约7m以上楼间隙，108/110可见两侧相对立面，穿楼全景可见出口外沥青与对侧门厅。沿已建立的同墙平行直巷从Z57.262延到lab南端88.554；屋檐遮住部分路面，不凭遮挡截断连续通行。南端以后路线未在本段继续猜。",
+      "reliability": "同墙通行及门前关系有影像支持，南半段路缘主要为合理直线补全",
+      "geometryPolicy": "same-wall-same-width-occluded-south-continuation",
+      "notSurveyedKerbs": true
+    },
+    {
+      "id": "sports-north-metal-hall-west-entrance-approach",
+      "name": "蓝顶大厅西侧门前短接",
+      "kind": "walkway",
+      "polygon": [
+        [
+          -60.95,
+          70.0
+        ],
+        [
+          -57.414,
+          70.0
+        ],
+        [
+          -57.495,
+          76.0
+        ],
+        [
+          -60.95,
+          76.0
+        ]
+      ],
+      "surfaceY": 0.07,
+      "materialRole": "sidewalk",
+      "evidence": [
+        "aerial:108",
+        "aerial:110",
+        "aerial:114",
+        "pano:46dc8f20348b6ac3:b",
+        "pano:46dc8f20348b6ac3:l"
+      ],
+      "notesZh": "蓝顶厅西向红雨檐和入口在108/110清楚可见，穿楼全景出口对面也见白瓷砖门厅及沥青。此处只把东巷接到大厅西墙，不穿大厅。取雨檐中段Z70..76的6m门前平台为保守解释，不称门口中心已精密定位。大厅墙侧依现有真实足迹边线收口。",
+      "reliability": "入口方向与门前铺地明确；短接纵向范围含估计",
+      "geometryPolicy": "estimated-short-entrance-landing-outside-hall-only",
+      "relatedBuildingPartId": "north-metal-hall",
+      "sourceDoorCanopyPixels110": [
+        [
+          740,
+          229
+        ],
+        [
+          1008,
+          229
+        ],
+        [
+          1015,
+          259
+        ],
+        [
+          739,
+          259
+        ]
+      ],
+      "canopyIsElevatedNotGround": true
+    }
+  ],
+  "connectionEndpoints": {
+    "labEastLaneNorth": {
+      "worldXZ": [
+        [
+          -64.95,
+          -29.02197049363368
+        ],
+        [
+          -60.95,
+          -29.02197049363368
+        ]
+      ],
+      "status": "visible82-mouth",
+      "connectTo": "male-dorm-south-crossroad",
+      "notesZh": "与北侧横路间约1–2m檐/树遮路口由root合并解释，不挪原控制去凑边。"
+    },
+    "labEastLaneSouth": {
+      "worldXZ": [
+        [
+          -64.95,
+          88.554
+        ],
+        [
+          -60.95,
+          88.554
+        ]
+      ],
+      "status": "source-constrained-straight-continuation-to-lab-south-end"
+    },
+    "labEastLaneSouthGrandstandPassage": {
+      "worldXZ": [
+        [
+          -64.95,
+          57.26218577177423
+        ],
+        [
+          -60.95,
+          57.26218577177423
+        ]
+      ],
+      "status": "previous-occluded-segment-now-continues-further-south"
+    },
+    "labEastLaneVisibleSouth": {
+      "worldXZ": [
+        [
+          -64.95,
+          36.17610641000734
+        ],
+        [
+          -60.95,
+          36.17610641000734
+        ]
+      ],
+      "status": "visible90-control-end-before-occluded-continuation"
+    }
+  },
+  "supersededGroundFeatureIds": [
+    "aerial-coarse-082000-fieldside-lane-sunlit-patch",
+    "aerial-coarse-082000-fieldside-lane-shadow-patch"
+  ],
+  "buildingSuggestions": "reference/spatial-layout/sports-access-review/building-access-suggestions.json",
+  "requiredOpenings": [
+    {
+      "id": "lab-ground-through-passage",
+      "status": "user-confirmed-south-neighbour-of-grandstand-with-estimated-section",
+      "evidence": [
+        "pano:46dc8f20348b6ac3:f",
+        "pano:46dc8f20348b6ac3:r",
+        "pano:46dc8f20348b6ac3:b",
+        "pano:46dc8f20348b6ac3:l"
+      ],
+      "existenceConfidence": "high-direct-opposite-openings-same-floor",
+      "factZh": "同一砖地通洞一端开向跑道，一端开向校内沥青巷，有双铁门、白横梁及粉色圆柱，确实需底层开通。",
+      "worldLocationBasis": "user-relative-bay-plus-registered108-ground-rays",
+      "exactWorldPositionKnown": false,
+      "worldPolygon": [
+        [
+          -73.85,
+          52.801
+        ],
+        [
+          -65.25,
+          52.801
+        ],
+        [
+          -65.25,
+          56.262
+        ],
+        [
+          -73.85,
+          56.262
+        ]
+      ],
+      "worldCenterXZ": [
+        -69.55000000000001,
+        54.53134491335911
+      ],
+      "fieldsideGroundDoorPixels": [
+        [
+          698,
+          353
+        ],
+        [
+          740,
+          353
+        ]
+      ],
+      "fieldsideGroundDoorXZ": [
+        [
+          -73.32471075397642,
+          52.80050405494399
+        ],
+        [
+          -73.3393518177673,
+          56.26218577177423
+        ]
+      ],
+      "sourceImage": "aerial_f0002700.jpg",
+      "applyByDefault": false,
+      "widthEstimateMetres": [
+        3.0,
+        4.2
+      ],
+      "measuredCandidateWidthMetres": 3.461681716830236,
+      "clearHeightEstimateMetres": [
+        2.6,
+        3.6
+      ],
+      "dimensionEvidenceZh": "用户确认看台南邻；108秒南邻窄带约3.46m平面宽度为保守读点估计，非中央13m看台。净高仅全景人像/门扇/砖格比例估计，尚无可靠全景外参。",
+      "suggestedClearHeightMetres": 3.0,
+      "widthAndHeightAreEstimates": true,
+      "parametricOpeningPolicy": {
+        "partId": "fieldside-long-building",
+        "axisEdge": [
+          1,
+          2
+        ],
+        "axisEdgeIndex": 1,
+        "fractionRange": [
+          0.6998581626814862,
+          0.7289181324337589
+        ],
+        "clearHeight": 3.0,
+        "clearHeightEstimate": 3.0,
+        "assemblyZh": "沿修正后长轴fraction切出两侧底层体块与洞口上方实体；修正后的屋面、上层、外轮廓和part语义保持。不得把长楼整排抬高。"
+      },
+      "notTheSameAs": [
+        "immersive:535-560:north-fence-gate",
+        "aerial:108:raised-grandstand-aperture"
+      ],
+      "questionImage": "reference/spatial-layout/sports-access-review/passage-location-question.jpg",
+      "userEvidence": {
+        "id": "user:2026-10-27:lab-passage-south-of-grandstand",
+        "source": "user-text",
+        "confirmedOn": "2026-10-27",
+        "quoteZh": "通道其实是在看台的南侧",
+        "scopeZh": "确认看台南邻的穿楼通道；不把看台中央大口当通洞，门宽/净高仍需影像估计。"
+      },
+      "reasonZh": "用户明确“通道其实是在看台的南侧”。据此取南邻窄带，保留原上层/屋面与两侧底层；不以中央看台大口整跨掏空。"
+    }
+  ],
+  "userEvidence": [
+    {
+      "id": "user:2026-10-27:lab-passage-south-of-grandstand",
+      "source": "user-text",
+      "confirmedOn": "2026-10-27",
+      "quoteZh": "通道其实是在看台的南侧",
+      "scopeZh": "确认看台南邻的穿楼通道；不把看台中央大口当通洞，门宽/净高仍需影像估计。"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "lab-east-lane-low-bridge",
+      "status": "observed-overhead-connection-endpoints-unmeasured",
+      "sourceImage": "aerial_f0002250.jpg",
+      "sourcePixels": [
+        [
+          542,
+          586
+        ],
+        [
+          653,
+          617
+        ],
+        [
+          651,
+          645
+        ],
+        [
+          540,
+          612
+        ]
+      ],
+      "evidence": [
+        "aerial:88",
+        "aerial:90",
+        "pano:72ce4d318a9a2d8c:r"
+      ],
+      "surface": "elevated-bridge-not-ground",
+      "projectToGround": false,
+      "factZh": "白石栏杆低桥廊/相邻弧梯在巷道上方，桥下可见空隙/车辆；保留为独立上跨事实，地面道路并不因此切断。",
+      "endpointStatus": "which-building-ends-pending-user-or-independent-source-check",
+      "heightRangeEstimateMetres": [
+        3.0,
+        7.5
+      ],
+      "heightIsMeasured": false
+    },
+    {
+      "id": "lab-passage-exact-section",
+      "reasonZh": "通洞与看台南邻位置已用户确认；3.46m宽、3m净高为影像比例/射线窄带估计，尚无可靠全景外参精测。"
+    }
+  ],
+  "limitationsZh": [
+    "只负责操场/场边巷道，不重画主轴、宿舍南路、两馆前场或博学外侧巷。",
+    "长巷连续性由多源原片/全景证明，保守通行内带经过遮挡连接，不强补整庭园/道路路缘。",
+    "旧lab整体矩形侵占实见路，建议随本数据同时采用墙脚修正和看台南邻窄带开洞；不能按看台大黑口全跨开洞。",
+    "整体尺度约±15%，地面平面与人工读点误差保留敏感性，不属于测绘。"
+  ]
+}

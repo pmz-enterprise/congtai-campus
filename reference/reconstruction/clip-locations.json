@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "policy": "Names identify visible places or a continuous route. They do not establish metric footprints, compass direction, or a connection across an edit. Source segmentation and geometric success/failure remain unchanged.",
+  "segments": {
+    "immersive-001": {
+      "locationHypothesis": "操场：跑道、足球场与端部篮球场；拍摄点尚未定位",
+      "locationConfidence": "medium"
+    },
+    "immersive-002": {
+      "locationHypothesis": "雕塑广场与林荫主路；与前后剪辑之间的实际路线未拍出",
+      "locationConfidence": "medium"
+    },
+    "immersive-003": {
+      "locationHypothesis": "停车侧巷：绿篱、入口台阶与爬山虎墙",
+      "locationConfidence": "medium"
+    },
+    "immersive-004": {
+      "locationHypothesis": "停车侧巷转入白柱廊旁砖铺步道",
+      "locationConfidence": "medium"
+    },
+    "immersive-005": {
+      "locationHypothesis": "白柱廊步道与青绿色外梯；邻接楼翼尚待逐面核对",
+      "locationConfidence": "medium"
+    },
+    "immersive-006": {
+      "locationHypothesis": "白柱廊侧路 → 励志楼与师本楼之间的庭园入口",
+      "locationConfidence": "high",
+      "evidence": [
+        "immersive:114",
+        "immersive:120",
+        "aerial:68.4",
+        "user:garden-lizhi-shiben"
+      ]
+    },
+    "immersive-007": {
+      "locationHypothesis": "励志楼与师本楼之间的庭园：V形白支柱、马赛克锥体与木廊架",
+      "locationConfidence": "high",
+      "evidence": [
+        "immersive:126",
+        "immersive:138",
+        "aerial:68.4"
+      ],
+      "note": "庭园身份由航拍用户确认和跨视频特征匹配建立；具体围墙、楼翼归属和路宽未测定。"
+    },
+    "immersive-008": {
+      "locationHypothesis": "庭园木廊架出口 → 林荫主路 → 科学馆外侧",
+      "locationConfidence": "high"
+    },
+    "immersive-009": {
+      "locationHypothesis": "科学馆前广场与褐色弧形门厅",
+      "locationConfidence": "high"
+    },
+    "immersive-010": {
+      "locationHypothesis": "科学馆门外转向蓝玻璃图书馆入口",
+      "locationConfidence": "high"
+    },
+    "immersive-011": {
+      "locationHypothesis": "图书馆蓝玻璃曲面入口与收费台大厅（同一栋，后来用途改变）",
+      "locationConfidence": "high",
+      "evidence": [
+        "user:library-entry-foyer"
+      ]
+    },
+    "immersive-012": {
+      "locationHypothesis": "同一栋图书馆内部的绿墙裙楼梯与平台",
+      "locationConfidence": "high",
+      "note": "连续原片建立与入口的关系；当前没有确认具体楼层。"
+    },
+    "immersive-013": {
+      "locationHypothesis": "图书馆楼梯返回大厅并从蓝玻璃入口出楼",
+      "locationConfidence": "high"
+    },
+    "immersive-014": {
+      "locationHypothesis": "图书馆外侧爬山虎墙 → 黄色线砖铺服务路",
+      "locationConfidence": "medium",
+      "note": "相邻爬山虎墙不自动认定为图书馆后翼，独立楼体关系仍需核对。"
+    },
+    "immersive-015": {
+      "locationHypothesis": "红砖服务楼、卷帘车库与白柱廊夹道",
+      "locationConfidence": "medium",
+      "note": "313秒存在同位置跳切；缺失距离不能由视频时长估算。"
+    },
+    "immersive-016": {
+      "locationHypothesis": "白柱廊夹道 → 博学楼与超越楼之间的庭园",
+      "locationConfidence": "high",
+      "evidence": [
+        "immersive:327",
+        "aerial:57.5"
+      ]
+    },
+    "immersive-017": {
+      "locationHypothesis": "博学楼与超越楼之间的庭园：圆顶遮棚与方形铺地",
+      "locationConfidence": "high",
+      "note": "沿低廊的窄分支尽端可见绿门，不能补成穿行道路。"
+    },
+    "immersive-018": {
+      "locationHypothesis": "同一庭园的孔子像、圆顶遮棚与林荫主路出口",
+      "locationConfidence": "high"
+    },
+    "immersive-019": {
+      "locationHypothesis": "从庭园出口沿林荫主路走近博学楼",
+      "locationConfidence": "high"
+    },
+    "immersive-020": {
+      "locationHypothesis": "博学楼正门与关闭的院门",
+      "locationConfidence": "high",
+      "evidence": [
+        "immersive:410",
+        "immersive:415",
+        "immersive:425"
+      ],
+      "note": "410–412秒金字楼牌可读；摄影者走近后退回，没有穿院通过。"
+    },
+    "immersive-021": {
+      "locationHypothesis": "离开博学楼门前，返回雕塑与主路",
+      "locationConfidence": "medium"
+    },
+    "immersive-022": {
+      "locationHypothesis": "雕塑旁转入绿篱、台阶夹着的侧巷",
+      "locationConfidence": "medium"
+    },
+    "immersive-023": {
+      "locationHypothesis": "侧巷与服务楼之间的步行路线；沿途楼翼归属待核对",
+      "locationConfidence": "medium"
+    },
+    "immersive-024": {
+      "locationHypothesis": "侧巷走近餐厅，约505秒进入有餐桌和售饭窗的室内",
+      "locationConfidence": "medium",
+      "note": "此处是真正餐厅，与220秒图书馆收费台大厅分开记录。"
+    },
+    "immersive-025": {
+      "locationHypothesis": "餐厅内部 → 返回操场围栏旁侧巷",
+      "locationConfidence": "medium"
+    },
+    "immersive-026": {
+      "locationHypothesis": "隔围栏看操场与跑道，未进入球场",
+      "locationConfidence": "high"
+    },
+    "immersive-027": {
+      "locationHypothesis": "操场围栏旁：09:20参考卡拍的是操场",
+      "locationConfidence": "high",
+      "evidence": [
+        "user:immersive-athletics-fence-560"
+      ],
+      "note": "用户已纠正旧“教学楼内院走廊”说明；567.233秒之后是另一个硬切镜头。"
+    },
+    "immersive-028": {
+      "locationHypothesis": "励志楼内院：隔金属网看到蓝栏杆敞开走廊",
+      "locationConfidence": "user-confirmed",
+      "evidence": [
+        "user:immersive-lizhi-courtyard-567-583",
+        "immersive:567.8",
+        "immersive:575",
+        "immersive:580"
+      ],
+      "note": "用户已看三张时码原片明确确认。撤回早期“可能与415–425秒博学楼同院”的假设；567.233秒硬切不证明从操场穿廊到此。近处金属网可能主导匹配，原始高畸变点云需复核。"
+    },
+    "immersive-029": {
+      "locationHypothesis": "博学楼与超越楼之间的庭园：灰墙、圆棚与红白弧形花栏",
+      "locationConfidence": "user-confirmed",
+      "evidence": [
+        "user:immersive-final-garden-boxue-chaoyue",
+        "immersive:586",
+        "immersive:600",
+        "immersive:620"
+      ],
+      "note": "用户看三张片尾截图后明确确认，与327–375秒庭园身份对应。582.833秒存在硬切，不能据片序连接到励志内院；镜头缓慢下俯，不以旋转图像运动假造三维基线。"
+    },
+    "immersive-030": {
+      "locationHypothesis": "博学楼与超越楼之间的庭园：灰墙、圆棚与红白弧形花栏",
+      "locationConfidence": "user-confirmed",
+      "evidence": [
+        "user:immersive-final-garden-boxue-chaoyue",
+        "immersive:586",
+        "immersive:600",
+        "immersive:620"
+      ],
+      "note": "用户看三张片尾截图后明确确认，与327–375秒庭园身份对应。582.833秒存在硬切，不能据片序连接到励志内院；镜头缓慢下俯，不以旋转图像运动假造三维基线。"
+    },
+    "portrait-001": {
+      "locationHypothesis": "男生宿舍“为历史开篇”楼端 → 雕塑及主路路口",
+      "locationConfidence": "high",
+      "evidence": [
+        "user:portrait-male-dormitory-032",
+        "portrait:3",
+        "reference/male-dorm-location/evidence.json"
+      ],
+      "note": "00:03实拍端墙与用户确认00:32照片的字牌、窗列、台阶及低门房一致。结合连续镜头和航拍，北门内主路西侧独立长楼为高可信定性位置；不是相机到地图的几何配准。"
+    }
+  }
+}

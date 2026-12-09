@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceData": "src/data/u-teaching-exterior.json",
+  "scopeZh": "教学楼四条外侧长墙与可见山墙表面细化；不改楼体/道路/门洞。",
+  "limitationsZh": [
+    "南墙顶层九窗跨由两栋各自航拍确认，下部遮挡窗按同列关系补全。",
+    "北墙完整窗数遮挡，九窗方案按用户确认的建筑对称关系解释，非逐窗实测。",
+    "空调与藤蔓分别参考本楼原片，未把南墙设备镜像复制至北墙或另一栋。",
+    "灰白小瓷砖接缝、窗宽、管径及植被叶簇尺度为表现估计；真实重建点和相机不移动。",
+    "藤蔓季节表现以主漫游和同校全景绿色叶面为参照，航拍落叶季只用于建筑定位与窗跨。"
+  ],
+  "sourceAudits": {
+    "boxue": "reference/spatial-layout/u-teaching-exterior-review/boxue/observations.json",
+    "lizhi": "reference/spatial-layout/u-teaching-exterior-review/lizhi/source-audit.json"
+  },
+  "facades": [
+    {
+      "id": "boxue-south-outer",
+      "entityId": "boxue",
+      "wallPartId": "boxue-south-wing",
+      "edgeIndex": 2,
+      "sourceIds": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54"
+      ],
+      "bayFractions": [
+        0.055,
+        0.163,
+        0.271,
+        0.379,
+        0.487,
+        0.595,
+        0.703,
+        0.811,
+        0.919
+      ],
+      "windowWidth": 1.8,
+      "windowHeight": 1.68,
+      "wallTileSize": [
+        0.24,
+        0.12
+      ],
+      "rows": [
+        {
+          "floorIndex": 0,
+          "centerY": 1.76,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": true,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 1,
+          "centerY": 5.30125,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 2,
+          "centerY": 8.8425,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 3,
+          "centerY": 12.38375,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "source-visible",
+          "inferred": false
+        }
+      ],
+      "airConditioners": [
+        {
+          "id": "boxue-s-ac-4-0",
+          "t": 0.433,
+          "centerY": 3.0,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 4
+        },
+        {
+          "id": "boxue-s-ac-4-1",
+          "t": 0.433,
+          "centerY": 6.54125,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 4
+        },
+        {
+          "id": "boxue-s-ac-4-2",
+          "t": 0.433,
+          "centerY": 10.0825,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 4
+        },
+        {
+          "id": "boxue-s-ac-7-0",
+          "t": 0.757,
+          "centerY": 3.0,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 7
+        },
+        {
+          "id": "boxue-s-ac-7-1",
+          "t": 0.757,
+          "centerY": 6.54125,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 7
+        },
+        {
+          "id": "boxue-s-ac-7-2",
+          "t": 0.757,
+          "centerY": 10.0825,
+          "width": 0.76,
+          "height": 0.54,
+          "fanCount": 1,
+          "visibility": "source-visible-column-display-position-estimated",
+          "sourceBayWestToEast": 7
+        }
+      ],
+      "pipes": [],
+      "ivy": null,
+      "confidence": "source-visible-nine-bay-top-row-and-aligned-completion",
+      "seed": 43
+    },
+    {
+      "id": "boxue-north-outer",
+      "entityId": "boxue",
+      "wallPartId": "boxue-north-wing",
+      "edgeIndex": 0,
+      "sourceIds": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "pano:a70ff37256b19d6d",
+        "immersive:50",
+        "immersive:60"
+      ],
+      "bayFractions": [
+        0.055,
+        0.163,
+        0.271,
+        0.379,
+        0.487,
+        0.595,
+        0.703,
+        0.811,
+        0.919
+      ],
+      "windowWidth": 1.8,
+      "windowHeight": 1.68,
+      "wallTileSize": [
+        0.24,
+        0.12
+      ],
+      "rows": [
+        {
+          "floorIndex": 0,
+          "centerY": 1.76,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": true,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 1,
+          "centerY": 5.202,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 2,
+          "centerY": 8.644,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 3,
+          "centerY": 12.086,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        }
+      ],
+      "airConditioners": [
+        {
+          "id": "boxue-n-twin-ground",
+          "t": 0.541,
+          "centerY": 0.76,
+          "width": 0.8,
+          "height": 1.22,
+          "fanCount": 2,
+          "visibility": "source-visible-cabinet-position-estimated-under-ivy"
+        },
+        {
+          "id": "boxue-n-single-low",
+          "t": 0.541,
+          "centerY": 3.45,
+          "width": 0.8,
+          "height": 0.57,
+          "fanCount": 1,
+          "visibility": "source-visible-cabinet-position-estimated-under-ivy"
+        }
+      ],
+      "pipes": [],
+      "ivy": {
+        "tRange": [
+          0.025,
+          0.985
+        ],
+        "heightRange": [
+          0.35,
+          13.588000000000001
+        ],
+        "density": 0.91,
+        "spacing": 0.29,
+        "sourceVisibility": "source-visible-dense-north-climber",
+        "windowClearance": 0.075
+      },
+      "confidence": "inferred-nine-bay-counterpart-under-user-confirmed-symmetry",
+      "seed": 43
+    },
+    {
+      "id": "lizhi-south-outer",
+      "entityId": "lizhi",
+      "wallPartId": "lizhi-south-wing",
+      "edgeIndex": 2,
+      "sourceIds": [
+        "aerial:62",
+        "aerial:64",
+        "aerial:66",
+        "aerial:72",
+        "pano:15f56832827668b7"
+      ],
+      "bayFractions": [
+        0.055,
+        0.163,
+        0.271,
+        0.379,
+        0.487,
+        0.595,
+        0.703,
+        0.811,
+        0.919
+      ],
+      "windowWidth": 1.8,
+      "windowHeight": 1.68,
+      "wallTileSize": [
+        0.24,
+        0.12
+      ],
+      "rows": [
+        {
+          "floorIndex": 0,
+          "centerY": 1.76,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": true,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 1,
+          "centerY": 5.30175,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 2,
+          "centerY": 8.8435,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "partially-observed-aligned-completion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 3,
+          "centerY": 12.38525,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": true,
+          "visibility": "source-visible",
+          "inferred": false
+        }
+      ],
+      "airConditioners": [
+        {
+          "id": "lizhi-s-twin-w3-high",
+          "t": 0.716,
+          "centerY": 3.25,
+          "width": 0.83,
+          "height": 1.26,
+          "fanCount": 2,
+          "visibility": "source-visible-medium-bay-assignment"
+        },
+        {
+          "id": "lizhi-s-cabinet-w3-ground",
+          "t": 0.649,
+          "centerY": 0.7,
+          "width": 0.83,
+          "height": 1.12,
+          "fanCount": 2,
+          "visibility": "partly-occluded-large-cabinet-fans-interpreted"
+        },
+        {
+          "id": "lizhi-s-twin-w6-ground",
+          "t": 0.325,
+          "centerY": 0.74,
+          "width": 0.83,
+          "height": 1.26,
+          "fanCount": 2,
+          "visibility": "source-visible-medium-bay-assignment"
+        },
+        {
+          "id": "lizhi-s-single-w9-high",
+          "t": 0.052,
+          "centerY": 3.12,
+          "width": 0.76,
+          "height": 0.56,
+          "fanCount": 1,
+          "visibility": "source-visible-medium-bay-assignment"
+        }
+      ],
+      "pipes": [
+        {
+          "id": "lizhi-s-west-downpipe",
+          "t": 0.982,
+          "bottomY": 0.2,
+          "topY": 14.017,
+          "diameter": 0.085,
+          "visibility": "source-partially-visible-pipe-like-vertical-strip"
+        }
+      ],
+      "ivy": null,
+      "confidence": "source-visible-nine-bay-top-row-and-aligned-completion",
+      "seed": 71
+    },
+    {
+      "id": "lizhi-north-outer",
+      "entityId": "lizhi",
+      "wallPartId": "lizhi-north-wing",
+      "edgeIndex": 0,
+      "sourceIds": [
+        "aerial:62",
+        "aerial:64",
+        "aerial:66",
+        "aerial:72"
+      ],
+      "bayFractions": [
+        0.055,
+        0.163,
+        0.271,
+        0.379,
+        0.487,
+        0.595,
+        0.703,
+        0.811,
+        0.919
+      ],
+      "windowWidth": 1.8,
+      "windowHeight": 1.68,
+      "wallTileSize": [
+        0.24,
+        0.12
+      ],
+      "rows": [
+        {
+          "floorIndex": 0,
+          "centerY": 1.76,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": true,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 1,
+          "centerY": 5.30175,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 2,
+          "centerY": 8.8435,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        },
+        {
+          "floorIndex": 3,
+          "centerY": 12.38525,
+          "bays": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "securityBars": false,
+          "visibility": "symmetry-inferred-under-occlusion",
+          "inferred": true
+        }
+      ],
+      "airConditioners": [],
+      "pipes": [],
+      "ivy": null,
+      "confidence": "inferred-nine-bay-counterpart-under-user-confirmed-symmetry",
+      "seed": 71
+    },
+    {
+      "id": "boxue-north-east-end",
+      "entityId": "boxue",
+      "wallPartId": "boxue-north-wing",
+      "edgeIndex": 3,
+      "sourceIds": [
+        "aerial:54",
+        "immersive:92"
+      ],
+      "bayFractions": [],
+      "rows": [],
+      "windowWidth": 1.8,
+      "windowHeight": 1.68,
+      "airConditioners": [],
+      "pipes": [],
+      "wallTileSize": [
+        0.24,
+        0.12
+      ],
+      "ivy": {
+        "tRange": [
+          0.03,
+          0.97
+        ],
+        "heightRange": [
+          7.45,
+          13.55
+        ],
+        "density": 0.65,
+        "spacing": 0.3,
+        "sourceVisibility": "source-visible-mottled-ivy-upper-end",
+        "windowClearance": 0.075
+      },
+      "seed": 119,
+      "confidence": "source-visible-blank-mottled-end-no-window-grid"
+    }
+  ]
+}

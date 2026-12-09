@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "entityId": "lizhi",
+  "sourceData": "src/data/lizhi-courtyard-stair.json",
+  "enabled": true,
+  "status": "user-confirmed-symmetric-structure-awaiting-validation",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "sourceIds": [
+    "pano:48fdd1c6f6be0134",
+    "pano:63922959c3819dc9",
+    "aerial:62",
+    "aerial:64",
+    "aerial:66",
+    "aerial:72",
+    "immersive:580"
+  ],
+  "symmetry": {
+    "axisX": -2.519,
+    "correspondingEntityId": "boxue",
+    "correspondingData": "src/data/boxue-courtyard-stair.json",
+    "authorityZh": "用户确认励志楼与博学楼整体对称",
+    "scopeZh": "解释性楼梯平面、梯跑顺序、开敞阳台接合和分层栏口；不镜像真实扫描或相机"
+  },
+  "confirmedTopologyZh": "按两栋整体对称落实励志楼：1至3楼圆头梯凸入内院，3至4楼为独立外挂焊接钢梯，四楼直接接开敞阳台。",
+  "supersededDisplayPartIds": [],
+  "lower": {
+    "enabled": true,
+    "kind": "concrete-switchback",
+    "connectsFloors": [
+      1,
+      2,
+      3
+    ],
+    "attachmentPartId": "lizhi-low-front-wing",
+    "mouthXZ": [
+      -54.708,
+      -4.025111775785714
+    ],
+    "outwardDirectionXZ": [
+      1,
+      0
+    ],
+    "width": 2.98,
+    "flightWidth": 1.35,
+    "runMetres": 2.7,
+    "risersPerFlight": 10,
+    "fullFloorTopY": [
+      0.18,
+      3.6319999999999997,
+      7.084
+    ],
+    "placementStatus": "user-confirmed-plan-symmetry-adapted-to-Lizhi-floor-surfaces",
+    "noCanopy": true,
+    "ascendingOutwardSide": "south",
+    "ascendingReturnSide": "north",
+    "columnAlignment": {
+      "basis": "existing Lizhi model support grid; not independently measured",
+      "partId": "lizhi-low-front-wing",
+      "southAdjacentColumnXZ": [
+        -54.69764498242857,
+        -2.2600174028571445
+      ],
+      "northAdjacentColumnXZ": [
+        -54.69754695285714,
+        -5.790206148714283
+      ],
+      "columnWidth": 0.28
+    },
+    "railingPolicyZh": "二楼保留两跑梯口；三楼仅开北侧返跑口，补回南半边及中央护栏。缺口边界与梯侧栏精确对齐。"
+  },
+  "upper": {
+    "enabled": true,
+    "kind": "welded-external-steel-switchback",
+    "connectsFloors": [
+      3,
+      4
+    ],
+    "entryPartId": "lizhi-low-front-wing",
+    "exitPartId": "lizhi-south-open-gallery",
+    "floorTopY": [
+      7.084,
+      10.71525
+    ],
+    "entryZ": 1.25,
+    "turnZ": 4.55,
+    "turnLandingEndZ": 5.75,
+    "topLandingNorthZ": -1.7295,
+    "westFlightX": [
+      -57.087999999999994,
+      -56.038
+    ],
+    "eastFlightX": [
+      -55.837999999999994,
+      -54.788
+    ],
+    "wallX": -54.6978,
+    "risersPerFlight": 10,
+    "canopySideClearance": 1.62,
+    "outerSupportXZ": [
+      -57.488,
+      5.6
+    ],
+    "placementStatus": "user-confirmed-plan-symmetry-adapted-to-Lizhi-floor-surfaces",
+    "canopyPolicyZh": "按上跑北高南低的罩体包络建共享拱罩；下跑在较高的同一罩体下，不为每跑各造一座同高新罩。",
+    "ascendingOutwardSide": "east",
+    "ascendingReturnSide": "west",
+    "canopyLandingNorthZ": 0.05,
+    "balconyContactX": -54.688,
+    "accessType": "open-fourth-floor-balcony-no-door",
+    "lowSpanOuterX": -57.777784563
+  },
+  "limitationsZh": [
+    "建筑对称关系由用户确认；楼梯尺寸、步数和具体柱跨仍为解释性近似。",
+    "楼板高度使用励志楼自身数据，未复制博学层高。",
+    "励志蓝罩为对称结构及本楼原片约束的解释，不将博学29个罩体轨迹当成励志测量点。",
+    "原始局部重建、扫描、相机和Blender工程保留。"
+  ]
+}

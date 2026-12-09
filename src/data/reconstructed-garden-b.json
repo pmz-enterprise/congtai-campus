@@ -1,0 +1,374 @@
+{
+  "schemaVersion": "garden-b-visible-1.0",
+  "id": "garden-boxue-chaoyue",
+  "name": "博学—超越庭园",
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "status": "registered-side-view-ground-fragment-with-held-out-monument-check",
+  "features": [
+    {
+      "id": "garden-b-statue-forecourt-visible-paving",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "博学—超越庭园像前可见铺地",
+      "kind": "walkway",
+      "polygon": [
+        [
+          30.43,
+          13.8
+        ],
+        [
+          31.771,
+          16.723
+        ],
+        [
+          35.49,
+          16.78
+        ],
+        [
+          38.121,
+          11.614
+        ],
+        [
+          36.737,
+          11.487
+        ],
+        [
+          35.036,
+          13.868
+        ],
+        [
+          32.085,
+          14.01
+        ]
+      ],
+      "planeY": 0,
+      "sourceImage": "aerial_f0001250.jpg",
+      "sourcePixels": [
+        [
+          421,
+          600
+        ],
+        [
+          421,
+          642
+        ],
+        [
+          478,
+          656
+        ],
+        [
+          548,
+          598
+        ],
+        [
+          528,
+          592
+        ],
+        [
+          489,
+          616
+        ],
+        [
+          444,
+          608
+        ]
+      ],
+      "sourceSeconds": 50,
+      "evidence": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "aerial:57.5",
+        "immersive:327",
+        "immersive:355",
+        "pano:4712c49ee900a84f"
+      ],
+      "height": 0.075,
+      "partial": true,
+      "notesZh": "已注册50秒相机反投近地平面；仅为可见铺地片段，红框完整后角和植被下步道仍未定。",
+      "pixelPerturbation2Pixels95Percent": [
+        [
+          [
+            30.287,
+            13.652
+          ],
+          [
+            30.436,
+            13.797
+          ],
+          [
+            30.588,
+            13.946
+          ]
+        ],
+        [
+          [
+            31.64,
+            16.588
+          ],
+          [
+            31.764,
+            16.713
+          ],
+          [
+            31.9,
+            16.862
+          ]
+        ],
+        [
+          [
+            35.357,
+            16.643
+          ],
+          [
+            35.494,
+            16.784
+          ],
+          [
+            35.621,
+            16.904
+          ]
+        ],
+        [
+          [
+            37.987,
+            11.459
+          ],
+          [
+            38.114,
+            11.608
+          ],
+          [
+            38.256,
+            11.766
+          ]
+        ],
+        [
+          [
+            36.592,
+            11.337
+          ],
+          [
+            36.743,
+            11.485
+          ],
+          [
+            36.883,
+            11.638
+          ]
+        ],
+        [
+          [
+            34.898,
+            13.726
+          ],
+          [
+            35.029,
+            13.863
+          ],
+          [
+            35.171,
+            13.999
+          ]
+        ],
+        [
+          [
+            31.945,
+            13.868
+          ],
+          [
+            32.081,
+            13.994
+          ],
+          [
+            32.222,
+            14.143
+          ]
+        ]
+      ],
+      "color": "#bcb9af"
+    },
+    {
+      "id": "garden-b-red-paving-border-visible",
+      "entityId": "garden-boxue-chaoyue",
+      "name": "像前铺地红边可见三侧",
+      "kind": "paint-line",
+      "polyline": [
+        [
+          30.447,
+          14.28
+        ],
+        [
+          31.596,
+          16.769
+        ],
+        [
+          35.49,
+          16.78
+        ],
+        [
+          38.253,
+          11.416
+        ]
+      ],
+      "sourceImage": "aerial_f0001250.jpg",
+      "sourcePixels": [
+        [
+          418,
+          606
+        ],
+        [
+          418,
+          642
+        ],
+        [
+          478,
+          656
+        ],
+        [
+          551,
+          596
+        ]
+      ],
+      "sourceSeconds": 50,
+      "planeY": 0,
+      "widthEstimate": 0.12,
+      "evidence": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "aerial:57.5",
+        "immersive:327",
+        "immersive:355",
+        "pano:4712c49ee900a84f"
+      ],
+      "partial": true,
+      "notesZh": "红边只记录两条整侧与一条局部侧；树后第四角不补，线宽0.12m为外观估计。",
+      "color": "#895658"
+    }
+  ],
+  "monument": {
+    "id": "garden-b-confucius-anchor",
+    "center": [
+      34.052,
+      12.368
+    ],
+    "baseY": 0,
+    "topYEstimate": 3.46,
+    "verticalEnvelopeFitPixels": [
+      -2.296811212857733,
+      0.43102229817117177
+    ],
+    "positionAndHeightP025MedianP975": [
+      [
+        33.749,
+        12.143,
+        3.028
+      ],
+      [
+        34.056,
+        12.383,
+        3.477
+      ],
+      [
+        34.328,
+        12.608,
+        3.856
+      ]
+    ],
+    "appearanceSource": "pano:4712c49ee900a84f:l",
+    "evidence": [
+      "aerial:50",
+      "aerial:52",
+      "aerial:54",
+      "aerial:57.5",
+      "immersive:327",
+      "immersive:355",
+      "pano:4712c49ee900a84f"
+    ],
+    "renderByDefault": false,
+    "geometryPolicyZh": "位置/竖向包络可供校核，像台宽度与人物表面未量；默认仅地面铺地，不自动生成雕塑。"
+  },
+  "canopiesSourceOnly": [
+    {
+      "id": "canopy-west",
+      "centerPixel": [
+        946,
+        548
+      ],
+      "ellipseRadiiPixels": [
+        40,
+        43
+      ]
+    },
+    {
+      "id": "canopy-east",
+      "centerPixel": [
+        1034,
+        551
+      ],
+      "ellipseRadiiPixels": [
+        39,
+        42
+      ]
+    },
+    {
+      "id": "canopy-front",
+      "centerPixel": [
+        1007,
+        612
+      ],
+      "ellipseRadiiPixels": [
+        55,
+        54
+      ]
+    }
+  ],
+  "sourceObservations": "reference/spatial-layout/gardens-b-review/observations.json",
+  "evidence": [
+    "aerial:50",
+    "aerial:52",
+    "aerial:54",
+    "aerial:57.5",
+    "immersive:327",
+    "immersive:355",
+    "pano:4712c49ee900a84f"
+  ],
+  "limitationsZh": [
+    "近地平面以操场解得的Y0为假设，庭园局部高差另留±0.25m敏感性；整体尺度约±15%。",
+    "阴影增强仅用于读点，坐标始终对应原始1280×720帧；图像未产生新像素结构。",
+    "52秒像台脚/像顶完全留出；低残差只支持这一局部锚，不证明完整广场或圆棚高度。",
+    "三圆棚只保留57.5秒像素位置关系，不套地面单应、不复制A棚、不补整庭园种植岛。"
+  ]
+}

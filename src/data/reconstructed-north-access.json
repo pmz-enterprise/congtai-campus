@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 1,
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "features": [
+    {
+      "id": "north-girls-dorm-crosslane",
+      "name": "女生宿舍—博学楼之间横巷",
+      "kind": "road",
+      "polygon": [
+        [
+          1.231,
+          -37.5
+        ],
+        [
+          56.67,
+          -37.5
+        ],
+        [
+          56.67,
+          -31.7
+        ],
+        [
+          1.231,
+          -31.7
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:30",
+        "aerial:50",
+        "aerial:54",
+        "pano:a70ff37256b19d6d",
+        "immersive:36",
+        "immersive:50",
+        "user:girls-boxue-corner-connection"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "女生宿舍南侧至博学北侧横巷，按用户直路要求与西侧横街统一Z=-34.6、5.8米宽，西端接恒X=-2.519的主轴东边X=1.231。保留门前台阶和楼间净空，不依旧楼斜角做路边。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "boundaryBasis": "Common Z=-34.6 straight street; 5.8 m width estimate. Original source observations retained, not a building-edge offset.",
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "orthogonal-crossstreet",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            1.231,
+            -34.6
+          ],
+          [
+            56.67,
+            -34.6
+          ]
+        ],
+        "perpendicularWidth": 5.8,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            2.0,
+            -36.55
+          ],
+          [
+            10.0,
+            -36.75
+          ],
+          [
+            20.0,
+            -37.0
+          ],
+          [
+            35.0,
+            -37.375
+          ],
+          [
+            49.0,
+            -37.725
+          ],
+          [
+            55.4,
+            -37.885
+          ],
+          [
+            55.4,
+            -31.985
+          ],
+          [
+            49.0,
+            -31.825
+          ],
+          [
+            35.0,
+            -31.475
+          ],
+          [
+            20.0,
+            -31.1
+          ],
+          [
+            10.0,
+            -30.85
+          ],
+          [
+            2.0,
+            -30.65
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "widthEstimate": 5.8
+    },
+    {
+      "id": "north-boys-dorm-crosslane",
+      "name": "男生宿舍—励志楼之间横巷",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.6,
+          -37.5
+        ],
+        [
+          -6.269,
+          -37.5
+        ],
+        [
+          -6.269,
+          -31.7
+        ],
+        [
+          -64.6,
+          -31.7
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:30",
+        "aerial:34",
+        "pano:2e9ca732d7691873",
+        "pano:bc4fb12b3d87ba04",
+        "immersive:450",
+        "immersive:565"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "男生宿舍南侧至励志北侧横巷，与东侧横街统一Z=-34.6、5.8米宽，东端接主轴西边X=-6.269；西端仍经既有转角接场边巷和餐厅/操场门方向，不生成新环路。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "orthogonal-crossstreet",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            -64.6,
+            -34.6
+          ],
+          [
+            -6.269,
+            -34.6
+          ]
+        ],
+        "perpendicularWidth": 5.8,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            -64.6,
+            -37.6476
+          ],
+          [
+            -56.0,
+            -37.596
+          ],
+          [
+            -40.0,
+            -37.5
+          ],
+          [
+            -23.0,
+            -37.398
+          ],
+          [
+            -8.5,
+            -37.311
+          ],
+          [
+            -8.5,
+            -31.611
+          ],
+          [
+            -23.0,
+            -31.698
+          ],
+          [
+            -40.0,
+            -31.8
+          ],
+          [
+            -56.0,
+            -31.896
+          ],
+          [
+            -64.6,
+            -31.9476
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "widthEstimate": 5.8,
+      "boundaryBasis": "Common Z=-34.6 straight street; 5.8 m width estimate. Original source observations retained, not a building-edge offset."
+    },
+    {
+      "id": "boxue-east-service-lane",
+      "name": "博学楼—一层边界楼外侧巷",
+      "kind": "road",
+      "polygon": [
+        [
+          53.269999999999996,
+          -33.2
+        ],
+        [
+          56.67,
+          -33.2
+        ],
+        [
+          56.67,
+          17.0
+        ],
+        [
+          53.269999999999996,
+          17.0
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:50",
+        "aerial:52",
+        "aerial:54",
+        "immersive:70",
+        "immersive:82",
+        "user:girls-boxue-corner-connection",
+        "user:boxue-boundary-lane-straight"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "博学按用户确认的对称平面修正后，直巷改为恒中心X=54.97、净宽3.4米的估计路面，两侧留约半米肩带。南北端Z=-33.2至17保持，北端接女生横街；南端17至24接口由两馆分区重生。仅调整解释性路面，不移动边界小楼、真实原像点或原投影，不据此扩成后侧环路。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "measuredSubsections": [
+        "west shadowed step/asphalt edge, manually read in 50 s"
+      ],
+      "estimatedBoundaryUncertaintyMetres": 1.0,
+      "sourceSections": [
+        {
+          "id": "boxue-east-west-curb",
+          "seconds": 50,
+          "role": "visible_shadowed_step_to_asphalt_edge",
+          "uncertaintyPixels": 5,
+          "pixels": [
+            [
+              817,
+              332
+            ],
+            [
+              802,
+              410
+            ],
+            [
+              778,
+              548
+            ]
+          ],
+          "campusXZ": [
+            [
+              51.03045190235096,
+              -21.06961888236966
+            ],
+            [
+              51.17151809968627,
+              -10.598962942527699
+            ],
+            [
+              51.524905715296576,
+              3.787715621858247
+            ]
+          ],
+          "acceptedAsGroundControl": true,
+          "heightSensitivity": {
+            "-0.25": [
+              [
+                51.01369386555357,
+                -21.416403380739233
+              ],
+              [
+                51.15544955560253,
+                -10.894569758971656
+              ],
+              [
+                51.510564432531716,
+                3.5624269271981106
+              ]
+            ],
+            "0.25": [
+              [
+                51.04720993914835,
+                -20.722834384000087
+              ],
+              [
+                51.187586643770004,
+                -10.303356126083742
+              ],
+              [
+                51.53924699806144,
+                4.0130043165183835
+              ]
+            ]
+          }
+        },
+        {
+          "id": "boxue-east-east-margin-review",
+          "seconds": 50,
+          "role": "ambiguous_roof_or_planting_margin_not_accepted_as_ground_control",
+          "uncertaintyPixels": 5,
+          "pixels": [
+            [
+              837,
+              484
+            ],
+            [
+              809,
+              549
+            ]
+          ],
+          "campusXZ": [
+            [
+              54.65658760178412,
+              -3.210292816888469
+            ],
+            [
+              53.52237175294395,
+              3.3486662216975205
+            ]
+          ],
+          "acceptedAsGroundControl": false,
+          "heightSensitivity": {
+            "-0.25": [
+              [
+                54.65755311740894,
+                -3.4697858490847295
+              ],
+              [
+                53.51779353393739,
+                3.121231574512521
+              ]
+            ],
+            "0.25": [
+              [
+                54.6556220861593,
+                -2.950799784692201
+              ],
+              [
+                53.5269499719505,
+                3.576100868882527
+              ]
+            ]
+          }
+        }
+      ],
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "straight-parallel-global-axis",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            54.97,
+            -33.2
+          ],
+          [
+            54.97,
+            17.0
+          ]
+        ],
+        "perpendicularWidth": 3.4,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            50.94,
+            -33.2
+          ],
+          [
+            51.9527,
+            17.0
+          ],
+          [
+            56.1536,
+            17.0
+          ],
+          [
+            55.1409,
+            -33.2
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey",
+        "constantCenterX": 54.97,
+        "southEndpointXZ": [
+          54.97,
+          17.0
+        ]
+      },
+      "widthEstimate": 3.4
+    },
+    {
+      "id": "girls-boxue-east-corner-turn",
+      "name": "女生宿舍横巷转博学外巷",
+      "kind": "road",
+      "polygon": [
+        [
+          53.269999999999996,
+          -34.6
+        ],
+        [
+          56.67,
+          -34.6
+        ],
+        [
+          56.67,
+          -29.8
+        ],
+        [
+          53.269999999999996,
+          -29.8
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:60",
+        "immersive:70",
+        "user:girls-boxue-corner-connection"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "女生宿舍横街转博学—一层边界楼外巷的已确认转角，矩形转角坪随新巷边界53.27至56.67，保持北横街与南向巷道的L形通行。不扩进边界楼，不延伸到科学馆后侧。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "rectangular-junction",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            54.97,
+            -34.6
+          ],
+          [
+            54.97,
+            -29.8
+          ]
+        ],
+        "perpendicularWidth": 3.4,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            50.8,
+            -38.0
+          ],
+          [
+            56.8,
+            -38.2
+          ],
+          [
+            56.8,
+            -31.6
+          ],
+          [
+            55.6,
+            -29.8
+          ],
+          [
+            51.4,
+            -29.8
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "junctionRole": "observed-L-turn-rectangular-pad-not-new-through-route"
+    },
+    {
+      "id": "boys-dorm-sports-lane-turn",
+      "name": "男宿横巷接场边巷转角",
+      "kind": "road",
+      "polygon": [
+        [
+          -64.95,
+          -34.6
+        ],
+        [
+          -60.95,
+          -34.6
+        ],
+        [
+          -60.95,
+          -29.022
+        ],
+        [
+          -64.95,
+          -29.022
+        ]
+      ],
+      "surfaceY": 0.066,
+      "materialRole": "carriageway",
+      "evidence": [
+        "aerial:82",
+        "pano:bc4fb12b3d87ba04",
+        "immersive:535",
+        "immersive:565"
+      ],
+      "sourceData": "src/data/reconstructed-north-access.json",
+      "sourceAnnotations": "reference/spatial-layout/north-access-review/observations.json",
+      "reliability": "已确认通行关系与真实相机约束；树下边线和路宽仍为约略解释",
+      "notesZh": "男宿横街西端转场边巷的矩形短接，4米宽，南端与既有场边巷Z=-29.022共边；北端与横街重叠构成明确L角，保留餐厅/北操场门已确认路线。 原像点、原轮廓和宽度解释另存于本轮报告；规整不是重新测绘。",
+      "inferred": true,
+      "estimatedBoundaryUncertaintyMetres": 1.5,
+      "regularization": {
+        "date": "2026-10-28",
+        "form": "rectangular-junction",
+        "authorizationZh": "用户要求主干道路搞直，并允许规整直线与合理补齐遮挡短段。",
+        "mainAxisX": -2.519,
+        "mainAxisNormalWidth": 7.5,
+        "centerline": [
+          [
+            -62.95,
+            -34.6
+          ],
+          [
+            -62.95,
+            -29.022
+          ]
+        ],
+        "perpendicularWidth": 4.0,
+        "sourceMeasurementsUnchanged": true,
+        "originalPolygon": [
+          [
+            -65.2,
+            -34.0
+          ],
+          [
+            -60.0,
+            -33.9
+          ],
+          [
+            -60.0,
+            -29.0
+          ],
+          [
+            -64.4,
+            -29.0
+          ]
+        ],
+        "originalObservationArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+        "geometryStatus": "user-authorized-regularized-model-not-survey"
+      },
+      "junctionRole": "observed-L-turn-rectangular-pad-not-new-through-route"
+    }
+  ],
+  "objects": [
+    {
+      "id": "boxue-boundary-low",
+      "name": "博学外侧一层边界楼",
+      "type": "building",
+      "parts": [
+        {
+          "id": "boxue-boundary-low-main",
+          "entityId": "boxue-boundary-low",
+          "name": "博学外巷一层边界楼",
+          "kind": "low-wing",
+          "polygon": [
+            [
+              57.2,
+              -31.6
+            ],
+            [
+              64.6,
+              -31.6
+            ],
+            [
+              64.6,
+              5.2
+            ],
+            [
+              57.2,
+              5.2
+            ]
+          ],
+          "height": 3.312,
+          "baseY": 0,
+          "floors": 1,
+          "image": "aerial_f0001250.jpg",
+          "seconds": 50,
+          "outlinePixels": [
+            [
+              919,
+              250
+            ],
+            [
+              985,
+              253
+            ],
+            [
+              1000,
+              489
+            ],
+            [
+              936,
+              558
+            ],
+            [
+              815,
+              541
+            ]
+          ],
+          "evidence": [
+            "aerial:50",
+            "aerial:54",
+            "immersive:70",
+            "user:boxue-boundary-low-building"
+          ],
+          "reliability": "三维屋面高度与原帧屋缘投影；平直墙脚、檐口退距及遮挡边界含估算",
+          "notesZh": "用户确认的一层边界楼，屋面高度由38条三维轨迹支持；树遮下墙体按规整矩形解释，保持路侧净空。原不规则屋缘另存，不把投影斜边当歪墙。",
+          "regularizationSource": "src/data/structure-regularization.json"
+        }
+      ],
+      "evidence": [
+        "aerial:50",
+        "aerial:54",
+        "immersive:70",
+        "user:boxue-boundary-low-building"
+      ],
+      "reliability": "三维屋面高度与原帧屋缘投影；平直墙脚、檐口退距及遮挡边界含估算",
+      "notesZh": [
+        "一层矮楼作为校园边界。灰色平面是约3.3米高的屋面，不能当道路。仅建当前可见北段，南侧其他屋顶不自动并入。",
+        "墙脚暂按屋缘竖直外推；没有凭一侧影像推定背面通路。"
+      ]
+    }
+  ],
+  "supersededGroundFeatureIds": [
+    "star-east-short-outlet",
+    "star-west-short-outlet"
+  ],
+  "withdrawnInterpretations": [
+    {
+      "ids": [
+        "star-east-short-outlet",
+        "star-west-short-outlet"
+      ],
+      "reasonZh": "旧短支路z=-29..-23太靠教学楼北翼，未随已确认宿舍门前横巷对齐；改用两宿舍南侧真实通廊，保留原数据。"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "boxue-east-lane-south-end",
+      "questionZh": "东外巷南端是否能绕到超越楼/两馆后侧？",
+      "modeledUntilZ": 17,
+      "connectedToSouthCampus": false
+    }
+  ],
+  "limitationsZh": [
+    "隐藏树下边缘为约略解释，不能将拓扑确认当作精确路缘。",
+    "边界楼墙脚按屋缘竖直外推，檐口未缩；平屋面3.3米上下有局部坡差。",
+    "所有米值仍受全校约±15%尺度先验影响。"
+  ],
+  "crossroadsRegularization": {
+    "date": "2026-10-28",
+    "axisConvention": "campus +X east, +Z south",
+    "mainAxisX": -2.519,
+    "mainAxisNormalWidth": 7.5,
+    "crossStreetZ": -34.6,
+    "crossStreetNormalWidth": 5.8,
+    "changedFeatureIds": [
+      "north-girls-dorm-crosslane",
+      "north-boys-dorm-crosslane",
+      "girls-boxue-east-corner-turn",
+      "boys-dorm-sports-lane-turn",
+      "boxue-east-service-lane"
+    ],
+    "boxueLaneCenterX": 54.97,
+    "boxueLaneNormalWidth": 3.4,
+    "beforeSourceSha256": "1d0531f86871f1f0d8188c900d41d946df2d7734dcf46f320a3e578c70c27761",
+    "beforeArchive": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-before.json",
+    "validationReport": "reference/spatial-layout/arterial-straightening/dormitory-crossroads-validation.json",
+    "buildingPositionsChanged": false,
+    "sourceObservationPixelsChanged": false
+  }
+}

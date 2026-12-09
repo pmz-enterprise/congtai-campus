@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "recordedAt": "2026-10-26",
+  "scope": "User-confirmed identities in the supplied videos; not a survey, scale, building footprint or year-specific map",
+  "anchors": [
+    {
+      "id": "portrait-male-dormitory-032",
+      "videoId": "portrait",
+      "timesSeconds": [
+        32
+      ],
+      "entityId": "dorm-male",
+      "entityName": "男生宿舍",
+      "claim": "原“竖屏视频 · 内院复核”参考帧主体是男生宿舍的楼端外立面。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "准确宿舍占地边界",
+        "从该单帧不能推断内院或穿楼通道"
+      ]
+    },
+    {
+      "id": "immersive-athletics-fence-560",
+      "videoId": "immersive",
+      "timesSeconds": [
+        560
+      ],
+      "entityId": "athletics",
+      "entityName": "操场",
+      "claim": "原“教学楼 · 内院走廊”参考帧拍摄的是隔围网看到的操场，跑道、篮球架与球场可见。",
+      "source": "explicit-user-correction-and-frame-review"
+    },
+    {
+      "id": "library-entry-foyer",
+      "videoId": "immersive",
+      "timesSeconds": [
+        208,
+        220
+      ],
+      "entityId": "library",
+      "entityName": "图书馆",
+      "claim": "蓝玻璃弧形入口与收费台大厅是同一栋楼，后来用途变了。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "准确楼体边界",
+        "相邻爬山虎墙所属",
+        "周围道路坐标"
+      ]
+    },
+    {
+      "id": "aerial-boxue-051",
+      "videoId": "aerial",
+      "timesSeconds": [
+        51
+      ],
+      "entityId": "boxue",
+      "entityName": "博学楼",
+      "claim": "00:51 的 U 形院楼视角是博学楼。",
+      "source": "explicit-user-confirmation"
+    },
+    {
+      "id": "aerial-lizhi-063-073",
+      "videoId": "aerial",
+      "timesSeconds": [
+        63,
+        73
+      ],
+      "entityId": "lizhi",
+      "entityName": "励志楼",
+      "claim": "01:03 和 01:13 是同一栋励志楼的不同视角。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "不能把两个剪辑视角拆成两座楼",
+        "尚需几何恢复楼翼和连廊"
+      ]
+    },
+    {
+      "id": "garden-boxue-chaoyue",
+      "videoId": "aerial",
+      "timesSeconds": [
+        57.5
+      ],
+      "entityId": "garden-boxue-chaoyue",
+      "entityName": "博学楼与超越楼之间的庭园",
+      "between": [
+        "boxue",
+        "chaoyue"
+      ],
+      "claim": "00:57.5 庭园在博学楼和超越楼之间。",
+      "source": "explicit-user-confirmation"
+    },
+    {
+      "id": "garden-lizhi-shiben",
+      "videoId": "aerial",
+      "timesSeconds": [
+        68.4
+      ],
+      "entityId": "garden-lizhi-shiben",
+      "entityName": "励志楼与师本楼之间的庭园",
+      "between": [
+        "lizhi",
+        "shiben"
+      ],
+      "claim": "01:08.4 庭园在励志楼和师本楼之间。",
+      "source": "explicit-user-confirmation"
+    },
+    {
+      "id": "immersive-lizhi-courtyard-567-583",
+      "videoId": "immersive",
+      "timesSeconds": [
+        567.8,
+        575,
+        580
+      ],
+      "rangeSeconds": [
+        567.233,
+        582.833
+      ],
+      "entityId": "lizhi",
+      "entityName": "励志楼内院",
+      "claim": "主视频09:27–09:40隔金属网看到的蓝栏杆院落属于励志楼。",
+      "source": "explicit-user-confirmation-after-timecoded-image-review",
+      "evidenceImage": "artifacts/segment-audit/immersive/courtyard-location-question.jpg",
+      "doesNotEstablish": [
+        "567.233秒硬切前后存在穿行路线",
+        "与415–425秒博学楼院门为同一院落",
+        "精确内院尺寸或完整楼层数"
+      ]
+    },
+    {
+      "id": "immersive-final-garden-boxue-chaoyue",
+      "videoId": "immersive",
+      "timesSeconds": [
+        586,
+        600,
+        620
+      ],
+      "rangeSeconds": [
+        582.833,
+        623.038
+      ],
+      "entityId": "garden-boxue-chaoyue",
+      "entityName": "博学楼与超越楼之间的庭园",
+      "claim": "片尾09:46、10:00、10:20的灰墙、圆棚、红白弧形花栏与绿篱庭园，用户明确确认为博学楼与超越楼之间。",
+      "source": "explicit-user-confirmation-after-timecoded-image-review",
+      "evidenceImage": "reference/reconstruction/final-garden-question.jpg",
+      "doesNotEstablish": [
+        "582.833秒硬切前后存在直接道路连接",
+        "从励志内院直接穿行到此",
+        "准确庭园边界或单株树位"
+      ]
+    },
+    {
+      "id": "immersive-boxue-boundary-lane-070-092",
+      "videoId": "immersive",
+      "timesSeconds": [
+        70,
+        82,
+        92
+      ],
+      "entityId": "boxue",
+      "entityName": "博学楼外侧走廊与围墙矮楼",
+      "claim": "白柱廊、防盗网、台阶且上层爬满爬山虎的楼是博学楼；巷道位于博学楼与作为围墙的一层矮楼之间，不是两栋大楼之间。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "未直接确认巷道的东南西北朝向",
+        "未给定围墙矮楼准确尺寸",
+        "不能据96.533秒剪辑推断下镜头道路连接"
+      ]
+    },
+    {
+      "id": "library-science-connector-c-right",
+      "videoId": "aerial",
+      "timesSeconds": [
+        138
+      ],
+      "entityId": "library-science-connector",
+      "entityName": "图书馆后翼与科学馆退台连接区域",
+      "claim": "在A/B/C航拍标注中，用户指出C左侧仍属于图书馆后翼，候选连接小楼应在C右侧；科学馆左侧有降为三层的退台，连接小楼应为三层。",
+      "source": "explicit-user-positional-correction-and-floor-count-recollection",
+      "qualifications": [
+        "用户以“吧/应该/貌似”表达位置与层数记忆，仍需原片互证",
+        "用户明确说“其实我猜其实是联通的”，室内联通为假说，不作为已核准通道"
+      ],
+      "evidenceImage": "reference/spatial-layout/library-science-review/connection-question-138.jpg"
+    },
+    {
+      "id": "library-science-complete-wings-and-notched-join",
+      "videoId": "aerial",
+      "timesSeconds": [
+        118,
+        126,
+        138,
+        142,
+        146,
+        164
+      ],
+      "entityId": "library-science-complex",
+      "entityName": "图书馆—科学馆连续楼翼与外角缺口",
+      "claim": "用户进一步说明：图书馆后翼与科学馆之间只有一小块由小楼补齐，小楼向外的角缺一角；图书馆主体应比旧模更宽、后翼更窄，科学馆需要补全自身变层高的连续楼翼，不能把它们拆成其他建筑。",
+      "source": "explicit-user-overall-geometry-correction",
+      "qualifications": [
+        "用户对“即使没有小楼，两馆角也貌似可以碰上”保留估计语气，用于检查整体邻接尺度",
+        "用户确认的是整体外形与归属；精确尺寸、遮挡接缝和室内通行未给出"
+      ],
+      "implementation": "以完整连续楼翼为建模对象；保留原始可见屋面片/遮挡截止线，组装时利用实际墙面与用户拓扑作解释性延拓；连接段保留外侧切角，不填露天前场。"
+    },
+    {
+      "id": "library-main-multiple-sections",
+      "videoId": "aerial",
+      "timesSeconds": [
+        40,
+        42,
+        118,
+        138,
+        146,
+        154
+      ],
+      "entityId": "library",
+      "entityName": "图书馆主体分段",
+      "claim": "用户进一步指出图书馆主体本身不是一整块，树冠遮挡使各楼段容易被误并；需要仔细区分真实楼体与遮挡。",
+      "source": "explicit-user-shape-correction",
+      "implementation": "分辨弧厅、带窗直翼、树侧内横翼、窄后返翼；屋上格架围墙/梁与楼梯筒另列。不得只加宽一个整体棱柱或凭屋面颜色补退台。"
+    },
+    {
+      "id": "girls-boxue-corner-connection",
+      "videoId": "immersive",
+      "timesSeconds": [
+        36,
+        50,
+        60,
+        70,
+        82,
+        92
+      ],
+      "entityId": "boxue-north-east-access",
+      "entityName": "女生宿舍横巷与博学外侧巷",
+      "claim": "用户确认：主片36–60秒先走在女生宿舍与博学楼之间，再绕博学楼转角进入70–92秒博学楼与一层矮楼之间的巷道；两路相连。",
+      "source": "explicit-user-photo-panorama-comparison-2026-10-27",
+      "questionImage": "artifacts/road-network-review/questions/girls-dorm-boxue-lane-question.jpg",
+      "qualifications": [
+        "旧记录把36–96秒全部归为矮楼巷过度传播，按转弯前后分开。",
+        "只确认两段楼属及转角通行，不含准确路宽、边界坐标或巷道南端是否绕通其他楼。"
+      ]
+    },
+    {
+      "id": "sports-passage-south-of-stand",
+      "videoId": "panorama",
+      "entityId": "lab-ground-passage",
+      "entityName": "场边楼穿楼操场通道",
+      "claim": "用户确认：全景46dc白瓷砖、圆柱和铁门的通道在看台南侧。",
+      "source": "explicit-user-comparison-2026-10-27",
+      "questionImage": "reference/spatial-layout/sports-access-review/passage-location-question.jpg",
+      "qualifications": [
+        "按校园世界南向定位；不能将抬高看台整跨误挖为地面通道。",
+        "门洞宽高和相对看台的精确距离仍须原图估计。"
+      ]
+    },
+    {
+      "id": "boxue-east-lane-ends-at-library",
+      "videoId": "aerial-and-immersive",
+      "entityId": "east-boundary-access",
+      "entityName": "博学东外巷南端",
+      "claim": "用户确认：这条巷道最多到图书馆，并指出目前layout仍有问题。",
+      "source": "explicit-user-topology-and-layout-correction-2026-10-27",
+      "questionImage": "artifacts/road-network-review/questions/east-boundary-lane-south-connection-question.jpg",
+      "qualifications": [
+        "不得据此生成绕往科学馆后侧的环路。",
+        "图书馆具体哪段墙/入口为巷端仍以多视角影像核对，不将旧建筑包络当位置真值。"
+      ]
+    },
+    {
+      "id": "boxue-lizhi-blue-galleries-too-short",
+      "entityId": "boxue-and-lizhi-galleries",
+      "entityName": "博学与励志蓝栏杆连廊",
+      "claim": "用户指出连廊比现模长，要求对照地面漫游和航拍，并在区分白栏桥、博学蓝栏廊和励志蓝栏廊的提问中回复“2和3”，确认本轮目标为博学、励志两处。",
+      "source": "explicit-user-scope-confirmation-2026-10-27",
+      "doesNotEstablish": [
+        "没有提供精确长度、层高或放大倍率",
+        "不能由此整体缩放楼体或移动原相机"
+      ]
+    },
+    {
+      "id": "boxue-boundary-lane-straight",
+      "entityId": "boxue-east-service-lane",
+      "entityName": "博学楼与围墙一层小楼之间的路",
+      "claim": "用户明确要求把博学楼和小楼之间的路搞直；上一句关于颜色偏亮的表述已撤回。",
+      "source": "explicit-user-geometry-correction-2026-10-28",
+      "doesNotEstablish": [
+        "没有提供精确路宽或现场坐标",
+        "没有要求改变北侧转弯或延伸科学馆后侧通路"
+      ]
+    },
+    {
+      "id": "north-sports-white-school-building",
+      "entityId": "north-sports-white-building",
+      "entityName": "操场北侧白楼（用途待核）",
+      "claim": "用户确认：学生餐厅西侧、面向操场的A白楼也属于学校，具体用途不知道。",
+      "source": "explicit-user-building-ownership-confirmation-2026-10-28",
+      "questionImage": "reference/spatial-layout/north-sports-review/white-building-identity-question.jpg",
+      "doesNotEstablish": [
+        "没有确认用途或楼名",
+        "层数由原片另行核对为三层，不将早先提问误写的四层视为用户确认",
+        "没有提供精确占地或层高"
+      ]
+    },
+    {
+      "id": "science-avenue-rectangular-foyer",
+      "entityId": "science",
+      "entityName": "科学馆与主大道",
+      "claim": "主路应正对科学馆；前厅主体是矩形，只有最前面是拱形，应一起修正。",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未给精确前厅宽深或弧厅半径",
+        "不要求移动原始测量点或相机"
+      ]
+    },
+    {
+      "id": "boxue-lizhi-bilateral-plan",
+      "entityId": "boxue-and-lizhi",
+      "entityName": "博学楼与励志楼",
+      "claim": "两楼形状和位置应大体对称；博学楼也应与励志一样缺角，且从中间进门。",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "doesNotEstablish": [
+        "平面对称不证明楼高、屋面及楼梯也完全相同",
+        "未给退角的精确尺寸"
+      ]
+    },
+    {
+      "id": "dormitories-common-dimensions",
+      "entityId": "dormitory-pair",
+      "entityName": "男女宿舍",
+      "claim": "两栋宿舍楼大小应该一样。",
+      "source": "explicit-user-layout-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未提供实际长宽高",
+        "未要求两栋宿舍位置也完全镜像"
+      ]
+    },
+    {
+      "id": "science-continuous-main-east-descending",
+      "entityId": "science",
+      "entityName": "科学馆主楼及东侧退台",
+      "claim": "用户再次确认主楼结构较简单，是同一栋连续楼体，仅东侧阶梯式减少层数；与图书馆相接的角落有缺角楼。",
+      "source": "explicit-user-geometry-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未给三层段具体屋高或新增楼层",
+        "缺角尺寸与被树遮住的室内联通仍未实测"
+      ]
+    },
+    {
+      "id": "science-curtain-window-spacing",
+      "entityId": "science",
+      "entityName": "科学馆主立面窗列",
+      "claim": "用户确认本轮玻璃问题是中央竖向玻璃与旁边普通窗挤在一起或重叠。",
+      "source": "explicit-user-clarification-2026-10-28",
+      "doesNotEstablish": [
+        "未要求扩大玻璃Y范围或重新改变前厅形状"
+      ]
+    },
+    {
+      "id": "science-equal-width-aerial-124-window-bays",
+      "entityId": "science",
+      "entityName": "科学馆恒宽退台与窗列",
+      "claim": "用户指出左侧退台楼宽没有变，要求仔细数窗并分析航拍视频02:04左右；原口述主漫游时码已更正为航拍。",
+      "source": "explicit-user-width-correction-and-timecode-clarification-2026-10-28",
+      "doesNotEstablish": [
+        "没有提供绝对进深或精确退台界线",
+        "树挡端部与背面窗列仍需区分可见与估计"
+      ]
+    },
+    {
+      "id": "science-rear-local-lowered-roofs",
+      "entityId": "science",
+      "entityName": "科学馆背侧局部低屋面",
+      "claim": "用户明确从校门看过去为科学馆正面，最高处和退台背面各有一小部分比旁边低，要求继续细看。",
+      "source": "explicit-user-rear-roof-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未给每处准确位置尺寸或降高",
+        "不推翻正面窗列与完整楼脚进深"
+      ]
+    },
+    {
+      "id": "second-storey-southward-continuous-links",
+      "entityId": "teaching-elevated-links",
+      "entityName": "励志—师本、博学—超越二楼连廊",
+      "claim": "用户确认现有两层连廊正确；约二楼离地3.5米的步行层继续延伸，分别连接师本楼和超越楼，人不用下到地面一楼。",
+      "source": "explicit-user-topology-and-height-confirmation-2026-10-28",
+      "doesNotEstablish": [
+        "未提供门位、桥宽、柱距及精确路线",
+        "不推造邻楼内部房间或通往其它楼的路线"
+      ]
+    },
+    {
+      "id": "straight-exterior-gallery-connections",
+      "entityId": "teaching-elevated-links",
+      "entityName": "同轴直连廊与南楼外接台",
+      "claim": "用户纠正连廊与原连廊接起后也是直的；与师本/超越在楼体外侧接合，两楼正常走廊在中间，不应在楼体上打洞。",
+      "source": "explicit-user-geometry-and-connection-correction-2026-10-28",
+      "doesNotEstablish": [
+        "未指定平台的精确宽深",
+        "超越端门外观仍受树影遮挡"
+      ]
+    },
+    {
+      "id": "south-teaching-narrow-ends-fewer-windows",
+      "source": "explicit-user-correction-2026-10-28",
+      "claim": "用户记忆中超越/师本的侧面窗没有那么多；范围答复1和2，指主大道窄端面和二楼连廊外侧窄端面。",
+      "doesNotEstablish": [
+        "未给精确外端窗数，不能从整栋有窗推广到四端同样五列。"
+      ]
+    },
+    {
+      "id": "boxue-lizhi-gallery-no-through-exterior",
+      "entityIds": [
+        "boxue",
+        "lizhi"
+      ],
+      "entityName": "博学楼、励志楼的侧翼与主横楼连接",
+      "confirmedAt": "2026-10-31",
+      "claim": "用户澄清：实际建筑不应打穿。主路侧外墙保持完整，不把此前“直通主路一侧”的答复解释为穿透整栋主横楼的新出口。",
+      "source": "explicit-user-correction",
+      "supersedesInterpretation": "four-floor full-depth tunnels from courtyard galleries through the main-road facade",
+      "doesNotEstablish": [
+        "连接口后方的实际室内走向",
+        "局部入口的准确进深",
+        "新外立面出口、外侧平台或阳台"
+      ]
+    },
+    {
+      "id": "boxue-lizhi-innermost-classroom-openings",
+      "confirmedAt": "2026-10-31",
+      "entityIds": [
+        "boxue",
+        "lizhi"
+      ],
+      "claim": "用户确认本轮调整的是两侧楼翼最靠主横楼、部分藏在连接处里的那间教室，窗户与门需随三外窗一间教室的完整房间布置调整。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "门窗准确米制尺寸",
+        "完整室内隔墙或更深处走廊去向",
+        "穿透主路侧外墙的新通道"
+      ]
+    },
+    {
+      "id": "teaching-classrooms-separated-with-partitions",
+      "confirmedAt": "2026-11-01",
+      "entityIds": [
+        "boxue",
+        "lizhi"
+      ],
+      "claim": "用户要求把每间教室的房间隔离开；实现沿用此前确认的三外窗一教室，四侧翼四层共48间，加入真实房间空腔和共享隔墙。",
+      "source": "explicit-user-request-with-existing-classroom-boundary-constraints",
+      "doesNotEstablish": [
+        "墙厚、楼板厚度及室内净高的实测值",
+        "主横楼其他教室的房间分界",
+        "打穿主路侧外墙的新通道"
+      ]
+    },
+    {
+      "id": "teaching-galleries-platforms-green",
+      "confirmedAt": "2026-11-01",
+      "entityIds": [
+        "boxue",
+        "lizhi",
+        "shiben",
+        "chaoyue"
+      ],
+      "claim": "用户确认教学楼部分的走廊和平台应该都是绿色；按可步行顶面着色，沿用原有楼梯绿色。",
+      "source": "explicit-user-confirmation",
+      "doesNotEstablish": [
+        "屋面也为绿色",
+        "改变楼板高度、厚度或道路与建筑布局"
+      ]
+    },
+    {
+      "id": "external-welded-steel-stair-blue",
+      "confirmedAt": "2026-11-01",
+      "entityIds": [
+        "boxue",
+        "lizhi"
+      ],
+      "claim": "用户进一步纠正外挂楼梯为蓝色；三至四楼钢梯及其钢制转台、接台改蓝，原楼体绿色走廊和平台保持。",
+      "source": "explicit-user-correction",
+      "supersedesInterpretation": "Paint external welded steel stair treads green together with concrete stairs."
+    }
+  ],
+  "pendingCrossVideoLinks": [],
+  "reviewedCrossVideoLinks": [
+    {
+      "from": "immersive:114–145",
+      "to": "aerial:68.4",
+      "entityId": "garden-lizhi-shiben",
+      "basis": "V形白支柱、马赛克锥体、深色木廊架及爬山虎墙多特征一致；航拍位置为用户确认，地面对应为视觉核对。"
+    },
+    {
+      "from": "immersive:327–375",
+      "to": "aerial:57.5",
+      "entityId": "garden-boxue-chaoyue",
+      "basis": "三片不同高低的圆顶遮棚、孔子像及方形铺地多特征一致；航拍位置为用户确认，地面对应为视觉核对。"
+    },
+    {
+      "from": "portrait:3",
+      "to": "portrait:32",
+      "entityId": "dorm-male",
+      "basis": "相同“为历史开篇”端墙、窗列、台阶及低门房；通过0–22秒连续镜头、航拍和南向上示意图，定位为北门内主轴线西侧独立长楼的高可信定性候选，未解相机到地图。",
+      "evidence": "reference/male-dorm-location/evidence.json"
+    }
+  ]
+}

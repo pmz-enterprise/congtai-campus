@@ -1,0 +1,7 @@
+{
+  "endpoint": "",
+  "maxFiles": 10,
+  "maxFileSizeMB": 25,
+  "githubRepo": "pmz-enterprise/congtai-campus",
+  "fallbackEmail": "2059982477@qq.com"
+}

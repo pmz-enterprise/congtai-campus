@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-28",
+  "userRequestZh": "网页优先，主干道路搞直；本轮不更新Blender。",
+  "centerlineXZ": [
+    [
+      -2.519,
+      -95.8
+    ],
+    [
+      -2.519,
+      73.3
+    ]
+  ],
+  "constantAvenueWidth": 7.5,
+  "footwayWidth": 2.7,
+  "islandCenterPreserved": [
+    -2.5623415716887092,
+    -38.262506190113754
+  ],
+  "islandRadiusPreserved": 2.846534946356901,
+  "islandLocalOuterWidth": 13.1,
+  "dimensionStatus": "Photo-informed layout estimates, not a survey"
+}

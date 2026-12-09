@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "coordinatePolicy": "视频多视图校园坐标保留；全景仅补充同物件构造、立面可见分格，不由cube面名推断校园方位。",
+  "tourUrl": "http://www.cm720.com/tour/201998c0555be124",
+  "metricUncertainty": "全校尺度仍约±15%；窗宽、栏杆、梁厚与未精测构件尺寸是照片参照估计。",
+  "observations": [
+    {
+      "id": "science-north-facade-windows",
+      "entityId": "science",
+      "partId": "science-main",
+      "sourceIds": [
+        "aerial:164",
+        "aerial:118",
+        "immersive:165",
+        "panorama:46d527f0fd082167:l"
+      ],
+      "sourceFile": "artifacts/group-sfm/aerial-campus-coarse/images/aerial_f0004100.jpg",
+      "wallEdge": [
+        2,
+        3
+      ],
+      "columnsCampusX": [
+        18.147,
+        14.873,
+        11.391,
+        8.029,
+        4.556,
+        1.088,
+        -9.225,
+        -12.686,
+        -16.185,
+        -19.728,
+        -23.212,
+        -26.523
+      ],
+      "topRowPixels": [
+        [
+          110,
+          434
+        ],
+        [
+          185,
+          434
+        ],
+        [
+          265,
+          436
+        ],
+        [
+          342,
+          438
+        ],
+        [
+          421,
+          437
+        ],
+        [
+          500,
+          437
+        ],
+        [
+          735,
+          438
+        ],
+        [
+          814,
+          438
+        ],
+        [
+          894,
+          438
+        ],
+        [
+          975,
+          439
+        ],
+        [
+          1055,
+          439
+        ],
+        [
+          1131,
+          440
+        ]
+      ],
+      "rowCentersY": [
+        1.92,
+        5.12,
+        8.65,
+        12.45
+      ],
+      "windowSizeEstimate": [
+        1.62,
+        1.83
+      ],
+      "centralCurtainX": [
+        -6.29,
+        -1.09
+      ],
+      "centralCurtainY": [
+        3.55,
+        12.35
+      ],
+      "notesZh": "主楼北墙中央竖玻璃两侧各6列、4排窗；源相机射线与现墙面相交量得中心坐标。最低中央位置被门厅遮挡，不重复铺普通窗。全景门厅外站支持入口方向，四层窗数主要由航拍确认。窗宽和框厚估算。"
+    },
+    {
+      "id": "science-open-glass-atrium",
+      "entityId": "science",
+      "partId": "science-entry",
+      "sourceIds": [
+        "aerial:118",
+        "aerial:138",
+        "immersive:190",
+        "immersive:194",
+        "panorama:f9e5567f855fab44:f",
+        "panorama:f9e5567f855fab44:u",
+        "panorama:46d527f0fd082167:l"
+      ],
+      "panoramaFiles": [
+        "reference/panorama/cm720-201998c0555be124/scenes/f9e5567f855fab44/l3/pano_f.png",
+        "reference/panorama/cm720-201998c0555be124/scenes/f9e5567f855fab44/l3/pano_u.png"
+      ],
+      "skylightXZ": [
+        -9.65,
+        1.1,
+        80.8,
+        97.25
+      ],
+      "roofTopY": 5.971,
+      "roofFrameEstimate": {
+        "crossBays": 4,
+        "longitudinalBays": 8,
+        "memberWidth": 0.065,
+        "trussDepth": 0.58
+      },
+      "notesZh": "原站‘科学馆’是同视频闭栅门后可窥见的采光门厅内部。银灰三角桁架、灰白方柱、蓝色上横窗和曲面门厅属于同物件；采用同原footprint的开敞替代，不保留不透明实心盒。网格数量、柱距和截面为估计；未推建主楼内部楼梯/房间。"
+    },
+    {
+      "id": "library-curved-blue-glass",
+      "entityId": "library",
+      "partId": "library-curved-entrance",
+      "sourceIds": [
+        "aerial:146",
+        "aerial:154",
+        "immersive:205",
+        "panorama:46d527f0fd082167:b",
+        "user:2026-10-26"
+      ],
+      "curveVertexRange": [
+        1,
+        4
+      ],
+      "glazingY": [
+        0.85,
+        9.48
+      ],
+      "notesZh": "半侧蓝玻璃由146秒源投影顶点1→4及全景b面同一弧厅确认，另一半为白字墙，不整楼旋转/镜像。大窗框、下部入口栅门按实景分开；内部空间仍不推建。"
+    },
+    {
+      "id": "library-straight-window-bays",
+      "entityId": "library",
+      "partId": "library-front-long-wing",
+      "sourceIds": [
+        "aerial:118",
+        "aerial:146",
+        "aerial:154"
+      ],
+      "rowCentersY": [
+        2.0,
+        5.5,
+        9.0
+      ],
+      "columnsCampusX": [
+        35.3,
+        42.15,
+        49.0
+      ],
+      "windowSizeEstimate": [
+        5.1,
+        2.05
+      ],
+      "notesZh": "118秒直翼明确3个宽窗跨；左端开口/阳台与靠弧厅凸楼梯筒不当普通第四列窗。下排局部被邻楼遮挡，尺寸及重复层位按146/154可见立面估计，不据单张树影添加错层。"
+    },
+    {
+      "id": "teaching-courtyard-blue-rails",
+      "entityIds": [
+        "boxue",
+        "lizhi"
+      ],
+      "sourceIds": [
+        "panorama:9461803bf8443b52:f",
+        "panorama:9461803bf8443b52:b",
+        "panorama:63922959c3819dc9:f",
+        "panorama:48fdd1c6f6be0134:f",
+        "immersive:415",
+        "immersive:567.27",
+        "aerial:52",
+        "aerial:72"
+      ],
+      "railHeightEstimate": 1.0,
+      "barSpacingEstimate": 0.17,
+      "notesZh": "全景和地面视频确认高翼三层内廊栏杆、两座低前跨的内外长栏及可通行露台。低跨在高廊接入口留栏杆缺口；独立角板不横加栏杆。高翼屋顶不加蓝栏；励志低跨二层改开廊。端部与转台细化见src/data/gallery-refinements.json。",
+      "observedLowTerraces": [
+        {
+          "partId": "boxue-low-front-gallery",
+          "sourceId": "panorama:9461803bf8443b52:f"
+        },
+        {
+          "partId": "lizhi-low-front-wing",
+          "sourceId": "panorama:48fdd1c6f6be0134:b"
+        }
+      ],
+      "previousCourtyardOnlyPolicyZh": "全景博学/励志站与视频分别显示同型蓝栏杆、白楼板、开敞院落。只沿既有开廊的院落侧生成栏杆，不增加跨院连桥，不用栏板封闭院落；高度与竖杆间距为估计。 高翼只在3条上层通行楼板设栏，白色顶檐不加屋顶栏杆；25站f面及28站b面明确低前跨顶上为可通行露台，因此仅boxue-low-front-gallery/lizhi-low-front-wing保留低露台栏杆。",
+      "galleryRefinementSource": "src/data/gallery-refinements.json"
+    }
+  ],
+  "notImplemented": [
+    "全景室内楼梯/房间尚未得到校园统一外参，不生成内部路线。",
+    "其余27站尚未通过统一坐标定位，不将各站所见细节铺满全校。",
+    "窗户以有立体窗框的玻璃面表达；普通实墙窗洞未作全楼布尔开孔。"
+  ]
+}

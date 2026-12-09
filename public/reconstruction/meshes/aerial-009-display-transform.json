@@ -1,0 +1,301 @@
+{
+  "method": "Manual visible white roof ROI projection + depth visibility + balanced RANSAC/SVD; camera-above sign; proper rigid display transform",
+  "referenceImage": "aerial_f0001276.jpg",
+  "referenceSeconds": 51.04,
+  "roofROIs": [
+    {
+      "id": "near-upper-wing",
+      "polygonPixels": [
+        [
+          351,
+          301
+        ],
+        [
+          567,
+          326
+        ],
+        [
+          549,
+          357
+        ],
+        [
+          336,
+          328
+        ]
+      ]
+    },
+    {
+      "id": "left-upper-connection",
+      "polygonPixels": [
+        [
+          475,
+          143
+        ],
+        [
+          531,
+          162
+        ],
+        [
+          391,
+          258
+        ],
+        [
+          337,
+          254
+        ]
+      ]
+    },
+    {
+      "id": "far-upper-wing",
+      "polygonPixels": [
+        [
+          554,
+          143
+        ],
+        [
+          703,
+          159
+        ],
+        [
+          695,
+          179
+        ],
+        [
+          552,
+          165
+        ]
+      ]
+    }
+  ],
+  "roofFit": {
+    "normalSource": [
+      0.014030546541377776,
+      -0.8048495974926713,
+      -0.5933129605694075
+    ],
+    "offsetSource": 11.381214941444002,
+    "centroidSource": [
+      -2.320407586740348,
+      -3.146465591028274,
+      23.3958986939121
+    ],
+    "fitSource": "Actual 51.04s reference-image multiview SIFT tracks inside manually selected white roof ROIs; track>=4, mean reprojection<=1px",
+    "observedSparseCandidates": 52,
+    "observedSparseInliers": 33,
+    "observedPointIds": [
+      12870,
+      9204,
+      591,
+      592,
+      22338,
+      8686,
+      1045,
+      14930,
+      3090,
+      1057,
+      11634,
+      8848,
+      7214,
+      3835,
+      9942,
+      6849,
+      2218,
+      7865,
+      11925,
+      13826,
+      16519,
+      19231,
+      14247,
+      2892,
+      8474,
+      2212,
+      19634,
+      7354,
+      2250,
+      7,
+      8,
+      4562,
+      14838,
+      7140,
+      991,
+      993,
+      509,
+      8097,
+      5138,
+      3479,
+      3438,
+      3758,
+      14196,
+      7209,
+      15430,
+      1766,
+      2909,
+      4539,
+      8287,
+      12069,
+      11398,
+      6641
+    ],
+    "observedInlierPointIds": [
+      12870,
+      591,
+      592,
+      1045,
+      3090,
+      1057,
+      11634,
+      8848,
+      7214,
+      3835,
+      9942,
+      6849,
+      2218,
+      7865,
+      11925,
+      2892,
+      8474,
+      19634,
+      2250,
+      7,
+      8,
+      4562,
+      991,
+      993,
+      509,
+      5138,
+      7209,
+      15430,
+      2909,
+      4539,
+      12069,
+      11398,
+      6641
+    ],
+    "observedPatchDiagnostics": [
+      {
+        "id": "near-upper-wing",
+        "observedPointCount": 14,
+        "inlierFraction": 0.7142857142857143,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.02742180184517906,
+          "p95": 0.12585350633326822,
+          "p99": 0.15421356133356243,
+          "maximum": 0.16130357508363602
+        }
+      },
+      {
+        "id": "left-upper-connection",
+        "observedPointCount": 32,
+        "inlierFraction": 0.59375,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.025481751097105487,
+          "p95": 0.1300311456387212,
+          "p99": 0.1661904766974743,
+          "maximum": 0.17757528431019587
+        }
+      },
+      {
+        "id": "far-upper-wing",
+        "observedPointCount": 6,
+        "inlierFraction": 0.8333333333333334,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.011348685579314122,
+          "p95": 0.09681716463656675,
+          "p99": 0.11867573520541967,
+          "maximum": 0.12414037784763288
+        }
+      }
+    ],
+    "denseCrossCheckNormalAgreementDegrees": 0.7028799004732956,
+    "denseBalancedCandidateCount": 22564,
+    "denseInlierCount": 11838,
+    "distanceThresholdLocalUnits": 0.037024719098898096,
+    "cameraSignedHeightAboveRoofLocalUnits": 10.993030842167155,
+    "patches": [
+      {
+        "id": "near-upper-wing",
+        "selectedDensePoints": 8352,
+        "fitInlierFraction": 0.3818247126436782,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.04764741293800867,
+          "p95": 0.1283750468924632,
+          "p99": 0.18188818423742417,
+          "maximum": 0.3510832269028583
+        },
+        "independentPatchNormalAngleDegrees": 1.796977475796047
+      },
+      {
+        "id": "left-upper-connection",
+        "selectedDensePoints": 10694,
+        "fitInlierFraction": 0.2442491116513933,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.06580296834169275,
+          "p95": 0.15385471933521572,
+          "p99": 0.22502157872244355,
+          "maximum": 0.7406132639096104
+        },
+        "independentPatchNormalAngleDegrees": 0.5181622845829577
+      },
+      {
+        "id": "far-upper-wing",
+        "selectedDensePoints": 4212,
+        "fitInlierFraction": 0.3157644824311491,
+        "absolutePlaneResidualLocalUnits": {
+          "median": 0.0589619018963532,
+          "p95": 0.14782829921165241,
+          "p99": 0.22975646610252895,
+          "maximum": 0.36148452261566
+        },
+        "independentPatchNormalAngleDegrees": 3.7207528587930105
+      }
+    ],
+    "denseDiagnosticWarning": "Dense points merely projecting into a roof ROI can include occluded/incorrect-depth surfaces. Off-plane long tails are retained; no roof points or mesh surfaces have been corrected."
+  },
+  "transformConvention": "display_point = displayFromColmap[:3,:3] @ source_point + displayFromColmap[:3,3]",
+  "displayFromColmap": [
+    [
+      0.92430958581324,
+      0.23676534235977043,
+      -0.2993225053867776,
+      9.892667991137925
+    ],
+    [
+      0.014030546541377776,
+      -0.8048495974926713,
+      -0.5933129605694075,
+      11.381214941444002
+    ],
+    [
+      -0.38138554421675064,
+      0.5442051984988253,
+      -0.7472521452557679,
+      18.309988510474053
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "rotationDeterminant": 1.0,
+  "scale": 1,
+  "absoluteScaleKnown": false,
+  "georeferenced": false,
+  "yUp": true,
+  "originPolicy": "Fitted roof centroid, roof Y=0; not ground level",
+  "yawPolicy": "Across-roof photographed line, not north or any campus bearing",
+  "sourceMesh": "observed-surfaces.ply",
+  "sourceMeshVertices": 1658216,
+  "sourceMeshTriangles": 2802975,
+  "sourceSurfacePolicy": "Observed open surfaces. No Poisson closing, no invented building backfaces, no ground-coordinate placement.",
+  "uprightGLB": {
+    "path": "observed-surfaces-upright.glb",
+    "written": true,
+    "vertices": 1658216,
+    "triangles": 2802975,
+    "geometryChanged": false,
+    "transformBaked": true,
+    "packagingReport": "observed-surfaces-upright.packaging.json"
+  }
+}

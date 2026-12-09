@@ -1,0 +1,995 @@
+{
+  "schemaVersion": "visible-gardens-1.0",
+  "sourceTransform": {
+    "scale": 18.41995882061883,
+    "rotation": [
+      [
+        -0.992714794277515,
+        0.013409325310528958,
+        0.11973941380041783
+      ],
+      [
+        -0.07043092346217145,
+        -0.870900499746988,
+        -0.4863864765397081
+      ],
+      [
+        0.09775900082763239,
+        -0.49127640848626425,
+        0.8655002416071416
+      ]
+    ],
+    "translation": [
+      -25.47296714301101,
+      54.295715444208795,
+      37.16260738902933
+    ]
+  },
+  "coordinateSystem": {
+    "x": "east, determined by field axis and independently identified Boxue east of Lizhi",
+    "y": "up, dominant observed ground plane normal",
+    "z": "south, orthogonal right-handed field axis",
+    "groundY": 0,
+    "origin": "ground projection of midpoint of the two U-building visible sparse anchors"
+  },
+  "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+  "status": "garden-a-visible-ground-reviewed-garden-b-metric-location-pending",
+  "limitationsZh": [
+    "只保留源片真正可见的铺地/绿化小块和边线，空白不代表现场没有种植。",
+    "0m铺地、0.1m台缘和0.55m绿篱顶是不同平面；绿篱高度不是实测。",
+    "A棚候选顶高尚未通过独立视差验证，模块默认关闭；外观身份可靠不能替代米制定位。",
+    "B近俯视镜头的原SfM和固定标定PnP均未取得可靠位姿，保留原像素，不复制A的几何到B。"
+  ],
+  "gardens": [
+    {
+      "id": "garden-lizhi-shiben",
+      "name": "励志—师本庭园",
+      "type": "garden",
+      "positionStatus": "registered-aerial-visible-ground",
+      "evidence": [
+        "aerial:68",
+        "aerial:68.4",
+        "immersive:120",
+        "immersive:138",
+        "pano:15f56832827668b7",
+        "user:2026-10-26:garden-aerial-identities"
+      ],
+      "features": [
+        {
+          "id": "garden-a-east-visible-walk",
+          "kind": "walkway",
+          "planeY": 0,
+          "pixels": [
+            [
+              728,
+              247
+            ],
+            [
+              805,
+              224
+            ],
+            [
+              831,
+              228
+            ],
+            [
+              887,
+              245
+            ],
+            [
+              835,
+              266
+            ],
+            [
+              786,
+              275
+            ],
+            [
+              754,
+              304
+            ],
+            [
+              742,
+              358
+            ],
+            [
+              728,
+              392
+            ],
+            [
+              712,
+              403
+            ],
+            [
+              721,
+              350
+            ],
+            [
+              727,
+              294
+            ]
+          ],
+          "noteZh": "仅画三角棚右侧实际露出的六边砖铺地；西侧树冠及棚顶下方未补成完整环路。",
+          "polygon": [
+            [
+              -46.319,
+              22.61
+            ],
+            [
+              -50.211,
+              21.742
+            ],
+            [
+              -51.202,
+              20.926
+            ],
+            [
+              -53.086,
+              18.81
+            ],
+            [
+              -50.31,
+              19.166
+            ],
+            [
+              -48.008,
+              19.966
+            ],
+            [
+              -45.896,
+              19.487
+            ],
+            [
+              -44.0,
+              17.482
+            ],
+            [
+              -42.568,
+              16.399
+            ],
+            [
+              -41.643,
+              16.321
+            ],
+            [
+              -43.338,
+              18.318
+            ],
+            [
+              -45.032,
+              20.571
+            ]
+          ],
+          "sourceImage": "aerial_f0001700.jpg",
+          "sourceSeconds": 68,
+          "sourceImageSize": [
+            1280,
+            720
+          ],
+          "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+          "entityId": "garden-lizhi-shiben",
+          "evidence": [
+            "aerial:68",
+            "aerial:68.4",
+            "immersive:120",
+            "immersive:138",
+            "pano:15f56832827668b7",
+            "user:2026-10-26:garden-aerial-identities"
+          ],
+          "confidence": "visible-source-partial-boundary",
+          "reliabilityZh": "真实已注册航拍相机反投；地面/植被高度为分开注明的平面假设。尺度整体约±15%，近树边界另有遮挡误差。",
+          "heightSensitivity": {
+            "minus025m": [
+              [
+                -46.384,
+                22.68
+              ],
+              [
+                -50.297,
+                21.808
+              ],
+              [
+                -51.293,
+                20.987
+              ],
+              [
+                -53.188,
+                18.86
+              ],
+              [
+                -50.396,
+                19.218
+              ],
+              [
+                -48.082,
+                20.023
+              ],
+              [
+                -45.959,
+                19.541
+              ],
+              [
+                -44.052,
+                17.525
+              ],
+              [
+                -42.613,
+                16.436
+              ],
+              [
+                -41.683,
+                16.358
+              ],
+              [
+                -43.388,
+                18.366
+              ],
+              [
+                -45.09,
+                20.631
+              ]
+            ],
+            "plus025m": [
+              [
+                -46.254,
+                22.54
+              ],
+              [
+                -50.125,
+                21.676
+              ],
+              [
+                -51.111,
+                20.864
+              ],
+              [
+                -52.985,
+                18.76
+              ],
+              [
+                -50.223,
+                19.114
+              ],
+              [
+                -47.933,
+                19.91
+              ],
+              [
+                -45.833,
+                19.434
+              ],
+              [
+                -43.947,
+                17.439
+              ],
+              [
+                -42.523,
+                16.361
+              ],
+              [
+                -41.603,
+                16.285
+              ],
+              [
+                -43.289,
+                18.271
+              ],
+              [
+                -44.973,
+                20.512
+              ]
+            ]
+          }
+        },
+        {
+          "id": "garden-a-platform-visible-rim",
+          "kind": "platform",
+          "planeY": 0.1,
+          "pixels": [
+            [
+              705,
+              352
+            ],
+            [
+              720,
+              345
+            ],
+            [
+              729,
+              358
+            ],
+            [
+              725,
+              374
+            ],
+            [
+              712,
+              391
+            ],
+            [
+              695,
+              403
+            ],
+            [
+              675,
+              404
+            ],
+            [
+              655,
+              392
+            ],
+            [
+              648,
+              383
+            ],
+            [
+              667,
+              389
+            ],
+            [
+              690,
+              386
+            ],
+            [
+              700,
+              373
+            ]
+          ],
+          "noteZh": "三角棚前侧可见低地坪边缘，局部枝条遮挡；Y0.10m是台缘近地估计，不是棚顶。",
+          "polygon": [
+            [
+              -42.61,
+              18.595
+            ],
+            [
+              -43.404,
+              18.534
+            ],
+            [
+              -43.445,
+              17.773
+            ],
+            [
+              -42.877,
+              17.2
+            ],
+            [
+              -41.923,
+              16.801
+            ],
+            [
+              -40.936,
+              16.705
+            ],
+            [
+              -40.099,
+              17.133
+            ],
+            [
+              -39.576,
+              18.101
+            ],
+            [
+              -39.508,
+              18.642
+            ],
+            [
+              -40.138,
+              17.943
+            ],
+            [
+              -41.149,
+              17.526
+            ],
+            [
+              -41.88,
+              17.832
+            ]
+          ],
+          "sourceImage": "aerial_f0001700.jpg",
+          "sourceSeconds": 68,
+          "sourceImageSize": [
+            1280,
+            720
+          ],
+          "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+          "entityId": "garden-lizhi-shiben",
+          "evidence": [
+            "aerial:68",
+            "aerial:68.4",
+            "immersive:120",
+            "immersive:138",
+            "pano:15f56832827668b7",
+            "user:2026-10-26:garden-aerial-identities"
+          ],
+          "confidence": "visible-source-partial-boundary",
+          "reliabilityZh": "真实已注册航拍相机反投；地面/植被高度为分开注明的平面假设。尺度整体约±15%，近树边界另有遮挡误差。",
+          "heightSensitivity": {
+            "minus025m": [
+              [
+                -42.655,
+                18.644
+              ],
+              [
+                -43.454,
+                18.583
+              ],
+              [
+                -43.495,
+                17.818
+              ],
+              [
+                -42.924,
+                17.241
+              ],
+              [
+                -41.965,
+                16.841
+              ],
+              [
+                -40.973,
+                16.744
+              ],
+              [
+                -40.131,
+                17.174
+              ],
+              [
+                -39.605,
+                18.147
+              ],
+              [
+                -39.536,
+                18.691
+              ],
+              [
+                -40.17,
+                17.989
+              ],
+              [
+                -41.187,
+                17.57
+              ],
+              [
+                -41.921,
+                17.877
+              ]
+            ],
+            "plus025m": [
+              [
+                -42.564,
+                18.546
+              ],
+              [
+                -43.355,
+                18.485
+              ],
+              [
+                -43.395,
+                17.729
+              ],
+              [
+                -42.831,
+                17.158
+              ],
+              [
+                -41.881,
+                16.762
+              ],
+              [
+                -40.9,
+                16.666
+              ],
+              [
+                -40.067,
+                17.092
+              ],
+              [
+                -39.546,
+                18.054
+              ],
+              [
+                -39.479,
+                18.592
+              ],
+              [
+                -40.106,
+                17.898
+              ],
+              [
+                -41.112,
+                17.483
+              ],
+              [
+                -41.838,
+                17.787
+              ]
+            ]
+          }
+        },
+        {
+          "id": "garden-a-east-bed-visible-edge",
+          "kind": "hedge-edge",
+          "geometry": "polyline",
+          "planeY": 0.55,
+          "pixels": [
+            [
+              787,
+              275
+            ],
+            [
+              810,
+              268
+            ],
+            [
+              835,
+              266
+            ],
+            [
+              858,
+              271
+            ],
+            [
+              877,
+              285
+            ]
+          ],
+          "noteZh": "棚右种植区临铺地的实际可见局部边线；按约0.55m绿篱顶反投，树冠遮挡侧不闭合成岛。",
+          "polyline": [
+            [
+              -47.886,
+              19.819
+            ],
+            [
+              -49.028,
+              19.567
+            ],
+            [
+              -50.119,
+              19.052
+            ],
+            [
+              -50.935,
+              18.287
+            ],
+            [
+              -51.335,
+              17.24
+            ]
+          ],
+          "sourceImage": "aerial_f0001700.jpg",
+          "sourceSeconds": 68,
+          "sourceImageSize": [
+            1280,
+            720
+          ],
+          "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+          "entityId": "garden-lizhi-shiben",
+          "evidence": [
+            "aerial:68",
+            "aerial:68.4",
+            "immersive:120",
+            "immersive:138",
+            "pano:15f56832827668b7",
+            "user:2026-10-26:garden-aerial-identities"
+          ],
+          "confidence": "visible-source-partial-boundary",
+          "reliabilityZh": "真实已注册航拍相机反投；地面/植被高度为分开注明的平面假设。尺度整体约±15%，近树边界另有遮挡误差。",
+          "heightSensitivity": {
+            "minus025m": [
+              [
+                -47.96,
+                19.875
+              ],
+              [
+                -49.108,
+                19.622
+              ],
+              [
+                -50.206,
+                19.104
+              ],
+              [
+                -51.026,
+                18.335
+              ],
+              [
+                -51.429,
+                17.282
+              ]
+            ],
+            "plus025m": [
+              [
+                -47.811,
+                19.763
+              ],
+              [
+                -48.947,
+                19.512
+              ],
+              [
+                -50.033,
+                19.0
+              ],
+              [
+                -50.844,
+                18.239
+              ],
+              [
+                -51.242,
+                17.198
+              ]
+            ]
+          }
+        },
+        {
+          "id": "garden-a-southeast-bed-visible-edge",
+          "kind": "hedge-edge",
+          "geometry": "polyline",
+          "planeY": 0.55,
+          "renderByDefault": false,
+          "pixels": [
+            [
+              733,
+              393
+            ],
+            [
+              751,
+              405
+            ],
+            [
+              766,
+              420
+            ],
+            [
+              779,
+              432
+            ]
+          ],
+          "noteZh": "东南侧铺地旁的疑似绿化边被枝条遮挡，保留像素候选但默认不渲染，未给完整种植岛或以圆形填空。",
+          "polyline": [
+            [
+              -42.646,
+              16.16
+            ],
+            [
+              -43.074,
+              15.255
+            ],
+            [
+              -43.305,
+              14.304
+            ],
+            [
+              -43.528,
+              13.526
+            ]
+          ],
+          "sourceImage": "aerial_f0001700.jpg",
+          "sourceSeconds": 68,
+          "sourceImageSize": [
+            1280,
+            720
+          ],
+          "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+          "entityId": "garden-lizhi-shiben",
+          "evidence": [
+            "aerial:68",
+            "aerial:68.4",
+            "immersive:120",
+            "immersive:138",
+            "pano:15f56832827668b7",
+            "user:2026-10-26:garden-aerial-identities"
+          ],
+          "confidence": "visible-source-partial-boundary",
+          "reliabilityZh": "真实已注册航拍相机反投；地面/植被高度为分开注明的平面假设。尺度整体约±15%，近树边界另有遮挡误差。",
+          "heightSensitivity": {
+            "minus025m": [
+              [
+                -42.692,
+                16.196
+              ],
+              [
+                -43.122,
+                15.286
+              ],
+              [
+                -43.354,
+                14.331
+              ],
+              [
+                -43.579,
+                13.548
+              ]
+            ],
+            "plus025m": [
+              [
+                -42.6,
+                16.123
+              ],
+              [
+                -43.025,
+                15.223
+              ],
+              [
+                -43.255,
+                14.278
+              ],
+              [
+                -43.477,
+                13.504
+              ]
+            ]
+          }
+        },
+        {
+          "id": "garden-a-northeast-hedge-edge",
+          "kind": "hedge-edge",
+          "geometry": "polyline",
+          "planeY": 0.55,
+          "pixels": [
+            [
+              746,
+              230
+            ],
+            [
+              772,
+              224
+            ],
+            [
+              799,
+              215
+            ],
+            [
+              824,
+              206
+            ]
+          ],
+          "noteZh": "北侧步道临绿化的可见局部边线，不作为整个庭园边界。",
+          "polyline": [
+            [
+              -47.383,
+              22.767
+            ],
+            [
+              -48.637,
+              22.4
+            ],
+            [
+              -50.019,
+              22.139
+            ],
+            [
+              -51.322,
+              21.927
+            ]
+          ],
+          "sourceImage": "aerial_f0001700.jpg",
+          "sourceSeconds": 68,
+          "sourceImageSize": [
+            1280,
+            720
+          ],
+          "sourceModel": "artifacts/group-sfm/aerial-campus-coarse/models/0",
+          "entityId": "garden-lizhi-shiben",
+          "evidence": [
+            "aerial:68",
+            "aerial:68.4",
+            "immersive:120",
+            "immersive:138",
+            "pano:15f56832827668b7",
+            "user:2026-10-26:garden-aerial-identities"
+          ],
+          "confidence": "visible-source-partial-boundary",
+          "reliabilityZh": "真实已注册航拍相机反投；地面/植被高度为分开注明的平面假设。尺度整体约±15%，近树边界另有遮挡误差。",
+          "heightSensitivity": {
+            "minus025m": [
+              [
+                -47.455,
+                22.839
+              ],
+              [
+                -48.716,
+                22.47
+              ],
+              [
+                -50.105,
+                22.208
+              ],
+              [
+                -51.415,
+                21.994
+              ]
+            ],
+            "plus025m": [
+              [
+                -47.312,
+                22.695
+              ],
+              [
+                -48.559,
+                22.33
+              ],
+              [
+                -49.933,
+                22.071
+              ],
+              [
+                -51.229,
+                21.859
+              ]
+            ]
+          }
+        }
+      ],
+      "estimatedStructures": [
+        {
+          "id": "garden-a-v-shelter",
+          "kind": "v-column-triangular-pergola",
+          "center": [
+            -41.779,
+            20.641
+          ],
+          "centerDefinitionZh": "候选棚顶三角形平面重心，不是已测柱脚。",
+          "groundAnchorPixel": [
+            692,
+            390
+          ],
+          "groundAnchorKind": "visible-platform-front-rim-not-identified-column-foot",
+          "platformRimAnchor": [
+            -41.148,
+            17.33
+          ],
+          "groundAnchorNoteZh": "68秒[692,390]是可见台缘参考，并非确认的V柱或马赛克柱地脚；距棚顶平面重心约3m不能解读为柱的实测倾斜。",
+          "columnFootpointPixels": [],
+          "supportFootpointStatus": "unidentified-estimate-only",
+          "footpointConstructionEstimateZh": "可选示意中V柱脚由棚顶顶点向重心内插25%、马赛克柱脚内插22%构造，均不是从源片量得。树枝遮挡，暂不启用可选棚。",
+          "roofPolygon": [
+            [
+              -40.467,
+              23.114
+            ],
+            [
+              -44.368,
+              20.034
+            ],
+            [
+              -40.502,
+              18.774
+            ]
+          ],
+          "roofPixels": [
+            [
+              617,
+              274
+            ],
+            [
+              726,
+              289
+            ],
+            [
+              666,
+              354
+            ]
+          ],
+          "baseY": 0.1,
+          "roofYEstimate": 3.2,
+          "roofHeightRangeEstimate": [
+            2.7,
+            4.1
+          ],
+          "heightStatus": "weak-baseline-estimate-not-accepted-metric-fit",
+          "renderByDefault": false,
+          "heightEvidence": {
+            "localModel": "artifacts/local-sfm-v1/aerial-012/models/0",
+            "candidateBeamTrackIds": [
+              6268,
+              6269,
+              6906
+            ],
+            "noteZh": "6268/6269为近重复观测，不能当两个独立控制。局部012所有同名配准轨迹视差不足5°，Sim3只作诊断，不作为合格高度测量。3.2m仅为候选梁顶尺度，默认不渲染。"
+          },
+          "appearanceEvidence": [
+            "pano:15f56832827668b7:r",
+            "pano:15f56832827668b7:u",
+            "immersive:120",
+            "aerial:68"
+          ],
+          "noteZh": "白色三角开架、V形支柱与一根碎石马赛克斜柱由视频/全景共同确认。地脚与顶部按不同高度投影；树枝遮挡的梁端/柱脚仍有估计，不把蓝色横条间空洞封成屋板。"
+        }
+      ]
+    },
+    {
+      "id": "garden-boxue-chaoyue",
+      "name": "博学—超越庭园",
+      "type": "garden",
+      "positionStatus": "identity-confirmed-metric-pose-unresolved",
+      "evidence": [
+        "aerial:57.5",
+        "immersive:327",
+        "immersive:355",
+        "immersive:620",
+        "pano:4712c49ee900a84f"
+      ],
+      "features": [],
+      "estimatedStructures": [],
+      "sourcePixelObservations": [
+        {
+          "image": "reference/spatial-layout/routes/frames/aerial-057500.jpg",
+          "imageSize": [
+            1920,
+            1080
+          ],
+          "kind": "statue-square-visible-paving",
+          "pixels": [
+            [
+              693,
+              333
+            ],
+            [
+              981,
+              229
+            ],
+            [
+              1027,
+              405
+            ],
+            [
+              833,
+              519
+            ]
+          ],
+          "noteZh": "孔子像方形铺地的可见部分；尚无合格相机，不转米制。"
+        },
+        {
+          "image": "reference/spatial-layout/routes/frames/aerial-057500.jpg",
+          "imageSize": [
+            1920,
+            1080
+          ],
+          "kind": "three-round-canopies-occlusion",
+          "pixels": [
+            [
+              910,
+              510
+            ],
+            [
+              1004,
+              497
+            ],
+            [
+              1079,
+              515
+            ],
+            [
+              1112,
+              592
+            ],
+            [
+              1077,
+              658
+            ],
+            [
+              996,
+              687
+            ],
+            [
+              931,
+              667
+            ],
+            [
+              899,
+              619
+            ]
+          ],
+          "noteZh": "三圆棚顶部遮挡区，不能按地面反投。全景确认有三根独立柱/三圆棚，不能从树影补全种植岛。"
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "aerial010Localization": "reference/spatial-layout/gardens/aerial-garden-localization.json",
+    "aerial012Alignment": "reference/spatial-layout/gardens/aerial012-alignment.json",
+    "strictAudit": "reference/spatial-layout/gardens/alignment-review.json"
+  }
+}
