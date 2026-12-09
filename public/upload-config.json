@@ -1,7 +1,7 @@
 {
   "provider": "supabase",
-  "supabaseUrl": "",
-  "supabaseAnonKey": "",
+  "supabaseUrl": "https://awtytikomneqtkdrdbhr.supabase.co",
+  "supabaseAnonKey": "sb_publishable_lqZvi_qDpbfTIJgNtgs4wQ_Lx3Onaez",
   "supabaseBucket": "campus-photos",
   "endpoint": "",
   "maxFiles": 10,

@@ -348,7 +348,9 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
       const xhr = new XMLHttpRequest();
       xhr.open('POST', `${cleanBase}/storage/v1/object/${encodeURIComponent(bucket)}/${objectPath}`, true);
       xhr.setRequestHeader('apikey', anonKey);
-      xhr.setRequestHeader('Authorization', `Bearer ${anonKey}`);
+      if (anonKey.startsWith('eyJ')) {
+        xhr.setRequestHeader('Authorization', `Bearer ${anonKey}`);
+      }
       xhr.setRequestHeader('x-upsert', 'false');
       xhr.setRequestHeader('Content-Type', file.type || 'image/jpeg');
       xhr.upload.addEventListener('progress', event => {
@@ -406,14 +408,17 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
     progressFill.style.width = '98%';
     progressText.textContent = '正在登记照片说明档案…';
 
+    const metaHeaders = {
+      apikey: anonKey,
+      'Content-Type': 'application/json',
+      Prefer: 'return=minimal',
+    };
+    if (anonKey.startsWith('eyJ')) {
+      metaHeaders.Authorization = `Bearer ${anonKey}`;
+    }
     const metaRes = await fetch(`${baseUrl}/rest/v1/photo_submissions`, {
       method: 'POST',
-      headers: {
-        apikey: anonKey,
-        Authorization: `Bearer ${anonKey}`,
-        'Content-Type': 'application/json',
-        Prefer: 'return=minimal',
-      },
+      headers: metaHeaders,
       body: JSON.stringify({
         submission_id: submissionId,
         area,
