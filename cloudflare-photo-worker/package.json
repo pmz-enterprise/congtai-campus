@@ -1,0 +1,13 @@
+{
+  "name": "congtai-campus-photo-worker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "login": "wrangler login",
+    "create-bucket": "wrangler r2 bucket create congtai-campus-photos",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.109.0"
+  }
+}

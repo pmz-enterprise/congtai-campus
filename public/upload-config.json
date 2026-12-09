@@ -1,4 +1,8 @@
 {
+  "provider": "supabase",
+  "supabaseUrl": "",
+  "supabaseAnonKey": "",
+  "supabaseBucket": "campus-photos",
   "endpoint": "",
   "maxFiles": 10,
   "maxFileSizeMB": 25,

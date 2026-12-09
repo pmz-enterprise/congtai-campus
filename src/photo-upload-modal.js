@@ -71,6 +71,10 @@ function buildGithubIssueUrl(repo, { area, year, description, contributor, fileC
 
 export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {}) {
   let config = {
+    provider: 'supabase',
+    supabaseUrl: import.meta.env.VITE_SUPABASE_URL || '',
+    supabaseAnonKey: import.meta.env.VITE_SUPABASE_ANON_KEY || '',
+    supabaseBucket: 'campus-photos',
     endpoint: import.meta.env.VITE_PHOTO_UPLOAD_ENDPOINT || '',
     maxFiles: 10,
     maxFileSizeMB: 25,
@@ -207,6 +211,8 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
         config = {
           ...config,
           ...remoteConfig,
+          supabaseUrl: remoteConfig.supabaseUrl || config.supabaseUrl,
+          supabaseAnonKey: remoteConfig.supabaseAnonKey || config.supabaseAnonKey,
           endpoint: remoteConfig.endpoint || config.endpoint,
         };
         dialog.querySelector('#pud-dropzone-hint').textContent =
@@ -330,6 +336,105 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
     `;
   }
 
+  function sanitizeAsciiName(filename) {
+    const base = String(filename || 'photo').replace(/\.[a-zA-Z0-9]{2,5}$/, '');
+    const ascii = base.replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 32);
+    return ascii || 'photo';
+  }
+
+  function uploadFileToSupabase(baseUrl, anonKey, bucket, objectPath, file, onProgress) {
+    return new Promise((resolve, reject) => {
+      const cleanBase = baseUrl.replace(/\/+$/, '');
+      const xhr = new XMLHttpRequest();
+      xhr.open('POST', `${cleanBase}/storage/v1/object/${encodeURIComponent(bucket)}/${objectPath}`, true);
+      xhr.setRequestHeader('apikey', anonKey);
+      xhr.setRequestHeader('Authorization', `Bearer ${anonKey}`);
+      xhr.setRequestHeader('x-upsert', 'false');
+      xhr.setRequestHeader('Content-Type', file.type || 'image/jpeg');
+      xhr.upload.addEventListener('progress', event => {
+        if (event.lengthComputable && onProgress) onProgress(event.loaded, event.total);
+      });
+      xhr.addEventListener('load', () => {
+        let payload = null;
+        try { payload = JSON.parse(xhr.responseText); } catch {}
+        if (xhr.status >= 200 && xhr.status < 300) resolve(payload || { Key: objectPath });
+        else reject(new Error(payload?.message || payload?.error || `存储服务返回 HTTP ${xhr.status}`));
+      });
+      xhr.addEventListener('error', () => reject(new Error('网络连接中断，请检查网络后重试')));
+      xhr.addEventListener('timeout', () => reject(new Error('上传超时，请稍后重试')));
+      xhr.timeout = 120000;
+      xhr.send(file);
+    });
+  }
+
+  async function uploadAllToSupabase({ area, year, description, contributor }) {
+    const baseUrl = config.supabaseUrl.trim().replace(/\/+$/, '');
+    const anonKey = config.supabaseAnonKey.trim();
+    const bucket = (config.supabaseBucket || 'campus-photos').trim();
+    const now = new Date();
+    const dateFolder = now.toISOString().slice(0, 10);
+    const randId = (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2, 10)).slice(0, 8);
+    const submissionId = `${dateFolder.replace(/-/g, '')}-${randId}`;
+
+    const totalBytes = selectedFiles.reduce((sum, f) => sum + (f.size || 1), 0);
+    let completedBytes = 0;
+    const savedFiles = [];
+
+    for (let i = 0; i < selectedFiles.length; i++) {
+      const file = selectedFiles[i];
+      const extMatch = (file.name || '').match(/\.[a-zA-Z0-9]{2,5}$/);
+      const ext = extMatch ? extMatch[0].toLowerCase() : '.jpg';
+      const safeName = sanitizeAsciiName(file.name);
+      const objectPath = `submissions/${dateFolder}/${submissionId}/${String(i + 1).padStart(2, '0')}_${safeName}${ext}`;
+
+      await uploadFileToSupabase(baseUrl, anonKey, bucket, objectPath, file, loaded => {
+        const pct = Math.min(96, Math.round(((completedBytes + loaded) / totalBytes) * 100));
+        progressFill.style.width = `${pct}%`;
+        progressText.textContent = `正在上传第 ${i + 1}/${selectedFiles.length} 张原图… ${pct}%`;
+      });
+
+      completedBytes += file.size || 1;
+      savedFiles.push({
+        bucket,
+        path: objectPath,
+        originalName: file.name,
+        size: file.size,
+        contentType: file.type || 'image/jpeg',
+      });
+    }
+
+    progressFill.style.width = '98%';
+    progressText.textContent = '正在登记照片说明档案…';
+
+    const metaRes = await fetch(`${baseUrl}/rest/v1/photo_submissions`, {
+      method: 'POST',
+      headers: {
+        apikey: anonKey,
+        Authorization: `Bearer ${anonKey}`,
+        'Content-Type': 'application/json',
+        Prefer: 'return=minimal',
+      },
+      body: JSON.stringify({
+        submission_id: submissionId,
+        area,
+        year,
+        description,
+        contributor,
+        page: pageName,
+        file_count: savedFiles.length,
+        files: savedFiles,
+      }),
+    });
+
+    if (!metaRes.ok) {
+      let errText = '';
+      try { errText = (await metaRes.json())?.message || ''; } catch {}
+      console.warn('photo_submissions metadata insert warning:', metaRes.status, errText);
+    }
+
+    return { ok: true, submissionId, uploadedCount: savedFiles.length };
+  }
+
   function uploadViaXhr(endpoint, formData) {
     return new Promise((resolve, reject) => {
       const xhr = new XMLHttpRequest();
@@ -366,23 +471,22 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
       return;
     }
 
+    const hasSupabase = Boolean((config.supabaseUrl || '').trim() && (config.supabaseAnonKey || '').trim());
     const endpoint = (config.endpoint || '').trim();
-    if (!endpoint) {
+    if (!hasSupabase && !endpoint) {
       showFeedback(
         'info',
-        `<strong>云端直传接口（Cloudflare R2）尚未填入地址</strong>：站点管理员在 <code>public/upload-config.json</code> 配置 Worker 地址后即可在此一键直传。当前你填写的说明已保留，可立即通过下方任一备用通道投递照片：${buildBackupLinksHtml()}`
+        `<strong>云端直传存储尚未填入连接参数</strong>：在 <code>public/upload-config.json</code> 填入免绑卡的 Supabase 地址与公钥后即可在此一键直传。当前你填写的说明已保留，可立即通过下方备用通道投递照片：${buildBackupLinksHtml()}`
       );
       return;
     }
 
-    const formData = new FormData();
-    selectedFiles.forEach(file => formData.append('photos', file, file.name));
-    formData.append('area', areaSelect.value);
-    formData.append('year', yearInput.value.trim());
-    formData.append('description', descInput.value.trim());
-    formData.append('contributor', contributorInput.value.trim());
-    formData.append('page', pageName);
-    formData.append('submittedAt', new Date().toISOString());
+    const metaPayload = {
+      area: areaSelect.value,
+      year: yearInput.value.trim(),
+      description: descInput.value.trim(),
+      contributor: contributorInput.value.trim(),
+    };
 
     uploading = true;
     submitBtn.disabled = true;
@@ -391,7 +495,20 @@ export function initPhotoUploadModal({ pageName = 'index', autoOpen = true } = {
     progressText.textContent = '正在准备上传…';
 
     try {
-      const result = await uploadViaXhr(endpoint, formData);
+      let result;
+      if (hasSupabase) {
+        result = await uploadAllToSupabase(metaPayload);
+      } else {
+        const formData = new FormData();
+        selectedFiles.forEach(file => formData.append('photos', file, file.name));
+        formData.append('area', metaPayload.area);
+        formData.append('year', metaPayload.year);
+        formData.append('description', metaPayload.description);
+        formData.append('contributor', metaPayload.contributor);
+        formData.append('page', pageName);
+        formData.append('submittedAt', new Date().toISOString());
+        result = await uploadViaXhr(endpoint, formData);
+      }
       progressFill.style.width = '100%';
       progressText.textContent = '上传完成！';
       const count = result.uploadedCount || selectedFiles.length;
