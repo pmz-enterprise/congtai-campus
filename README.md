@@ -1,7 +1,7 @@
 # 重返一中 · 丛台老校区
 
-- **在线 3D 预览（GitHub Pages）**：<https://pmz-enterprise.github.io/congtai-campus/>
-  - [全校结构与路网核对](https://pmz-enterprise.github.io/congtai-campus/structure.html?area=road-network) · [28 处校园全景](https://pmz-enterprise.github.io/congtai-campus/panorama.html) · [局部实景网格与点云](https://pmz-enterprise.github.io/congtai-campus/detail.html?dataset=boxue) · [视频逐段核查](https://pmz-enterprise.github.io/congtai-campus/reconstruction.html)
+- **在线 3D 首页（GitHub Pages，全校结构与路网）**：<https://pmz-enterprise.github.io/congtai-campus/>
+  - [28 处校园全景](https://pmz-enterprise.github.io/congtai-campus/panorama.html) · [局部实景网格与点云](https://pmz-enterprise.github.io/congtai-campus/detail.html?dataset=boxue) · [视频逐段核查](https://pmz-enterprise.github.io/congtai-campus/reconstruction.html)
 - **校友照片征集与接收服务**：首页与结构页内置「上传校园老照片」直传窗口，服务端基于 Cloudflare Worker + R2 的部署与看图后台说明见 [`cloudflare-photo-worker/README.md`](cloudflare-photo-worker/README.md)。
 
 依据校园视频、照片、历史地图与校友记忆重建邯郸市第一中学丛台老校区。**不再限定单一年份**；季节、植被与日光以用户提供的《沉浸式带你回到邯郸一中丛台校区.mp4》为主要参考，其余视频用于核对建筑、道路与相对位置。

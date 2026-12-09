@@ -657,7 +657,7 @@ function init() {
   setupObjects(); setupBoundaryNotes();
   resize();
   const requestedParams = new URLSearchParams(window.location.search);
-  const requestedArea = requestedParams.get('area');
+  const requestedArea = requestedParams.get('area') ?? 'road-network';
   if (requestedArea === 'library-science') focusLibraryScience();
   else if (['main-axis', 'road-network'].includes(requestedArea)) focusMainAxis();
   else if (['boxue', 'lizhi', 'shiben', 'chaoyue', 'lizhi-shiben-elevated-link', 'boxue-chaoyue-elevated-link'].includes(requestedArea)) focusTeachingBuilding(requestedArea);
